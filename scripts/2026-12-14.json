@@ -1,0 +1,197 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "headline": "헌재, 조희대 탄핵심판 착수",
+      "title": "헌재 14일 조희대 탄핵심판 첫 전원회의…여야 입장은?",
+      "lines": [
+        "헌법재판소가 14일 재판관 9명 전원 회의를 엽니다.",
+        "조희대 대법원장 탄핵심판 절차를 논의합니다.",
+        "헌재는 조 대법원장 측에 답변서 제출을 요청했습니다.",
+        "법정 심리 기간 180일은 내년 6월 8일까지입니다.",
+        "국민의힘은 17일 인천 장외 규탄대회를 예고했습니다."
+      ],
+      "why": "헌정사상 첫 대법원장 탄핵심판입니다.",
+      "sides": [
+        {
+          "who": "민주당 등 범여권 추진단",
+          "says": "헌법이 정한 책임 추궁이라는 입장입니다"
+        },
+        {
+          "who": "국민의힘",
+          "says": "헌재가 신속히 기각해야 한다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "조희대",
+          "role": "대법원장(직무 정지)",
+          "wiki": "조희대"
+        }
+      ],
+      "photos": [
+        "Constitutional Court of Korea",
+        "National Assembly Proceeding Hall"
+      ],
+      "sources": [
+        {
+          "outlet": "CBS노컷뉴스",
+          "url": "https://www.nocutnews.co.kr/news/6620617",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=231011",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "CBS노컷뉴스",
+          "url": "https://nocutnews.co.kr/news/6620911",
+          "date": "2026-12-13"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6385168",
+          "date": "2026-12-13"
+        },
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612132055015/",
+          "date": "2026-12-13"
+        }
+      ],
+      "check": [
+        "14일 회의 결과(전담팀 구성 등)는 아직 발표 전",
+        "180일은 강제성 없는 훈시 규정"
+      ],
+      "tags": [
+        "조희대",
+        "탄핵심판",
+        "헌법재판소",
+        "대법원장",
+        "여야"
+      ],
+      "as_of": "2026-12-14 06:50 기준"
+    },
+    {
+      "category": "정치",
+      "headline": "홍익표 통일장관 청문회",
+      "title": "홍익표 통일부 장관 후보자 14일 청문회…쟁점은?",
+      "lines": [
+        "홍익표 통일부 장관 후보자의 인사청문회가 14일 열립니다.",
+        "국회 외교통일위원회가 진행합니다.",
+        "국민의힘은 박사논문 자기표절 의혹을 제기했습니다.",
+        "2004년 공동 연구보고서를 출처 없이 썼다는 의혹입니다.",
+        "북미 대화 재개 방안 등 대북정책도 질의 대상입니다."
+      ],
+      "why": "남북관계 정책을 이끌 장관 후보자 검증입니다.",
+      "sides": [
+        {
+          "who": "국민의힘 김대식 의원",
+          "says": "연구윤리 위반 의혹이 있다는 입장입니다"
+        },
+        {
+          "who": "홍익표 후보자 측",
+          "says": "청문회에서 소상히 설명하겠다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "홍익표",
+          "role": "통일부 장관 후보자",
+          "wiki": "홍익표 (1967년)"
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "Ministry of Unification Korea"
+      ],
+      "sources": [
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/diplomacy/unikorea/6385088",
+          "date": "2026-12-14"
+        },
+        {
+          "outlet": "연합뉴스(서플 게재)",
+          "url": "https://supple.kr/news/cmxmaseabu9z2vrxh04nz4d7e",
+          "date": "2026-12-14"
+        },
+        {
+          "outlet": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202611252236001",
+          "date": "2026-11-25"
+        },
+        {
+          "outlet": "연합뉴스(한민족센터 게재)",
+          "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1445028",
+          "date": "2026-11-25"
+        }
+      ],
+      "check": [
+        "청문회 당일 후보자 해명 내용은 반영 안 됨",
+        "재산신고 누락 의혹은 구체 내용 미확인이라 제외"
+      ],
+      "tags": [
+        "홍익표",
+        "통일부장관",
+        "인사청문회",
+        "논문표절",
+        "대북정책"
+      ],
+      "as_of": "2026-12-14 06:50 기준"
+    },
+    {
+      "category": "정치",
+      "headline": "李대통령 G20 순방 시작",
+      "title": "이재명 대통령 G20 정상회의 참석…페루 정상회담까지 4박7일",
+      "lines": [
+        "이재명 대통령이 13일 G20 정상회의 순방에 나섰습니다.",
+        "회의는 미국 마이애미에서 열립니다.",
+        "현지시간 14일 성장·규제 완화 세션에서 발언합니다.",
+        "같은 날 저녁 트럼프 대통령 주최 만찬에 참석합니다.",
+        "17일 페루 정상회담 뒤 19일 귀국합니다."
+      ],
+      "why": "주요 20개국 정상이 모이는 회의입니다.",
+      "sides": [],
+      "numbers": [],
+      "people": [
+        {
+          "name": "이재명",
+          "role": "대통령",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Miami skyline",
+        "Lima Peru"
+      ],
+      "sources": [
+        {
+          "outlet": "MTN 머니투데이방송",
+          "url": "https://news.mtn.co.kr/article/2026121115324978950",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "연합뉴스(한민족센터 게재)",
+          "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452389",
+          "date": "2026-12-10"
+        }
+      ],
+      "check": [
+        "한미 정상회담은 추진 중이나 미확정",
+        "세션 발언 내용은 아직 미공개"
+      ],
+      "tags": [
+        "이재명",
+        "G20",
+        "마이애미",
+        "페루",
+        "정상외교"
+      ],
+      "as_of": "2026-12-14 06:50 기준"
+    }
+  ]
+}
