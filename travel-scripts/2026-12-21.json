@@ -14,12 +14,51 @@
       "tags": "#incheonairport #koreatravel #seoul #arex #korea #shorts",
       "pin": "What's the first thing you'd do after landing in Korea?",
       "scenes": [
-        {"visual": "plane landing", "text": "Just landed at Incheon? Do these four things before you leave the airport.", "say": "Just landed at Incheon? Do these four things before you leave the airport.", "emoji": "✈️", "label": "Landed in Korea?"},
-        {"visual": "phone signal", "text": "Get mobile data first. You'll need maps and translation right away.", "emoji": "📶", "label": "Get data first"},
-        {"visual": "convenience store", "text": "Buy a T-money card at a convenience store in the arrival hall.", "say": "Buy a tee money card at a convenience store in the arrival hall.", "emoji": "💳", "label": "Grab a T-money card"},
-        {"visual": "train", "text": "Take the AREX train to Seoul Station. Express is faster, all-stop is cheaper.", "say": "Take the arex train to Seoul Station. The express is faster, the all stop train is cheaper.", "emoji": "🚆", "label": "AREX to Seoul"},
-        {"visual": "money exchange", "text": "Exchange only a little cash here. City exchange shops usually give better rates.", "emoji": "💱", "label": "Exchange a little cash"},
-        {"visual": "save", "text": "Save this for your Korea trip.", "emoji": "📌", "label": "Save this"}
+        {
+          "visual": "plane landing",
+          "text": "Just landed at Incheon? Do these four things before you leave the airport.",
+          "say": "Just landed at Incheon? Do these four things before you leave the airport.",
+          "emoji": "✈️",
+          "label": "Landed in Korea?",
+          "photo": "Incheon International Airport Terminal 2"
+        },
+        {
+          "visual": "phone signal",
+          "text": "Get mobile data first. You'll need maps and translation right away.",
+          "emoji": "📶",
+          "label": "Get data first",
+          "photo": "Seoul street at night smartphone"
+        },
+        {
+          "visual": "convenience store",
+          "text": "Buy a T-money card at a convenience store in the arrival hall.",
+          "say": "Buy a tee money card at a convenience store in the arrival hall.",
+          "emoji": "💳",
+          "label": "Grab a T-money card",
+          "photo": "Korean convenience store interior"
+        },
+        {
+          "visual": "train",
+          "text": "Take the AREX train to Seoul Station. Express is faster, all-stop is cheaper.",
+          "say": "Take the arex train to Seoul Station. The express is faster, the all stop train is cheaper.",
+          "emoji": "🚆",
+          "label": "AREX to Seoul",
+          "photo": "AREX airport railroad train"
+        },
+        {
+          "visual": "money exchange",
+          "text": "Exchange only a little cash here. City exchange shops usually give better rates.",
+          "emoji": "💱",
+          "label": "Exchange a little cash",
+          "photo": "Myeongdong Seoul street"
+        },
+        {
+          "visual": "save",
+          "text": "Save this for your Korea trip.",
+          "emoji": "📌",
+          "label": "Save this",
+          "photo": "Incheon International Airport"
+        }
       ]
     },
     {
@@ -35,12 +74,50 @@
       "tags": "#daiso #daisokorea #seoulshopping #koreatravel #seoul #shorts",
       "pin": "What would you buy first at Daiso?",
       "scenes": [
-        {"visual": "store", "text": "At Daiso in Korea, almost nothing costs more than 5,000 won.", "say": "At Daiso in Korea, almost nothing costs more than five thousand won.", "emoji": "🛍️", "label": "Max 5,000 won"},
-        {"visual": "charger", "text": "Grab travel-size toiletries and a spare phone charger.", "emoji": "🔌", "label": "Travel basics"},
-        {"visual": "skincare", "text": "K-beauty basics like sheet masks and cotton pads are super cheap.", "say": "K beauty basics like sheet masks and cotton pads are super cheap.", "emoji": "🧴", "label": "Cheap K-beauty"},
-        {"visual": "gift", "text": "Cute stationery and socks make easy souvenirs.", "emoji": "🎁", "label": "Easy souvenirs"},
-        {"visual": "building", "text": "Big stores like Myeongdong have many floors, so check the floor guide.", "emoji": "🏬", "label": "Check the floor guide"},
-        {"visual": "save", "text": "Save this before you go shopping.", "emoji": "📌", "label": "Save this"}
+        {
+          "visual": "store",
+          "text": "At Daiso in Korea, almost nothing costs more than 5,000 won.",
+          "say": "At Daiso in Korea, almost nothing costs more than five thousand won.",
+          "emoji": "🛍️",
+          "label": "Max 5,000 won",
+          "photo": "Daiso store Korea"
+        },
+        {
+          "visual": "charger",
+          "text": "Grab travel-size toiletries and a spare phone charger.",
+          "emoji": "🔌",
+          "label": "Travel basics",
+          "photo": "travel toiletries"
+        },
+        {
+          "visual": "skincare",
+          "text": "K-beauty basics like sheet masks and cotton pads are super cheap.",
+          "say": "K beauty basics like sheet masks and cotton pads are super cheap.",
+          "emoji": "🧴",
+          "label": "Cheap K-beauty",
+          "photo": "Korean cosmetics shop"
+        },
+        {
+          "visual": "gift",
+          "text": "Cute stationery and socks make easy souvenirs.",
+          "emoji": "🎁",
+          "label": "Easy souvenirs",
+          "photo": "stationery shop"
+        },
+        {
+          "visual": "building",
+          "text": "Big stores like Myeongdong have many floors, so check the floor guide.",
+          "emoji": "🏬",
+          "label": "Check the floor guide",
+          "photo": "Myeongdong shopping street"
+        },
+        {
+          "visual": "save",
+          "text": "Save this before you go shopping.",
+          "emoji": "📌",
+          "label": "Save this",
+          "photo": "Seoul shopping street night"
+        }
       ]
     }
   ]
