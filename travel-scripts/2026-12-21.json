@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-21",
+  "tips": [
+    {
+      "id": "23",
+      "time": "09:00",
+      "series": "Korea Spots",
+      "region": "Busan",
+      "place": "Gamcheon Culture Village",
+      "place_ko": "감천문화마을",
+      "accent": "cyan",
+      "slug": "gamcheon-culture-village-busan",
+      "hook": "Busan's most colorful village",
+      "title": "Gamcheon Culture Village, Busan: How to Visit (Korea Travel Guide)",
+      "desc": "Gamcheon Culture Village is a hillside village of pastel houses in Busan. How to get there from Toseong Station, the 2,000 won stamp map, the Little Prince photo spot, and why you should keep it quiet.",
+      "story": "Day 8: Leo gets lost in Busan's colorful alleys.",
+      "tags": "#gamcheon #busan #busantravel #koreatravel #korea #shorts",
+      "pin": "Have you been to Busan, or is it on your list?",
+      "sources": [
+        "https://www.nickkembel.com/gamcheon-culture-village-busan/",
+        "https://www.ivisitkorea.com/busan-gamcheon-culture-village/"
+      ],
+      "scenes": [
+        {
+          "visual": "colorful hillside houses",
+          "text": "This hillside village in Busan is painted in every color.",
+          "emoji": "🏘️",
+          "label": "Gamcheon, Busan",
+          "photo": "Gamcheon Culture Village",
+          "photos": ["Gamcheon Culture Village", "Gamcheon Culture Village Busan houses", "감천문화마을"]
+        },
+        {
+          "visual": "village history",
+          "text": "Refugees built homes here during the Korean War. Today it's full of art.",
+          "emoji": "🎨",
+          "label": "From refugees to art",
+          "photo": "Gamcheon Culture Village art",
+          "photos": ["Gamcheon Culture Village art", "Gamcheon Culture Village mural", "Gamcheon Culture Village alley"]
+        },
+        {
+          "visual": "subway and bus",
+          "text": "Take subway Line 1 to Toseong Station, exit 6, then a short local bus up the hill.",
+          "say": "Take subway line one to Toseong Station, exit six, then a short local bus up the hill.",
+          "emoji": "🚇",
+          "label": "Toseong Station, exit 6",
+          "photo": "Gamcheon Culture Village street",
+          "photos": ["Gamcheon Culture Village street", "Gamcheon-dong Busan", "Gamcheon Culture Village view"]
+        },
+        {
+          "visual": "stamp map",
+          "text": "Buy the 2,000 won stamp map at the information center and collect stamps.",
+          "say": "Buy the two thousand won stamp map at the information center and collect stamps.",
+          "emoji": "🗺️",
+          "label": "₩2,000 stamp map",
+          "photo": "Gamcheon Culture Village stairs",
+          "photos": ["Gamcheon Culture Village stairs", "Gamcheon Culture Village alley", "Gamcheon Culture Village houses"]
+        },
+        {
+          "visual": "little prince statue",
+          "text": "The Little Prince statue is the top photo spot. Expect a line, and keep quiet: people live here.",
+          "emoji": "📸",
+          "label": "Little Prince spot",
+          "photo": "Gamcheon Little Prince",
+          "photos": ["Gamcheon Little Prince", "Little Prince statue Gamcheon", "Gamcheon Culture Village panorama"]
+        },
+        {
+          "visual": "save",
+          "text": "Save this for your Busan trip.",
+          "emoji": "📌",
+          "label": "Save this",
+          "photo": "Gamcheon Culture Village panorama",
+          "photos": ["Gamcheon Culture Village panorama", "Gamcheon Culture Village"]
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "time": "22:00",
+      "series": "Daegu",
+      "region": "Daegu",
+      "place": "Apsan Park",
+      "place_ko": "앞산공원",
+      "accent": "amber",
+      "slug": "apsan-park-daegu-night-view",
+      "hook": "Daegu's best night view",
+      "title": "Apsan Park Cable Car: Daegu's Best Night View (Daegu Travel)",
+      "desc": "Apsan Park is a mountain park right in Daegu. Ride the cable car up to the observatory and see the whole city light up. Round trip is 14,000 won for adults; check the official site for the last ride.",
+      "story": "Day 8 night: Mina takes Leo up a mountain in Daegu.",
+      "tags": "#daegu #apsan #daegutravel #koreatravel #korea #shorts",
+      "pin": "Would you add Daegu to your Korea trip?",
+      "sources": [
+        "http://www.apsan-cablecar.co.kr/",
+        "https://koreatriptips.com/en/tourist-attractions/2408163.html"
+      ],
+      "scenes": [
+        {
+          "visual": "city night view",
+          "text": "Want to see all of Daegu at once? Go up Apsan.",
+          "emoji": "🌃",
+          "label": "Apsan, Daegu",
+          "photo": "Apsan Daegu night view",
+          "photos": ["Apsan Daegu night view", "Daegu night view", "Apsan observatory Daegu"]
+        },
+        {
+          "visual": "mountain park",
+          "text": "Apsan Park is a big mountain park right inside the city.",
+          "emoji": "⛰️",
+          "label": "A mountain in the city",
+          "photo": "Apsan Daegu",
+          "photos": ["Apsan Daegu", "Apsan Park Daegu", "앞산공원"]
+        },
+        {
+          "visual": "cable car",
+          "text": "Ride the cable car up. Round trip is 14,000 won for adults.",
+          "say": "Ride the cable car up. A round trip is fourteen thousand won for adults.",
+          "emoji": "🚡",
+          "label": "₩14,000 round trip",
+          "photo": "Apsan cable car",
+          "photos": ["Apsan cable car", "Apsan Park cable car Daegu", "앞산 케이블카"]
+        },
+        {
+          "visual": "observatory",
+          "text": "From the observatory, the whole city spreads out below you.",
+          "emoji": "🔭",
+          "label": "The whole city below",
+          "photo": "Apsan observatory Daegu",
+          "photos": ["Apsan observatory Daegu", "Daegu panorama from Apsan", "Daegu cityscape"]
+        },
+        {
+          "visual": "check hours",
+          "text": "Go around sunset for city lights. Check the last ride time on the official site first.",
+          "emoji": "🕖",
+          "label": "Go at sunset",
+          "photo": "Daegu night",
+          "photos": ["Daegu night", "Daegu cityscape night", "Daegu skyline"]
+        },
+        {
+          "visual": "save",
+          "text": "Save this for your Daegu trip.",
+          "emoji": "📌",
+          "label": "Save this",
+          "photo": "Daegu skyline",
+          "photos": ["Daegu skyline", "Daegu cityscape"]
+        }
+      ]
+    }
+  ]
+}
