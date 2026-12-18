@@ -1,0 +1,242 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "headline": "한미 정상회담 마러라고서 개최",
+      "title": "이재명·트럼프 마러라고 정상회담…취임 후 네 번째 만남",
+      "lines": [
+        "이재명 대통령이 19일 트럼프 대통령과 정상회담을 했습니다.",
+        "장소는 미국 플로리다 팜비치의 마러라고입니다.",
+        "트럼프 대통령이 직접 나와 이 대통령을 맞았습니다.",
+        "트럼프 대통령은 골프보다 비즈니스 이야기가 많다고 말했습니다.",
+        "회담 전 핵잠수함과 조선 협력이 주요 의제로 꼽혔습니다."
+      ],
+      "why": "석 달 만에 열린 취임 후 네 번째 한미 정상회담입니다.",
+      "sides": [],
+      "numbers": [],
+      "people": [
+        {
+          "name": "이재명",
+          "role": "대통령",
+          "wiki": ""
+        },
+        {
+          "name": "도널드 트럼프",
+          "role": "미국 대통령",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Mar-a-Lago",
+        "Cheong Wa Dae",
+        "White House"
+      ],
+      "sources": [
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10974521",
+          "date": "2026-12-19"
+        },
+        {
+          "outlet": "서울경제",
+          "url": "https://m.sedaily.com/article/20128694",
+          "date": "2026-12-19"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/president/6391981",
+          "date": "2026-12-19"
+        }
+      ],
+      "check": [
+        "작성 시점(19일 06:50)에는 회담 결과·합의 내용이 발표되지 않아 넣지 않음",
+        "의제(핵잠·조선)는 회담 전 보도 기준 전망"
+      ],
+      "tags": [
+        "한미정상회담",
+        "이재명",
+        "트럼프",
+        "마러라고",
+        "핵잠수함"
+      ],
+      "as_of": "2026-12-19 06:50 기준"
+    },
+    {
+      "category": "정치",
+      "headline": "李 지지율 31% 취임 후 최저",
+      "title": "이재명 대통령 지지율 31% 취임 후 최저…정당 지지도 첫 역전",
+      "lines": [
+        "이재명 대통령 직무 긍정 평가가 31%로 나왔습니다.",
+        "한국갤럽이 18일 발표한 조사로 취임 후 최저치입니다.",
+        "부정 평가는 61%로 전주보다 7%포인트 올랐습니다.",
+        "정당 지지도는 국민의힘 33%, 민주당 32%였습니다.",
+        "부정 평가 이유는 인사가 25%로 가장 많았습니다."
+      ],
+      "why": "정부 출범 후 갤럽 조사에서 두 정당 순위가 처음 바뀌었습니다.",
+      "sides": [],
+      "numbers": [
+        {
+          "label": "직무 긍정",
+          "value": "31%",
+          "change": "-4%p"
+        },
+        {
+          "label": "직무 부정",
+          "value": "61%",
+          "change": "+7%p"
+        },
+        {
+          "label": "국민의힘·민주당",
+          "value": "33% · 32%",
+          "change": ""
+        }
+      ],
+      "people": [
+        {
+          "name": "이재명",
+          "role": "대통령",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Cheong Wa Dae",
+        "National Assembly Proceeding Hall",
+        "Supreme Court of Korea"
+      ],
+      "chart": {
+        "title": "이 대통령 직무 평가",
+        "unit": "%",
+        "source": "한국갤럽 12월 15~17일, 1,004명",
+        "items": [
+          {
+            "label": "긍정",
+            "value": 31
+          },
+          {
+            "label": "부정",
+            "value": 61
+          },
+          {
+            "label": "의견 유보",
+            "value": 7
+          }
+        ]
+      },
+      "sources": [
+        {
+          "outlet": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398030",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612181030271154",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "미디어오늘",
+          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339196",
+          "date": "2026-12-18"
+        }
+      ],
+      "check": [
+        "표본오차 ±3.1%p(95% 신뢰수준), 응답률 12.0%",
+        "청와대·여야 공식 반응은 확인하지 못해 넣지 않음"
+      ],
+      "tags": [
+        "대통령지지율",
+        "한국갤럽",
+        "이재명",
+        "국민의힘",
+        "더불어민주당"
+      ],
+      "as_of": "2026-12-19 06:50 기준"
+    },
+    {
+      "category": "정치",
+      "headline": "국힘 장외투쟁, 민주 복귀 촉구",
+      "title": "국민의힘 서울역 장외투쟁…민주당은 국회 복귀 촉구, 여야 입장은?",
+      "lines": [
+        "국민의힘이 18일 서울역에서 원내대책회의를 열었습니다.",
+        "조희대 대법원장 탄핵 기각을 헌재에 요구했습니다.",
+        "국민의힘은 탄핵에 반발해 국회 일정을 거부하고 있습니다.",
+        "민주당은 22일과 29일 본회의를 열겠다고 밝혔습니다.",
+        "연말 끝나는 세제 감면 법안 등을 처리하겠다는 계획입니다."
+      ],
+      "why": "여야 대치가 길어지면 연말 일몰 법안 처리가 늦어집니다.",
+      "sides": [
+        {
+          "who": "정점식 국민의힘 원내대표",
+          "says": "헌재가 탄핵을 즉시 기각해야 한다는 입장입니다"
+        },
+        {
+          "who": "한병도 민주당 원내대표",
+          "says": "장외 대신 국회로 돌아와야 한다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "정점식",
+          "role": "국민의힘 원내대표",
+          "wiki": ""
+        },
+        {
+          "name": "한병도",
+          "role": "민주당 원내대표",
+          "wiki": ""
+        },
+        {
+          "name": "조희대",
+          "role": "대법원장",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "Constitutional Court of Korea",
+        "Seoul Station",
+        "Supreme Court of Korea"
+      ],
+      "sources": [
+        {
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899934",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "부산일보",
+          "url": "https://busan.com/view/busan/view.php?code=2026121816571403155",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568790",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2661731",
+          "date": "2026-12-16"
+        },
+        {
+          "outlet": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261218000842",
+          "date": "2026-12-19"
+        }
+      ],
+      "check": [
+        "22·29일 본회의 계획은 민주당 발표로, 실제 개최 여부는 미정",
+        "보이콧 범위는 보도마다 표현 차이(전면 보이콧/인사청문회 제외)"
+      ],
+      "tags": [
+        "장외투쟁",
+        "국민의힘",
+        "더불어민주당",
+        "조희대탄핵",
+        "정점식"
+      ],
+      "as_of": "2026-12-19 06:50 기준"
+    }
+  ]
+}
