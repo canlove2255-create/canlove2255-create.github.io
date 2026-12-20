@@ -1,0 +1,60 @@
+{
+ "version": 202612201525,
+ "note": "first version",
+ "selfheal": {
+  "files": {
+   "selfheal.py": "cf7b19d3b01ac6b18f2d110b01bb0ee6599bf662bc0674f9eb1f249b64910ef1",
+   "selfheal_boot.py": "63fca7c387eaed70e76eaa6e772c8d02122c83497c220c95740f5d64fd7875a8"
+  }
+ },
+ "groups": {
+  "news": {
+   "marker": "news_shorts.py",
+   "files": {
+    "charts.py": "5121c766e410c3411f4c148e50e970da2e5f9f19fb4403ac82ff2a776b426c2d",
+    "news_shorts.py": "e010ddf766fe65d4af9b4e24ea19f4e01b9b2b1beed798cb44f14166571345c1",
+    "people.py": "d413a187b48430e6e3c853817bdde6878b00ef8471bb65fb1c58e2d6475a098a",
+    "photos.py": "7b62828059c84f925362c2a864272f902c154f562031c78f2937f56422e5c517",
+    "relogin.py": "615dd972a480e8bcf054ec8d1bd44876289a98b7b2b5b166c11e28f60fa4dc86",
+    "render.py": "e0f84dc6e98442225d929968eb79768765a67013c64750264870205a64cf1a27",
+    "setup_schedule.py": "acc9bafece6a653d594b6dfc5886851828a0a0fb873743a7e0368a37f6218ca4",
+    "tts.py": "b5925f95567c1b0590a85df88db4bcc6750d516dab5bca65170b55fce697341a",
+    "uploader.py": "27e7c20ade7bbce83960c225b948dc75eb55930f71d6989a120fa73bc4e832fc",
+    "writer.py": "10d4a2c871670b4522366b36aa0ade5ada99b2aacfaacbfbf989289ced4c8c80"
+   },
+   "defaults": {
+    "config.py": "461ba21b7de54c32d8f7bee0f9dcd255d6cb9a580c131224804a93d8aa4e25cc"
+   }
+  },
+  "weekly": {
+   "marker": "weekly_news.py",
+   "files": {
+    "weekly_news.py": "2efb7d5f4159cd9ee685c74f4dadf4887015029d52f3bd6116f12f4b6d516731",
+    "weekly_render.py": "a15408ce4736b971a016e719e6fdaf1b7e0f40f6d068361a997c5476c4605131",
+    "weekly_setup_schedule.py": "c1b24ddeed061833fe13fdb7c3117b3e1288145f04c455788be7fdec9514b9d5"
+   },
+   "defaults": {}
+  },
+  "growth": {
+   "marker": "growth_boost.py",
+   "files": {
+    "growth_boost.py": "79d5a7c552cf944677b874be11f42ac7d02d9dd6cc46c3cab910da07255c6a24"
+   },
+   "defaults": {}
+  },
+  "travel": {
+   "marker": "travel_auto.py",
+   "files": {
+    "couple.py": "05a49e6c33ce4b3410e19da0b9144588cb8518bdde41069595fcece1314df919",
+    "photos.py": "7b62828059c84f925362c2a864272f902c154f562031c78f2937f56422e5c517",
+    "render_clean.py": "68a32a7b9d62e4a3f4a4b4944300909ce14ad5dffc97d66b275009efdfc763b2",
+    "render_spots.py": "95e93c2afc127e7d84c020f259ac7b6a12549bd05f3b3b0cdd6a20ce1ad5eb2c",
+    "render_tip.py": "711c83242670184edf7d69d12dabf34fa2c6bd66da095b9d3f25343ca68e1061",
+    "setup_schedule_travel.py": "757f9ac6aa3434ad89a9ae0c827c5f64d1c4d313915f0ff4b32480271be62bf4",
+    "travel_auto.py": "0dca9609cfed5dc02a011202b58ded6e43a5cb04e7b154e085506709f49fc8c7",
+    "upload_shorts.py": "15c9528ec76d0f0bf8fcaa188e2f4cab9d44054c7a9c8f58b1bb3967606b7f10"
+   },
+   "defaults": {}
+  }
+ }
+}
