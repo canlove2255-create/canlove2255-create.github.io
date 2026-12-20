@@ -28,6 +28,43 @@ from zoneinfo import ZoneInfo
 
 import config
 
+# 옛날 config.py 에 없는 설정은 여기 기본값으로 채워 (네 config.py 에 있는 값은 그대로 둠)
+CONFIG_DEFAULTS = {
+    "CHANNEL_NAME": "오늘의 1분 뉴스",
+    "TIMEZONE": "Asia/Seoul",
+    "TTS_VOICE": "ko-KR-Neural2-C",
+    "TTS_SPEED": 1.12,
+    "ANCHORS": {"seoha": {"name": "서하", "voice": "ko-KR-Neural2-A"},
+                "jion": {"name": "지온", "voice": "ko-KR-Neural2-C"}},
+    "ANCHOR_BY_CATEGORY": {"정치": "seoha", "화제": "seoha", "증시": "jion"},
+    "CATEGORY_ID": "25",
+    "LANGUAGE": "ko",
+    "AI_DISCLOSURE": True,
+    "AUTO_REVIEW": "none",
+    "PUBLISH_MODE": "slots",
+    "SLOTS": ["12:00", "18:00", "21:00"],
+    "SCRIPT_SOURCE": "web",
+    "SCRIPT_URL": "https://raw.githubusercontent.com/canlove2255-create/canlove2255-create.github.io/main/scripts/{date}.json",
+    "GITHUB_REPO": "canlove2255-create/canlove2255-create.github.io",
+    "SCRIPT_BRANCH_PREFIX": "claude/",
+    "DRIVE_DIR": "",
+    "DRIVE_WAIT_MINUTES": 90,
+    "TOPICS": [("정치", 3)],
+    "CLAUDE_MODEL": "claude-opus-5-5",
+    "CLAUDE_EFFORT": "high",
+    "MAX_WEB_SEARCHES": 12,
+    "USE_PHOTOS": True,
+    "BGM_STYLE": "upbeat",
+    "TAG_LIMIT": 480,
+    "TAGS_COMMON": ["뉴스", "오늘뉴스", "뉴스요약", "1분뉴스", "속보", "시사", "이슈"],
+    "TAGS_BY_CATEGORY": {"정치": ["정치뉴스", "국회", "대통령", "여야", "더불어민주당", "국민의힘", "헌법재판소", "대법원"],
+                         "화제": ["사회뉴스", "사회", "화제"],
+                         "증시": ["경제뉴스", "증시", "코스피", "코스닥", "환율"]},
+}
+for _k, _v in CONFIG_DEFAULTS.items():
+    if not hasattr(config, _k):
+        setattr(config, _k, _v)
+
 BASE = Path(__file__).resolve().parent
 OUT = BASE / "output_weekly"
 HISTORY = BASE / "weekly_history.csv"
@@ -64,6 +101,16 @@ def load_keys():
     if not os.environ.get("GOOGLE_TTS_API_KEY"):
         print("   (keys.txt 에서 GOOGLE_TTS_API_KEY 를 못 찾았어. 찾은 파일: "
               + ", ".join(p.name for p in BASE.glob("keys*")) + ")")
+
+
+def _notify(msg):
+    try:
+        import uploader
+        if hasattr(uploader, "notify"):
+            return uploader.notify(msg)
+    except Exception:
+        pass
+    print(msg)
 
 
 def log(msg):
@@ -305,7 +352,7 @@ def run(args):
                 raise
             log("로그인 만료 → 알림 띄우고 30분 동안 로그인 기다림")
             import threading
-            threading.Thread(target=uploader.notify, daemon=True, args=(
+            threading.Thread(target=_notify, daemon=True, args=(
                 "유튜브 로그인이 만료됐어. 브라우저 창에서 뉴스 채널로 다시 로그인해 줘 (30분 안에).",)).start()
             youtube = uploader.get_youtube(interactive=True, wait_seconds=1800)
 
@@ -352,7 +399,7 @@ def run(args):
         row["status"] = "failed"
         add_history(row)
         log(f"업로드 실패: {str(e)[:300]}")
-        uploader.notify(f"주간 정리 영상 업로드 실패: {str(e)[:150]}")
+        _notify(f"주간 정리 영상 업로드 실패: {str(e)[:150]}")
         return
     row.update(video_id=vid, status="held" if hold else "scheduled",
                publish_at="" if hold else (when or datetime.now(TZ)).strftime("%Y-%m-%d %H:%M"))
@@ -361,7 +408,7 @@ def run(args):
         (f"{when:%m/%d %H:%M} 공개 예약" if when else "바로 공개")
     log(f"[{chname} 채널] {state}: {wk['title']} https://youtu.be/{vid}")
     if hold:
-        uploader.notify("주간 정리 영상을 비공개로 올렸어. 스튜디오에서 보고 괜찮으면 공개해 줘.\n"
+        _notify("주간 정리 영상을 비공개로 올렸어. 스튜디오에서 보고 괜찮으면 공개해 줘.\n"
                         + ", ".join(probs)[:200])
 
 
@@ -384,7 +431,7 @@ def main():
         if args.auto:
             try:
                 import uploader
-                uploader.notify(f"주간 정리 영상 자동 실행이 멈췄어: {str(e)[:150]}")
+                _notify(f"주간 정리 영상 자동 실행이 멈췄어: {str(e)[:150]}")
             except Exception:
                 pass
         else:

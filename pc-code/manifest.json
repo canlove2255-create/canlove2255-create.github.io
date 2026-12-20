@@ -1,6 +1,6 @@
 {
- "version": 202612201529,
- "note": "weekly: keys.txt 직접 읽기, 순매수 오탐 수정",
+ "version": 202612201536,
+ "note": "weekly: 옛 config 설정 전부 기본값으로 채움(TTS_SPEED 등), notify 안전",
  "selfheal": {
   "files": {
    "selfheal.py": "62311df84caf12e1784670b931cac9ff89897c4338f265b589912ed10f03215d",
@@ -29,7 +29,7 @@
   "weekly": {
    "marker": "weekly_news.py",
    "files": {
-    "weekly_news.py": "c6aed7995f57b0bce1ef3b21bb53d648562df6e0755a5e104c70389f880ed752",
+    "weekly_news.py": "5ef0efa3d8e2ef654b70f7db463c9750e8df199ee21ff17e4f9e1bdb79f06ac9",
     "weekly_render.py": "a15408ce4736b971a016e719e6fdaf1b7e0f40f6d068361a997c5476c4605131",
     "weekly_setup_schedule.py": "c1b24ddeed061833fe13fdb7c3117b3e1288145f04c455788be7fdec9514b9d5"
    },
