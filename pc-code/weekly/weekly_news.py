@@ -41,6 +41,31 @@ REPO = getattr(config, "GITHUB_REPO", "canlove2255-create/canlove2255-create.git
 PREFIX = getattr(config, "SCRIPT_BRANCH_PREFIX", "claude/")
 
 
+def load_keys():
+    """keys.txt (쇼츠랑 같은 파일)의 키를 읽어. 이름=값 줄만."""
+    import os
+    for name in ("keys.txt", "keys.txt.txt"):
+        f = BASE / name
+        if not f.exists():
+            continue
+        for enc in ("utf-8-sig", "cp949"):
+            try:
+                text = f.read_text(encoding=enc)
+                break
+            except UnicodeDecodeError:
+                continue
+        else:
+            continue
+        for line in text.splitlines():
+            if "=" in line and not line.strip().startswith("#"):
+                k, v = line.split("=", 1)
+                if v.strip().strip('"').strip("'"):
+                    os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+    if not os.environ.get("GOOGLE_TTS_API_KEY"):
+        print("   (keys.txt 에서 GOOGLE_TTS_API_KEY 를 못 찾았어. 찾은 파일: "
+              + ", ".join(p.name for p in BASE.glob("keys*")) + ")")
+
+
 def log(msg):
     line = f"[{datetime.now(TZ):%Y-%m-%d %H:%M}] {msg}"
     print(line)
@@ -348,11 +373,7 @@ def main():
     ap.add_argument("--file")
     ap.add_argument("--date", help="YYYY-MM-DD (기본: 이번 일요일)")
     args = ap.parse_args()
-    try:
-        from news_shorts import load_keys
-        load_keys()
-    except Exception:
-        pass
+    load_keys()
     import traceback
     try:
         run(args)
