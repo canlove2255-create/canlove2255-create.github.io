@@ -208,6 +208,8 @@ def build_from_shorts(d):
             data = None
         for tip in (data or {}).get("tips", []):
             place = (tip.get("place") or "").strip()
+            if str(tip.get("topic", "spot")).lower() == "tip":     # 지하철·편의점 같은 실용 꿀팁은 관광지 모음에서 뺌
+                continue
             if not place or place.lower() in seen:
                 continue
             seen.add(place.lower())
