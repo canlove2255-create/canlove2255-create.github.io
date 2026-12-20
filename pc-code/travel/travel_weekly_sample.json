@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-26",
+  "title": "4 Korea Spots This Week: Gamcheon, Bukchon & Daegu's Best Night View | Korea Travel Guide",
+  "screen_title": "4 Korea Spots This Week",
+  "week_label": "Dec 21 - 25",
+  "thumb_text": ["4 KOREA SPOTS", "THIS WEEK"],
+  "intro": [
+    "Four places in Korea worth your trip, from Busan and Seoul to Daegu.",
+    "For each one, you get how to get there and one tip that saves you time."
+  ],
+  "description_lead": "This week's Korea travel spots in one video: Gamcheon Culture Village, Bukchon Hanok Village, Apsan Park and Kim Gwang-seok Street.",
+  "chapters": [
+    {
+      "date": "2026-12-21", "id": "23",
+      "place": "Gamcheon Culture Village", "place_ko": "감천문화마을", "region": "Busan", "series": "Korea Spots",
+      "say_title": "Number one. Gamcheon Culture Village, in Busan.",
+      "lines": [
+        "This hillside village in Busan is painted in every color.",
+        "Refugees built homes here during the Korean War. Today it's full of art.",
+        {"text": "Take subway Line 1 to Toseong Station, exit 6, then a short local bus up the hill.",
+         "say": "Take subway line one to Toseong Station, exit six, then a short local bus up the hill."},
+        {"text": "Buy the 2,000 won stamp map at the information center and collect stamps.",
+         "say": "Buy the two thousand won stamp map at the information center and collect stamps."},
+        "The Little Prince statue is the top photo spot, so expect a short line.",
+        "And keep your voice down. People really live here."
+      ],
+      "facts": [{"label": "Getting there", "value": "Line 1 Toseong Stn, exit 6 + bus"},
+                {"label": "Stamp map", "value": "₩2,000"}],
+      "photos": ["Gamcheon Culture Village", "Gamcheon Culture Village art", "Gamcheon Culture Village panorama"],
+      "sources": ["https://www.ivisitkorea.com/busan-gamcheon-culture-village/"]
+    },
+    {
+      "date": "2026-12-22", "id": "25",
+      "place": "Bukchon Hanok Village", "place_ko": "북촌한옥마을", "region": "Seoul", "series": "Korea Spots",
+      "lines": [
+        "Bukchon is a neighborhood of traditional hanok houses between two palaces in Seoul.",
+        "Walk up the narrow alleys for the classic rooftop view over the city.",
+        {"text": "The closest stop is Anguk Station, Line 3, exit 2.",
+         "say": "The closest stop is Anguk Station, line three, exit two."},
+        "Go in the morning before the tour groups arrive.",
+        "This is a living neighborhood, so follow the posted visiting hours and stay quiet."
+      ],
+      "facts": [{"label": "Subway", "value": "Anguk Stn, Line 3, exit 2"}],
+      "photos": ["Bukchon Hanok Village", "Bukchon Hanok Village alley", "Bukchon Hanok Village Seoul"]
+    },
+    {
+      "date": "2026-12-21", "id": "24",
+      "place": "Apsan Park", "place_ko": "앞산공원", "region": "Daegu", "series": "Daegu",
+      "lines": [
+        "Want to see all of Daegu at once? Go up Apsan.",
+        "Apsan Park is a big mountain park right inside the city.",
+        {"text": "Ride the cable car up. Round trip is 14,000 won for adults.",
+         "say": "Ride the cable car up. A round trip is fourteen thousand won for adults."},
+        "From the observatory, the whole city spreads out below you.",
+        "Go around sunset for the city lights, and check the last ride time first."
+      ],
+      "facts": [{"label": "Cable car", "value": "₩14,000 round trip (adult)"},
+                {"label": "Best time", "value": "Sunset"}],
+      "photos": ["Apsan Daegu night view", "Apsan Park Daegu", "Apsan cable car"]
+    },
+    {
+      "date": "2026-12-22", "id": "26",
+      "place": "Kim Gwang-seok Street", "place_ko": "김광석다시그리기길", "region": "Daegu", "series": "Daegu",
+      "place_keywords": ["gwang-seok", "gwangseok", "김광석"],
+      "lines": [
+        "This free mural alley in Daegu honors the folk singer Kim Gwang-seok.",
+        "The walls are covered with paintings and his song lyrics.",
+        "It's a short walk, so pair it with a coffee nearby.",
+        "Come in the afternoon for the best light on the murals."
+      ],
+      "facts": [{"label": "Entry", "value": "Free"}],
+      "photos": ["Kim Gwang-seok Street", "Kim Gwangseok-gil Daegu", "김광석다시그리기길"]
+    }
+  ],
+  "outro": [
+    "That's this week's Korea spots.",
+    "Every spot was also a Short on this channel. The links are in the description.",
+    "Subscribe for a new Korea spot every day."
+  ],
+  "tags": ["Gamcheon Culture Village", "Bukchon Hanok Village", "Apsan Park", "Kim Gwang-seok Street", "Busan", "Seoul", "Daegu"],
+  "publish_time": "21:00",
+  "experiment": "sample"
+}

@@ -1,9 +1,9 @@
 {
- "version": 202612201536,
- "note": "weekly: 옛 config 설정 전부 기본값으로 채움(TTS_SPEED 등), keys.txt 직접 읽기 (pioq2u 202612201532 기준)",
+ "version": 202612201625,
+ "note": "travel: 여행 주간 롱폼 travel_weekly(토 13:40) 추가, selfheal TravelWeekly 자동 등록 (o1yy4l 202612201536 기준)",
  "selfheal": {
   "files": {
-   "selfheal.py": "63a7a87695ff2d6528093f7eeebd5417547e9867a45c023d442efba698628b16",
+   "selfheal.py": "215b6a38ebee0dfeb92f319993ab149063f1b5ce360e3f9a6278ed3d49401d73",
    "selfheal_boot.py": "63fca7c387eaed70e76eaa6e772c8d02122c83497c220c95740f5d64fd7875a8"
   }
  },
@@ -52,6 +52,8 @@
     "render_tip.py": "711c83242670184edf7d69d12dabf34fa2c6bd66da095b9d3f25343ca68e1061",
     "setup_schedule_travel.py": "757f9ac6aa3434ad89a9ae0c827c5f64d1c4d313915f0ff4b32480271be62bf4",
     "travel_auto.py": "0dca9609cfed5dc02a011202b58ded6e43a5cb04e7b154e085506709f49fc8c7",
+    "travel_weekly.py": "a8f6534ac3dac913807f7c848f51ecde8d423923e16808d344c60b3d0c29bbf7",
+    "travel_weekly_render.py": "6cec8a388ecd5a2417e15af4803f321f167d974738d2d2eb0c11335291febce5",
     "upload_shorts.py": "15c9528ec76d0f0bf8fcaa188e2f4cab9d44054c7a9c8f58b1bb3967606b7f10"
    },
    "defaults": {}

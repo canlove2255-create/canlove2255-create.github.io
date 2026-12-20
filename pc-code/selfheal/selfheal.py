@@ -21,6 +21,7 @@ PC 자동 작업 스스로 고치기 (selfheal) - 쭈야형 PC용. 파이썬 기
   python selfheal.py update          코드만 지금 최신으로
   python selfheal.py token           GitHub 토큰 다시 넣기
   python selfheal.py uninstall       원래 작업 스케줄러 설정으로 되돌리기
+  python selfheal.py adopt-travel-weekly   여행 주간 롱폼 작업(TravelWeekly)을 selfheal 로 연결
 """
 import hashlib
 import json
@@ -49,10 +50,12 @@ TOKEN_FILE = HOME / "github_token.txt"
 LOG_FILE = HOME / "selfheal_log.txt"
 BACKUP = HOME / "backup"
 DEFAULTS = HOME / "defaults"
-KNOWN_TASKS = ["NewsShorts", "NewsWeekly", "TravelShorts", "GrowthBoost"]
+KNOWN_TASKS = ["NewsShorts", "NewsWeekly", "TravelShorts", "GrowthBoost", "TravelWeekly"]
 # 작업 이름 → 그 작업이 쓰는 코드 묶음
 APP_GROUPS = {"NewsShorts": ["news"], "NewsWeekly": ["news", "weekly"],
-              "GrowthBoost": ["growth"], "TravelShorts": ["travel"]}
+              "GrowthBoost": ["growth"], "TravelShorts": ["travel"], "TravelWeekly": ["travel"]}
+# 여행 주간 롱폼: 여행 폴더에 travel_weekly.py 가 생기면 selfheal 이 알아서 작업을 만들어 줌 (매주 토요일)
+TRAVEL_WEEKLY_DAY, TRAVEL_WEEKLY_TIME = "SAT", "13:40"
 # 이 파일들은 PC 쪽 것을 절대 덮어쓰지 않음
 NEVER_TOUCH = {"config.py", "keys.txt", "token.json", "token_travel.json", "client_secret.json"}
 PIP_NAMES = {"PIL": "pillow", "cv2": "opencv-python", "googleapiclient": "google-api-python-client",
@@ -653,6 +656,10 @@ def check():
             run_app(app, why="rerun")
             ran.append(app)
             state = load_json(STATE_FILE, {})
+    try:
+        adopt_travel_weekly(apps)
+    except Exception as e:
+        say(f"여행 주간 작업 자동 등록 문제(다음 점검 때 다시): {e}")
     # 하루 한 번 PC 살아있음 기록
     if state.get("alive_day") != today:
         info = {"date": today, "time": now().isoformat(timespec="seconds"), "selfheal": SELFHEAL_VERSION,
@@ -664,6 +671,43 @@ def check():
             state["alive_day"] = today
             save_json(STATE_FILE, state)
     return 0
+
+
+def adopt_travel_weekly(apps, force=False):
+    """여행 쇼츠 폴더에 travel_weekly.py 가 있는데 TravelWeekly 작업이 없으면 → selfheal 로 도는 작업을 만듦.
+    작업 스케줄러에 이미 (bat 로) 있으면 실행 명령만 selfheal 로 바꿈. 사용자가 할 일 없음."""
+    if os.name != "nt" or "TravelShorts" not in apps:
+        return False
+    tf = Path(apps["TravelShorts"].get("folder", ""))
+    if not (tf / "travel_weekly.py").exists():
+        return False
+    xml = query_task_xml("TravelWeekly")
+    if "TravelWeekly" in apps and xml and not force:
+        return False
+    runner = sys.executable
+    if runner.lower().endswith("pythonw.exe") and Path(runner[:-5] + ".exe").exists():
+        runner = runner[:-5] + ".exe"
+    apps["TravelWeekly"] = {"folder": str(tf), "script": "travel_weekly.py", "args": ["--auto"],
+                            "python": apps["TravelShorts"].get("python"),
+                            "py_hint": apps["TravelShorts"].get("py_hint", "py -3")}
+    save_json(APPS_FILE, apps)
+    if xml and "selfheal.py" in xml:
+        return True
+    if xml:
+        (HOME / "original_tasks").mkdir(exist_ok=True)
+        (HOME / "original_tasks" / "TravelWeekly.xml").write_bytes(xml.encode("utf-16"))
+        ok, msg = rewrite_task("TravelWeekly", xml, runner)
+    else:
+        tr = f'"{runner}" "{HOME / "selfheal.py"}" run TravelWeekly'
+        r = subprocess.run(["schtasks", "/Create", "/F", "/SC", "WEEKLY", "/D", TRAVEL_WEEKLY_DAY, "/ST",
+                            TRAVEL_WEEKLY_TIME, "/TN", "TravelWeekly", "/TR", tr], capture_output=True)
+        ok, msg = r.returncode == 0, decode_any(r.stdout + r.stderr)
+        if ok:
+            x2 = query_task_xml("TravelWeekly")
+            if x2:
+                rewrite_task("TravelWeekly", x2, runner)     # 놓치면 켜질 때 실행 + 배터리 조건 끄기
+    say(f"여행 주간 롱폼 작업 TravelWeekly 등록: {'OK' if ok else '실패 ' + msg.strip()[:200]}")
+    return ok
 
 
 # ---------------------------------------------------------------- 설치
@@ -898,6 +942,12 @@ def install():
     state = load_json(STATE_FILE, {})
     ch = update_code(apps, state)
     print(f" 코드 업데이트: {', '.join(ch) if ch else '이미 최신이거나 받을 것 없음'}")
+    try:
+        if "TravelWeekly" not in apps and adopt_travel_weekly(apps):
+            print(" - TravelWeekly(여행 주간 롱폼, 매주 토요일): OK")
+            found += 1
+    except Exception as e:
+        print(f" - TravelWeekly 자동 등록 못 함: {e}")
     print(f"\n끝! 연결된 작업 {found}개. 앞으로 오류가 나면 PC가 먼저 고쳐 보고, 안 되면 Claude가 고쳐서 다시 돌려.")
     print(f"기록: {LOG_FILE}")
     return 0
@@ -934,6 +984,11 @@ def main():
             ch = update_code(load_json(APPS_FILE, {}), load_json(STATE_FILE, {}))
             print("업데이트:", ch or "없음")
             return 0
+        if c == "adopt-travel-weekly":
+            update_code(load_json(APPS_FILE, {}), load_json(STATE_FILE, {}), only_groups=["travel"])
+            ok = adopt_travel_weekly(load_json(APPS_FILE, {}), force=True)
+            print("여행 주간 작업 연결:", "OK" if ok else "안 됨 (TravelShorts 가 selfheal 에 없거나 travel_weekly.py 없음)")
+            return 0 if ok else 1
         if c == "token":
             return 0 if ask_token() else 1
         if c == "uninstall":
