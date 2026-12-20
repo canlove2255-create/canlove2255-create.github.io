@@ -1,9 +1,9 @@
 {
- "version": 202612201527,
- "note": "selfheal 첫 버전",
+ "version": 202612201532,
+ "note": "설치 오류(윈도우 경로 정규식) 수정",
  "selfheal": {
   "files": {
-   "selfheal.py": "62311df84caf12e1784670b931cac9ff89897c4338f265b589912ed10f03215d",
+   "selfheal.py": "63a7a87695ff2d6528093f7eeebd5417547e9867a45c023d442efba698628b16",
    "selfheal_boot.py": "63fca7c387eaed70e76eaa6e772c8d02122c83497c220c95740f5d64fd7875a8"
   }
  },

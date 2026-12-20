@@ -762,7 +762,7 @@ def parse_task(name, xml):
 
 def set_tag(xml, parent, tag, value):
     if re.search(fr"<{tag}>.*?</{tag}>", xml, re.S):
-        return re.sub(fr"<{tag}>.*?</{tag}>", f"<{tag}>{value}</{tag}>", xml, count=1, flags=re.S)
+        return re.sub(fr"<{tag}>.*?</{tag}>", lambda _m: f"<{tag}>{value}</{tag}>", xml, count=1, flags=re.S)
     return xml.replace(f"<{parent}>", f"<{parent}>\n    <{tag}>{value}</{tag}>", 1)
 
 
@@ -775,13 +775,13 @@ def rewrite_task(name, xml, runner_py):
     new_exec = (f"<Exec>\n      <Command>{esc(runner_py)}</Command>\n"
                 f"      <Arguments>{esc(chr(34) + str(HOME / 'selfheal.py') + chr(34))} run {name}</Arguments>\n"
                 f"      <WorkingDirectory>{esc(str(HOME))}</WorkingDirectory>\n    </Exec>")
-    x = re.sub(r"<Exec>.*?</Exec>", new_exec, xml, count=1, flags=re.S)
+    x = re.sub(r"<Exec>.*?</Exec>", lambda _m: new_exec, xml, count=1, flags=re.S)
     if "<Settings>" in x:
         x = set_tag(x, "Settings", "StartWhenAvailable", "true")
         x = set_tag(x, "Settings", "DisallowStartIfOnBatteries", "false")
         x = set_tag(x, "Settings", "StopIfGoingOnBatteries", "false")
         x = set_tag(x, "Settings", "WakeToRun", "true")
-    x = re.sub(r"^<\?xml[^>]*\?>", '<?xml version="1.0" encoding="UTF-16"?>', x.lstrip("\ufeff").lstrip())
+    x = re.sub(r"^<\?xml[^>]*\?>", lambda _m: '<?xml version="1.0" encoding="UTF-16"?>', x.lstrip("\ufeff").lstrip())
     f = HOME / f"_task_{name}.xml"
     f.write_bytes(x.encode("utf-16"))
     r = subprocess.run(["schtasks", "/Create", "/TN", name, "/XML", str(f), "/F"], capture_output=True)
@@ -898,13 +898,6 @@ def install():
     state = load_json(STATE_FILE, {})
     ch = update_code(apps, state)
     print(f" 코드 업데이트: {', '.join(ch) if ch else '이미 최신이거나 받을 것 없음'}")
-    if "NewsWeekly" in apps and now().weekday() == 6:
-        try:
-            a = input("\n 오늘(일요일) 주간 정리 영상을 지금 다시 만들까? (y = 응 / 엔터 = 아니) ").strip().lower()
-        except EOFError:
-            a = ""
-        if a.startswith("y"):
-            run_app("NewsWeekly", why="manual")
     print(f"\n끝! 연결된 작업 {found}개. 앞으로 오류가 나면 PC가 먼저 고쳐 보고, 안 되면 Claude가 고쳐서 다시 돌려.")
     print(f"기록: {LOG_FILE}")
     return 0
