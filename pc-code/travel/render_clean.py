@@ -78,7 +78,7 @@ class Clean:
         self.sr = self.narr[0][1]
         nd = [len(a) / self.sr for a, _ in self.narr]
         self.LEAD = 0.35
-        self.dur = [n + 0.75 for n in nd]; self.dur[-1] += 1.2
+        self.dur = [n + 0.5 for n in nd]; self.dur[-1] += 1.0  # 2026-12-20: 25초 안 목표
         self.start = np.cumsum([0] + self.dur[:-1]).tolist(); self.total = sum(self.dur)
         found = [None] * len(t['scenes'])
         try:

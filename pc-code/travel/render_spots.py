@@ -111,7 +111,7 @@ class Spots:
         self.sr = self.narr[0][1]
         nd = [len(a) / self.sr for a, _ in self.narr]
         self.LEAD = 0.35
-        self.dur = [x + 0.75 for x in nd]; self.dur[-1] += 1.2
+        self.dur = [x + 0.5 for x in nd]; self.dur[-1] += 1.0  # 2026-12-20: 25초 안 목표로 장면 사이 여유 줄임
         self.start = np.cumsum([0] + self.dur[:-1]).tolist(); self.total = sum(self.dur)
         self.pick_photos()
         self.shadow = {}

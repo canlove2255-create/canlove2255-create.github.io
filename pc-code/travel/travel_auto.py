@@ -35,7 +35,7 @@ LOOKAHEAD_DAYS = 3                     # 오늘부터 며칠 뒤 대본까지 �
 VOICE = "af_heart"                     # Kokoro 목소리 (Mina)
 SPEED = 1.1
 ADD_AFFILIATE_ENDING = True            # 마지막에 제휴 안내 한 장면 자동 추가 (자막+음성)
-AFFILIATE_SAY = "Travel essentials are linked in my profile. Some are affiliate links, I may earn a commission at no extra cost to you."
+AFFILIATE_SAY = "Travel links in my profile. Some are affiliate links."  # 2026-12-20 짧게(25초 목표). 자세한 제휴 안내는 설명란 첫 줄
 AFFILIATE_LABEL = "Link in profile"
 DESC_FIRST_LINE = ("Korea travel essentials (eSIM, airport train, tours): linktr.ee/koreatravelhacks.tips. "
                    "Tap the channel name for the link. Some are affiliate links; I may earn a commission "

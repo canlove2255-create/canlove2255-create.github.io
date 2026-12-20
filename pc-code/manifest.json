@@ -1,6 +1,6 @@
 {
- "version": 202612201632,
- "note": "travel_weekly: 쇼츠로 직접 만들 때 topic=tip(실용 꿀팁) 대본 제외",
+ "version": 202612201643,
+ "note": "travel: 25초 목표 - 장면 여유 0.75→0.5초, 제휴 장면 문구 짧게",
  "selfheal": {
   "files": {
    "selfheal.py": "215b6a38ebee0dfeb92f319993ab149063f1b5ce360e3f9a6278ed3d49401d73",
@@ -47,11 +47,11 @@
    "files": {
     "couple.py": "05a49e6c33ce4b3410e19da0b9144588cb8518bdde41069595fcece1314df919",
     "photos.py": "7b62828059c84f925362c2a864272f902c154f562031c78f2937f56422e5c517",
-    "render_clean.py": "68a32a7b9d62e4a3f4a4b4944300909ce14ad5dffc97d66b275009efdfc763b2",
-    "render_spots.py": "95e93c2afc127e7d84c020f259ac7b6a12549bd05f3b3b0cdd6a20ce1ad5eb2c",
+    "render_clean.py": "8544187cc41e5535c2737fcb728043b461b43e0983b03bc66280029ea12ecbc9",
+    "render_spots.py": "82a681098d658dec4005452d1ec27ed811d1af7ae3f9c4621fec285f4bde33f5",
     "render_tip.py": "711c83242670184edf7d69d12dabf34fa2c6bd66da095b9d3f25343ca68e1061",
     "setup_schedule_travel.py": "757f9ac6aa3434ad89a9ae0c827c5f64d1c4d313915f0ff4b32480271be62bf4",
-    "travel_auto.py": "0dca9609cfed5dc02a011202b58ded6e43a5cb04e7b154e085506709f49fc8c7",
+    "travel_auto.py": "18821e87e1a4c76802ac6b2153119377011b87c3cf7d4fac9e4391cd6bab303b",
     "travel_weekly.py": "88602f1fcd8634c8b9299ca061d9bda6acd8ee3580c274d7a1c1be9537537df4",
     "travel_weekly_render.py": "6cec8a388ecd5a2417e15af4803f321f167d974738d2d2eb0c11335291febce5",
     "upload_shorts.py": "15c9528ec76d0f0bf8fcaa188e2f4cab9d44054c7a9c8f58b1bb3967606b7f10"
