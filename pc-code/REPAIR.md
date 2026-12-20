@@ -1,0 +1,39 @@
+# PC 코드 자동 수리 규칙 (Claude 예약 작업과 다른 스레드용)
+
+쭈야형 Windows PC의 자동 작업 4개(NewsShorts, NewsWeekly, TravelShorts, GrowthBoost)는
+`selfheal.py run 작업이름`으로 실행된다. 실행 전에 이 저장소의 `pc-code/`에서 코드를 받아 덮어쓴다.
+
+## PC가 코드를 고르는 법
+- `main`과 모든 `claude/*` 브랜치의 `pc-code/manifest.json`을 보고 `version`이 가장 높은 브랜치의 파일을 받는다.
+- 그래서 코드를 고칠 때는 **반드시 버전이 가장 높은 브랜치의 pc-code를 출발점으로** 삼아 내 브랜치에 복사한 뒤 고치고,
+  `python pc-code/tools/make_manifest.py "무엇을 고쳤는지"`로 manifest를 다시 만들어 push한다. (다른 스레드의 수정을 덮어쓰지 않게)
+- PC의 `config.py`, `keys.txt`, 토큰 파일은 절대 덮어쓰지 않는다. `pc-code/news/config.py`는 **기본값 전용**:
+  PC config.py에 없는 대문자 설정만 이 값으로 채워진다. 새 설정을 추가하면 여기에도 꼭 넣는다.
+- 코드는 옛 config에서도 돌아가게 `getattr(config, "이름", 기본값)`을 쓰고, 사진·차트·썸네일 같은 선택 기능은 실패해도
+  건너뛰고 영상은 계속 만든다(try/except + 로그).
+- 새 파이썬 패키지가 필요하면 PC가 `No module named`를 보고 pip로 자동 설치한다(이름이 다르면 selfheal.py PIP_NAMES에 추가).
+
+## 묶음 → PC 폴더
+- news, weekly, growth → 뉴스 쇼츠 폴더 (news_shorts.py 있는 곳)
+- travel → 여행 업로더 폴더 (travel_auto.py 있는 곳, .venv-travel 파이썬 3.13)
+- selfheal → C:\Users\이름\selfheal (selfheal 자신도 자동 업데이트됨)
+
+## PC가 올리는 기록 (브랜치 `pc-logs`, 읽기만)
+- `status/작업이름.json`: 매 실행 결과(ok/warn/fail), 시도 횟수, PC가 스스로 한 수리, 설치된 코드 버전
+- `status/_pc.json`: 하루 한 번 PC 켜짐 기록
+- `errors/YYYY-MM-DD_HHMM_작업이름_fail|warn.md`: 오류 보고(화면 출력, 이번 실행의 로그, PC 파일 해시, config 설정 이름)
+
+## 수리 순서 (예약 작업이 하루 두 번)
+1. `gh api "repos/canlove2255-create/canlove2255-create.github.io/contents/errors?ref=pc-logs"`로 보고 목록을 보고,
+   `/mnt/project-files/selfheal/processed.txt`에 없는 것만 읽는다.
+2. 원인별:
+   - 코드 버그(AttributeError, KeyError, TypeError, 옛 config 등) → 최고 버전 pc-code에서 고치고, `py_compile`과 가능한 테스트
+     (`weekly_news.py --test`, 렌더 함수 직접 호출 등)를 컨테이너에서 돌린 뒤 manifest 갱신 + push.
+     PC는 매시간 점검에서 새 버전을 보고 실패했던 작업을 그날 다시 돌린다(하루 2번까지).
+   - 로그인 만료(invalid_grant, RefreshError) / 유튜브 한도 / 채널 인증 → 코드로 못 고침. 사용자에게 할 일 한 줄로 알림.
+   - warn(일부만 실패) → 같은 경고가 2번 이상 반복될 때만 고친다.
+3. `status/*.json`의 last_run으로 예정 시간에 안 돈 작업(PC 꺼짐 추정)을 찾는다: NewsShorts 매일 07:30, TravelShorts 매일 12:10쯤,
+   GrowthBoost 매일 13:20, NewsWeekly 일 09:30. 작업은 PC가 켜지면 놓친 실행을 바로 하도록 설정돼 있다. 이틀 넘게 기록이 없으면 알림.
+4. 처리한 보고 파일 이름을 processed.txt에 추가하고, 배운 점은 `/mnt/project-files/selfheal/lessons.md`에 한 줄씩 남긴다
+   (같은 종류 오류를 미리 막는 데 씀).
+5. 고친 파일은 `/mnt/project-files/`의 해당 원본 폴더(news-shorts/, news-weekly/src/, travel-auto/pkg/, growth/pkg/)에도 복사한다.

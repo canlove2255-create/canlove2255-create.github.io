@@ -1,9 +1,9 @@
 {
- "version": 202612201525,
- "note": "first version",
+ "version": 202612201527,
+ "note": "selfheal 첫 버전",
  "selfheal": {
   "files": {
-   "selfheal.py": "cf7b19d3b01ac6b18f2d110b01bb0ee6599bf662bc0674f9eb1f249b64910ef1",
+   "selfheal.py": "62311df84caf12e1784670b931cac9ff89897c4338f265b589912ed10f03215d",
    "selfheal_boot.py": "63fca7c387eaed70e76eaa6e772c8d02122c83497c220c95740f5d64fd7875a8"
   }
  },

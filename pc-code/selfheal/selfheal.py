@@ -898,6 +898,13 @@ def install():
     state = load_json(STATE_FILE, {})
     ch = update_code(apps, state)
     print(f" 코드 업데이트: {', '.join(ch) if ch else '이미 최신이거나 받을 것 없음'}")
+    if "NewsWeekly" in apps and now().weekday() == 6:
+        try:
+            a = input("\n 오늘(일요일) 주간 정리 영상을 지금 다시 만들까? (y = 응 / 엔터 = 아니) ").strip().lower()
+        except EOFError:
+            a = ""
+        if a.startswith("y"):
+            run_app("NewsWeekly", why="manual")
     print(f"\n끝! 연결된 작업 {found}개. 앞으로 오류가 나면 PC가 먼저 고쳐 보고, 안 되면 Claude가 고쳐서 다시 돌려.")
     print(f"기록: {LOG_FILE}")
     return 0
@@ -913,6 +920,11 @@ def uninstall():
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(errors="replace")
+        except Exception:
+            pass
     args = sys.argv[1:]
     if not args:
         print(__doc__)
