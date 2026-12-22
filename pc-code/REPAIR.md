@@ -46,3 +46,7 @@
 - 기다릴 것(대본 등)이 아직 없으면 스크립트가 `[RETRY_LATER]`를 출력하고 정상 종료 → selfheal이 결과를 `wait`로 두고 매시간 점검에서 21시 전까지 다시 실행(재시도 땐 NEWS_WAIT_MINUTES=10). selfheal이 없으면 news_shorts.py가 `NewsShortsRetry` 1회 작업을 1시간 뒤로 만든다.
 - 같은 날 다시 실행돼도 history.csv에 오늘 scheduled/held인 headline은 다시 올리지 않는다(다른 앱도 재실행 시 중복 방지 필수).
 - PC는 코드를 raw.githubusercontent.com/<sha>/... 로 받는다(토큰 없어도 API 한도 문제 없음).
+
+## 저녁 뉴스는 오후 최신 대본으로 (12/22)
+- 아침 NewsShorts 는 첫 영상(12시)만 올리고, 18시·21시 몫은 아침 대본을 예비로 넣어 뉴스 폴더 `pending_pm.json` 에 남긴다. selfheal `check()` 가 15시부터 매시간 NewsShorts 를 다시 실행해 `scripts/날짜-pm.json`(오후 대본)으로 만들고, 공개 100분 전까지 없으면 예비로 올린다.
+- 어제 15~19시대에 점검이 돈 기록(state.json `pm_seen`)이 없으면 미루지 않고 아침에 다 올린다(PC 를 오후에 끄는 날 대비). 끄려면 config `EVENING_UPDATE=False`.

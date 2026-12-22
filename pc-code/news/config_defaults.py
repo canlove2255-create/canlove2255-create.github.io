@@ -16,6 +16,7 @@ CONFIG_DEFAULTS = {
     "AUTO_REVIEW": "none",
     "PUBLISH_MODE": "slots",
     "SLOTS": ["12:00", "18:00", "21:00"],
+    "EVENING_UPDATE": True,
     "SCRIPT_SOURCE": "web",
     "SCRIPT_URL": "https://raw.githubusercontent.com/canlove2255-create/canlove2255-create.github.io/main/scripts/{date}.json",
     "GITHUB_REPO": "canlove2255-create/canlove2255-create.github.io",

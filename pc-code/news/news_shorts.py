@@ -27,7 +27,7 @@ import os
 import subprocess
 import sys
 import webbrowser
-from datetime import datetime
+from datetime import datetime, timedelta
 from html import escape
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -131,12 +131,12 @@ def _branch_urls(requests, date, seen_file):
     return names, [(n, f"https://raw.githubusercontent.com/{repo}/{n}/scripts/{date}.json") for n in fresh]
 
 
-def web_stories(wait_minutes=0):
+def web_stories(wait_minutes=0, suffix=""):
     """인터넷(GitHub)에서 오늘 대본을 받아와. main 에 없으면 claude/... 브랜치에서 찾아.
-    받은 파일은 scripts 폴더에도 저장."""
+    받은 파일은 scripts 폴더에도 저장. suffix="-pm" 이면 오후에 새로 쓴 대본."""
     import time
     import requests
-    date = f"{datetime.now(TZ):%Y-%m-%d}"
+    date = f"{datetime.now(TZ):%Y-%m-%d}{suffix}"
     local = BASE / "scripts" / f"{date}.json"
     if local.exists():                      # 직접 넣어둔 파일이 있으면 그걸 써
         return json.loads(local.read_text(encoding="utf-8-sig"))["stories"]
@@ -433,7 +433,6 @@ RETRY_UNTIL_HOUR = 21          # 대본이 늦으면 이 시각 전까지 1시�
 def schedule_retry():
     """대본이 아직 없을 때: 1시간 뒤 다시 실행되게 해 둠. 다시 할 수 있으면 True.
     selfheal 로 돌 때는 selfheal 이 매시간 점검에서 다시 돌려 주고, 아니면 윈도우 작업 하나를 잠깐 만들어."""
-    from datetime import timedelta
     nxt = datetime.now(TZ) + timedelta(minutes=60)
     if nxt.hour >= RETRY_UNTIL_HOUR or nxt.date() != datetime.now(TZ).date():
         log("대본이 오늘 늦게까지 안 와서 오늘은 포기")
@@ -459,27 +458,158 @@ def schedule_retry():
     return ok
 
 
-def auto_run():
-    """예약 실행용: 질문 없이 대본 → 영상 → 업로드."""
+def login_youtube(uploader):
+    """로그인 확인. 만료됐으면 알림 띄우고 브라우저 로그인을 30분 기다려 줌."""
+    try:
+        return uploader.get_youtube(interactive=False)
+    except RuntimeError:
+        log("로그인 만료 → 알림 띄우고 30분 동안 로그인 기다림")
+        import threading
+        threading.Thread(target=uploader.notify, daemon=True, args=(
+            "유튜브 로그인이 만료됐어. 브라우저 창에서 뉴스 채널로 다시 로그인해 줘 (30분 안에).",)).start()
+        return uploader.get_youtube(interactive=True, wait_seconds=1800)
+
+
+def uploaded_today():
+    """오늘 이미 올린 뉴스 제목들 (다시 실행돼도 또 안 올리게)."""
+    day = f"{datetime.now(TZ):%Y-%m-%d}"
+    return {h.get("headline") for h in load_history()
+            if h.get("date") == day and h.get("status") in ("scheduled", "held")}
+
+
+def make_and_upload(s, mp4, youtube, taken, slot=None):
+    """영상 하나 만들어 올리기. 결과: "ok" / "failed"(이 영상만 실패) / "stop"(업로드 자체가 막힘).
+    slot 을 주면 그 시간에, 이미 지났으면 다음 빈 시간에 공개."""
     import render
     import tts
     import uploader
     from googleapiclient.errors import HttpError
+    probs = validate(s)
+    hold = bool(probs) or config.AUTO_REVIEW == "manual"
+    row = {"date": datetime.now(TZ).strftime("%Y-%m-%d"), "category": s["category"], "headline": s["headline"],
+           "title": s["title"], "file": "", "status": "", "publish_at": "", "video_id": ""}
+    try:
+        render.render(s, mp4, tts.speak)
+        row["file"] = str(mp4.relative_to(BASE))
+        when = None
+        if not hold:                                         # None = 바로 공개
+            t = slot_time(slot) if slot else None
+            ok = t and t > datetime.now(TZ) + timedelta(minutes=20) and t not in taken
+            when = t if ok else uploader.next_slot(taken)
+        if when:
+            taken.add(when)
+        vid, ch = uploader.upload(youtube, mp4, s, when, hold=hold)
+    except HttpError as e:
+        log(f"업로드 실패 ({s['headline']}): {str(e)[:200]}")
+        row["status"] = "failed"
+        add_history(row)
+        return "stop"
+    except Exception as e:
+        log(f"실패 ({s['headline']}): {e}")
+        row["status"] = "failed"
+        add_history(row)
+        return "failed"
+    row.update(video_id=vid, status="held" if hold else "scheduled",
+               publish_at="" if hold else (when or datetime.now(TZ)).strftime("%Y-%m-%d %H:%M"))
+    add_history(row)
+    why = (" / 이유: " + ", ".join(probs)) if probs else ""
+    state = "비공개 보관" if hold else (f"{when:%H:%M} 공개 예약" if when else "바로 공개")
+    log(f"[{ch} 채널] {state}: {s['title']} "
+        f"https://youtube.com/shorts/{vid}{why}")
+    return "ok"
+
+
+# ---------------------------------------------------------------- 저녁 영상은 오후 최신 뉴스로
+# 아침엔 첫 영상만 올리고 저녁 것(18시·21시)은 아침 대본을 '예비'로 pending_pm.json 에 남겨 둠.
+# selfheal 매시간 점검이 다시 실행하면 오후 대본(scripts/날짜-pm.json)으로 만들고,
+# 공개 100분 전까지 오후 대본이 없으면 예비로 만들어 올림 → 어느 쪽이든 하루 3개.
+PENDING = BASE / "pending_pm.json"
+PM_DEADLINE_MINUTES = 100
+
+
+def slot_time(slot):
+    hh, mm = map(int, slot.split(":"))
+    return datetime.now(TZ).replace(hour=hh, minute=mm, second=0, microsecond=0)
+
+
+def load_pending():
+    """오늘 저녁 몫. 없으면 None."""
+    try:
+        d = json.loads(PENDING.read_text(encoding="utf-8"))
+        return d if d.get("date") == f"{datetime.now(TZ):%Y-%m-%d}" else None
+    except (OSError, ValueError):
+        return None
+
+
+def save_pending(d):
+    tmp = PENDING.with_suffix(".tmp")
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+    os.replace(tmp, PENDING)
+
+
+def can_hold_evening():
+    """저녁 몫을 미뤄도 되는지. 어제 오후에 PC 가 켜져 있었을 때만(selfheal 이 알려 줌), 아니면 아침에 다 올림."""
+    return (os.environ.get("SELFHEAL_PM") == "1" and getattr(config, "EVENING_UPDATE", True)
+            and config.SCRIPT_SOURCE == "web" and config.PUBLISH_MODE == "slots"
+            and len(config.SLOTS) >= 2 and datetime.now(TZ) < slot_time(config.SLOTS[0]))
+
+
+def evening_run(pending):
+    """저녁 몫 만들기 (오후 대본 우선, 없으면 예비)."""
+    todo = [e for e in pending["slots"] if not e.get("done")]
+    if not todo:
+        log("오늘 영상은 이미 다 올렸어")
+        return
+    try:
+        fresh = web_stories(0, suffix="-pm")
+    except Exception:
+        fresh = []
+    if fresh:
+        # 오후 대본은 순서대로 저녁 시간에 하나씩
+        for e, s in zip(pending["slots"], fresh):
+            e["fresh"] = s
+    now = datetime.now(TZ)
+    due = [e for e in todo if e.get("fresh")
+           or now >= slot_time(e["slot"]) - timedelta(minutes=PM_DEADLINE_MINUTES)]
+    if not due:
+        log("오후 최신 대본을 아직 기다리는 중")
+        return
+    import uploader
+    log(f"저녁 영상 {len(due)}개 만들기 ({'오후 최신 대본' if fresh else '아침에 써 둔 예비 대본'})")
+    youtube = login_youtube(uploader)
+    day_dir = OUT / f"{now:%Y-%m-%d_%H%M}-pm"
+    day_dir.mkdir(parents=True, exist_ok=True)
+    taken = taken_slots()
+    for n, e in enumerate(due, 1):
+        done = uploaded_today()
+        cands = [s for s in (e.get("fresh"), e.get("backup")) if s and s.get("headline") not in done]
+        cands.sort(key=lambda s: bool(validate(s)))          # 검사에 걸린 대본은 뒤로
+        result = "failed"
+        for k, s in enumerate(cands):
+            result = make_and_upload(s, day_dir / f"{n:02d}{'ab'[k]}-{s['category']}.mp4", youtube, taken, e["slot"])
+            if result != "failed":
+                break
+        e["tries"] = e.get("tries", 0) + 1
+        e["done"] = result == "ok" or not cands or e["tries"] >= 2
+        save_pending(pending)
+        if result == "stop":
+            break
+    log("저녁 영상 끝")
+
+
+def auto_run():
+    """예약 실행용: 질문 없이 대본 → 영상 → 업로드."""
+    import uploader
 
     today = datetime.now(TZ)
+    pending = load_pending()
+    if pending:                              # 아침 몫은 끝났고 저녁 몫만 남은 날
+        return evening_run(pending)
     day_dir = OUT / today.strftime("%Y-%m-%d_%H%M")
     day_dir.mkdir(parents=True, exist_ok=True)
     log("자동 실행 시작")
     try:
-        # 로그인부터 확인. 만료됐으면 알림 띄우고 브라우저 로그인을 30분 기다려 줌
-        try:
-            youtube = uploader.get_youtube(interactive=False)
-        except RuntimeError:
-            log("로그인 만료 → 알림 띄우고 30분 동안 로그인 기다림")
-            import threading
-            threading.Thread(target=uploader.notify, daemon=True, args=(
-                "유튜브 로그인이 만료됐어. 브라우저 창에서 뉴스 채널로 다시 로그인해 줘 (30분 안에).",)).start()
-            youtube = uploader.get_youtube(interactive=True, wait_seconds=1800)
+        youtube = login_youtube(uploader)    # 로그인부터 확인
         if config.SCRIPT_SOURCE in ("drive", "web"):
             wait = int(os.environ.get("NEWS_WAIT_MINUTES", config.DRIVE_WAIT_MINUTES))
             stories = get_stories(wait)
@@ -493,8 +623,7 @@ def auto_run():
         uploader.notify(f"오늘 뉴스 쇼츠 자동 실행이 멈췄어: {e}")
         return
     # 같은 날 다시 실행돼도 이미 올린 뉴스는 다시 안 올림
-    done = {h.get("headline") for h in load_history()
-            if h.get("date") == today.strftime("%Y-%m-%d") and h.get("status") in ("scheduled", "held")}
+    done = uploaded_today()
     if done:
         before = len(stories)
         stories = [s for s in stories if s.get("headline") not in done]
@@ -507,37 +636,17 @@ def auto_run():
                                           encoding="utf-8")
     review_html(stories, day_dir / "review.html")
     log(f"대본 {len(stories)}개 ({config.SCRIPT_SOURCE})")
+    if not done and len(stories) > 1 and can_hold_evening():
+        later = stories[1:]
+        save_pending({"date": today.strftime("%Y-%m-%d"),
+                      "slots": [{"slot": t, "backup": later[i] if i < len(later) else None}
+                                for i, t in enumerate(config.SLOTS[1:3])]})
+        stories = stories[:1]
+        log("저녁 영상은 오후 최신 뉴스로 만들게 남겨 둠")
     taken = taken_slots()
     for i, s in enumerate(stories, 1):
-        probs = validate(s)
-        hold = bool(probs) or config.AUTO_REVIEW == "manual"
-        row = {"date": today.strftime("%Y-%m-%d"), "category": s["category"], "headline": s["headline"],
-               "title": s["title"], "file": "", "status": "", "publish_at": "", "video_id": ""}
-        try:
-            mp4 = day_dir / f"{i:02d}-{s['category']}.mp4"
-            render.render(s, mp4, tts.speak)
-            row["file"] = str(mp4.relative_to(BASE))
-            when = None if hold else uploader.next_slot(taken)   # None = 바로 공개
-            if when:
-                taken.add(when)
-            vid, ch = uploader.upload(youtube, mp4, s, when, hold=hold)
-        except HttpError as e:
-            log(f"업로드 실패 ({s['headline']}): {str(e)[:200]}")
-            row["status"] = "failed"
-            add_history(row)
+        if make_and_upload(s, day_dir / f"{i:02d}-{s['category']}.mp4", youtube, taken) == "stop":
             break
-        except Exception as e:
-            log(f"실패 ({s['headline']}): {e}")
-            row["status"] = "failed"
-            add_history(row)
-            continue
-        row.update(video_id=vid, status="held" if hold else "scheduled",
-                   publish_at="" if hold else (when or datetime.now(TZ)).strftime("%Y-%m-%d %H:%M"))
-        add_history(row)
-        why = (" / 이유: " + ", ".join(probs)) if probs else ""
-        state = "비공개 보관" if hold else (f"{when:%H:%M} 공개 예약" if when else "바로 공개")
-        log(f"[{ch} 채널] {state}: {s['title']} "
-            f"https://youtube.com/shorts/{vid}{why}")
     log("자동 실행 끝")
     age = uploader.login_age_days()
     if age is not None and age >= 5.5:

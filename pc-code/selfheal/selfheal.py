@@ -38,7 +38,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-SELFHEAL_VERSION = 2
+SELFHEAL_VERSION = 3
 REPO = "canlove2255-create/canlove2255-create.github.io"
 LOG_BRANCH = "pc-logs"
 CODE_DIR = "pc-code"
@@ -403,6 +403,21 @@ def new_log_text(folder, before):
     return texts
 
 
+def afternoon_alive():
+    """어제 오후(15~19시대)에 이 PC 에서 매시간 점검이 돌았나 → 그럼 저녁 영상을 오후로 미뤄도 안전."""
+    y = (now() - timedelta(days=1)).strftime("%Y-%m-%d")
+    return y in load_json(STATE_FILE, {}).get("pm_seen", [])
+
+
+def news_evening_pending(apps):
+    """뉴스 폴더에 오늘 저녁 몫(pending_pm.json)이 남아 있나."""
+    if "NewsShorts" not in apps:
+        return False
+    d = load_json(Path(apps["NewsShorts"].get("folder", "")) / "pending_pm.json", {})
+    return (d.get("date") == now().strftime("%Y-%m-%d")
+            and any(not e.get("done") for e in d.get("slots", [])))
+
+
 def run_once(app, apps):
     a = apps[app]
     folder = Path(a["folder"])
@@ -413,7 +428,8 @@ def run_once(app, apps):
     defaults_dir = DEFAULTS / APP_GROUPS.get(app, ["news"])[0]
     cmd = [py, str(boot), a["script"], *a.get("args", [])]
     env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8",
-               SELFHEAL_DEFAULTS=str(defaults_dir), SELFHEAL_APP=app)
+               SELFHEAL_DEFAULTS=str(defaults_dir), SELFHEAL_APP=app,
+               SELFHEAL_PM="1" if afternoon_alive() else "0")
     before = log_files(folder)
     start = now()
     say(f"[{app}] 실행: {Path(py).name} {a['script']} {' '.join(a.get('args', []))}")
@@ -654,6 +670,14 @@ def check():
     latest = state.get("latest_seen", 0)
     today = now().strftime("%Y-%m-%d")
     ran = []
+    if 15 <= now().hour < 20 and today not in state.get("pm_seen", []):
+        state["pm_seen"] = (state.get("pm_seen", []) + [today])[-7:]
+        save_json(STATE_FILE, state)
+    if now().hour >= 15 and news_evening_pending(apps):
+        say("[NewsShorts] 저녁 뉴스 영상: 오후 최신 대본 확인")
+        run_app("NewsShorts", why="evening")
+        ran.append("NewsShorts")
+        state = load_json(STATE_FILE, {})
     for app in apps:
         st = state.get("apps", {}).get(app, {})
         if st.get("last_result") == "wait":
