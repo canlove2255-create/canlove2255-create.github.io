@@ -1,6 +1,6 @@
 # PC 코드 자동 수리 규칙 (Claude 예약 작업과 다른 스레드용)
 
-쭈야형 Windows PC의 자동 작업 4개(NewsShorts, NewsWeekly, TravelShorts, GrowthBoost)는
+쭈야형 Windows PC의 자동 작업 5개(NewsShorts, NewsWeekly, TravelShorts, GrowthBoost, TravelWeekly)는
 `selfheal.py run 작업이름`으로 실행된다. 실행 전에 이 저장소의 `pc-code/`에서 코드를 받아 덮어쓴다.
 
 ## PC가 코드를 고르는 법
@@ -17,6 +17,9 @@
 - news, weekly, growth → 뉴스 쇼츠 폴더 (news_shorts.py 있는 곳)
 - travel → 여행 업로더 폴더 (travel_auto.py 있는 곳, .venv-travel 파이썬 3.13)
 - selfheal → C:\Users\이름\selfheal (selfheal 자신도 자동 업데이트됨)
+- TravelWeekly(여행 주간 롱폼)는 travel 묶음의 travel_weekly.py·travel_weekly_render.py 를 씀. 여행 폴더에 travel_weekly.py 가
+  생기면 selfheal 매시간 점검이 TravelWeekly 작업(토 13:40)을 자동으로 만듦. 테스트: `python travel_weekly.py --test`
+  (travel_weekly_sample.json + 가짜 음성). 설정은 travel_auto 에 없어도 travel_weekly.py DEFAULTS 로 돌아감.
 
 ## PC가 올리는 기록 (브랜치 `pc-logs`, 읽기만)
 - `status/작업이름.json`: 매 실행 결과(ok/warn/fail), 시도 횟수, PC가 스스로 한 수리, 설치된 코드 버전
@@ -33,7 +36,13 @@
    - 로그인 만료(invalid_grant, RefreshError) / 유튜브 한도 / 채널 인증 → 코드로 못 고침. 사용자에게 할 일 한 줄로 알림.
    - warn(일부만 실패) → 같은 경고가 2번 이상 반복될 때만 고친다.
 3. `status/*.json`의 last_run으로 예정 시간에 안 돈 작업(PC 꺼짐 추정)을 찾는다: NewsShorts 매일 07:30, TravelShorts 매일 12:10쯤,
-   GrowthBoost 매일 13:20, NewsWeekly 일 09:30. 작업은 PC가 켜지면 놓친 실행을 바로 하도록 설정돼 있다. 이틀 넘게 기록이 없으면 알림.
+   GrowthBoost 매일 13:20, NewsWeekly 일 09:30, TravelWeekly 토 13:40. 작업은 PC가 켜지면 놓친 실행을 바로 하도록 설정돼 있다. 이틀 넘게 기록이 없으면 알림.
 4. 처리한 보고 파일 이름을 processed.txt에 추가하고, 배운 점은 `/mnt/project-files/selfheal/lessons.md`에 한 줄씩 남긴다
    (같은 종류 오류를 미리 막는 데 씀).
 5. 고친 파일은 `/mnt/project-files/`의 해당 원본 폴더(news-shorts/, news-weekly/src/, travel-auto/pkg/, growth/pkg/)에도 복사한다.
+
+## 12/22 추가 규칙
+- 뉴스 묶음의 모든 모듈은 `import config` 다음에 `config_defaults.fill(config)`를 부른다. 새 설정은 `pc-code/news/config_defaults.py`의 CONFIG_DEFAULTS에도 꼭 넣는다(옛 config.py로도 안 멈추게).
+- 기다릴 것(대본 등)이 아직 없으면 스크립트가 `[RETRY_LATER]`를 출력하고 정상 종료 → selfheal이 결과를 `wait`로 두고 매시간 점검에서 21시 전까지 다시 실행(재시도 땐 NEWS_WAIT_MINUTES=10). selfheal이 없으면 news_shorts.py가 `NewsShortsRetry` 1회 작업을 1시간 뒤로 만든다.
+- 같은 날 다시 실행돼도 history.csv에 오늘 scheduled/held인 headline은 다시 올리지 않는다(다른 앱도 재실행 시 중복 방지 필수).
+- PC는 코드를 raw.githubusercontent.com/<sha>/... 로 받는다(토큰 없어도 API 한도 문제 없음).

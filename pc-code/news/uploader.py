@@ -7,6 +7,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import config
+try:                                    # 옛날 config.py 라도 멈추지 않게
+    import config_defaults
+    config_defaults.fill(config)
+except ImportError:
+    pass
 
 BASE = Path(__file__).resolve().parent
 CLIENT_SECRET = BASE / "client_secret.json"

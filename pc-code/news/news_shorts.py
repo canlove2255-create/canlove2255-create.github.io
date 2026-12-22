@@ -33,6 +33,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import config
+try:                                    # 옛날 config.py 라도 멈추지 않게 빠진 설정은 기본값으로
+    import config_defaults
+    config_defaults.fill(config)
+except ImportError:
+    pass
 
 BASE = Path(__file__).resolve().parent
 OUT = BASE / "output"
@@ -422,6 +427,38 @@ def taken_slots():
     return taken
 
 
+RETRY_UNTIL_HOUR = 21          # 대본이 늦으면 이 시각 전까지 1시간마다 다시 시도
+
+
+def schedule_retry():
+    """대본이 아직 없을 때: 1시간 뒤 다시 실행되게 해 둠. 다시 할 수 있으면 True.
+    selfheal 로 돌 때는 selfheal 이 매시간 점검에서 다시 돌려 주고, 아니면 윈도우 작업 하나를 잠깐 만들어."""
+    from datetime import timedelta
+    nxt = datetime.now(TZ) + timedelta(minutes=60)
+    if nxt.hour >= RETRY_UNTIL_HOUR or nxt.date() != datetime.now(TZ).date():
+        log("대본이 오늘 늦게까지 안 와서 오늘은 포기")
+        return False
+    print("[RETRY_LATER] 오늘 대본이 아직 없음", flush=True)
+    if os.environ.get("SELFHEAL_APP"):
+        log(f"대본이 아직 없어서 1시간 뒤({nxt:%H:%M}) 쯤 다시 시도 (selfheal)")
+        return True
+    if not sys.platform.startswith("win"):
+        return False
+    bat = BASE / "run_auto_windows.bat"
+    if not bat.exists():
+        return False
+    r = subprocess.run(["schtasks", "/Create", "/F", "/SC", "ONCE", "/SD", nxt.strftime("%Y/%m/%d"),
+                        "/ST", nxt.strftime("%H:%M"), "/TN", "NewsShortsRetry", "/TR", f'"{bat}"'],
+                       capture_output=True)
+    if r.returncode != 0:
+        # 날짜 형식이 다른 윈도우도 있어서 /SD 없이 한 번 더
+        r = subprocess.run(["schtasks", "/Create", "/F", "/SC", "ONCE", "/ST", nxt.strftime("%H:%M"),
+                            "/TN", "NewsShortsRetry", "/TR", f'"{bat}"'], capture_output=True)
+    ok = r.returncode == 0
+    log(f"대본이 아직 없어서 {nxt:%H:%M} 에 다시 시도하게 예약" + ("" if ok else " 실패"))
+    return ok
+
+
 def auto_run():
     """예약 실행용: 질문 없이 대본 → 영상 → 업로드."""
     import render
@@ -444,14 +481,28 @@ def auto_run():
                 "유튜브 로그인이 만료됐어. 브라우저 창에서 뉴스 채널로 다시 로그인해 줘 (30분 안에).",)).start()
             youtube = uploader.get_youtube(interactive=True, wait_seconds=1800)
         if config.SCRIPT_SOURCE in ("drive", "web"):
-            stories = get_stories(config.DRIVE_WAIT_MINUTES)
+            wait = int(os.environ.get("NEWS_WAIT_MINUTES", config.DRIVE_WAIT_MINUTES))
+            stories = get_stories(wait)
         else:
             import writer
             stories, usage = writer.write_stories([h["headline"] for h in load_history()])
     except Exception as e:
         log(f"멈춤: {e}")
+        if "대본" in str(e) and schedule_retry():
+            return                       # 대본이 늦는 것뿐 → 알림 없이 나중에 다시
         uploader.notify(f"오늘 뉴스 쇼츠 자동 실행이 멈췄어: {e}")
         return
+    # 같은 날 다시 실행돼도 이미 올린 뉴스는 다시 안 올림
+    done = {h.get("headline") for h in load_history()
+            if h.get("date") == today.strftime("%Y-%m-%d") and h.get("status") in ("scheduled", "held")}
+    if done:
+        before = len(stories)
+        stories = [s for s in stories if s.get("headline") not in done]
+        if before != len(stories):
+            log(f"오늘 이미 올린 {before - len(stories)}개는 건너뜀")
+        if not stories:
+            log("오늘 대본은 이미 다 올렸어")
+            return
     (day_dir / "scripts.json").write_text(json.dumps({"stories": stories}, ensure_ascii=False, indent=2),
                                           encoding="utf-8")
     review_html(stories, day_dir / "review.html")

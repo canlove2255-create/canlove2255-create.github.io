@@ -8,6 +8,11 @@ from zoneinfo import ZoneInfo
 import anthropic
 
 import config
+try:                                    # 옛날 config.py 라도 멈추지 않게
+    import config_defaults
+    config_defaults.fill(config)
+except ImportError:
+    pass
 
 SYSTEM = """너는 한국어 뉴스 요약 쇼츠의 작가이자 팩트체커야. 시청자는 한국 사람이고, 화면은 그래픽+AI 낭독이야.
 

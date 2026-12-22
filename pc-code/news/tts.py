@@ -9,6 +9,11 @@ import numpy as np
 import requests
 
 import config
+try:                                    # 옛날 config.py 라도 멈추지 않게
+    import config_defaults
+    config_defaults.fill(config)
+except ImportError:
+    pass
 
 SR = 24000
 URL = "https://texttospeech.googleapis.com/v1/text:synthesize"

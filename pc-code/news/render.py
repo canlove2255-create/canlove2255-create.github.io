@@ -12,6 +12,11 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import config
+try:                                    # 옛날 config.py 라도 멈추지 않게
+    import config_defaults
+    config_defaults.fill(config)
+except ImportError:
+    pass
 
 W, H, FPS = 1080, 1920, 30
 SR = 24000
