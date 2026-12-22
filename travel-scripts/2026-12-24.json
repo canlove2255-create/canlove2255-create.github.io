@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-24",
+  "tips": [
+    {
+      "id": "29",
+      "time": "09:00",
+      "series": "Daegu Tips",
+      "topic": "tip",
+      "region": "Daegu",
+      "place": "Daegu Metro",
+      "place_ko": "대구 도시철도",
+      "place_keywords": [
+        "daegu metro",
+        "daegu subway",
+        "daegu-metropolitan-transit",
+        "대구 도시철도"
+      ],
+      "accent": "cyan",
+      "slug": "daegu-metro-how-to-ride",
+      "hook": "How does Daegu's metro work?",
+      "title": "Daegu Metro: How to Ride, Fares & Monorail (Daegu Travel)",
+      "desc": "How to ride the Daegu Metro on your first visit: three lines and one flat adult fare, 1,500 won by transit card or 1,700 won for a single ticket. T-money cards work here; change at Banwoldang (Lines 1 and 2), Myeongdeok (Lines 1 and 3) or Cheongna Hill (Lines 2 and 3). The separate Daegyeong Line charges by distance. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 11: Riding the metro and monorail in Daegu.",
+      "tags": "#daegumetro #daegu #daegutravel #koreatravel #firsttimeinkorea #shorts",
+      "pin": "Would you ride Daegu's monorail just for the view?",
+      "sources": [
+        "https://www.daegu.go.kr/tra/index.do?menu_id=00000351",
+        "https://dong.daegu.kr/english/contents.do?mid=0202020000",
+        "https://en.wikipedia.org/wiki/Daegu_Metro",
+        "https://mapa-metro.com/en/south-korea/daegu/daegu-subway-map.htm",
+        "https://lacha.co.kr/korea-guide/en/daegu-subway-daegyeong-line-guide/"
+      ],
+      "scenes": [
+        {
+          "visual": "Line 3 monorail train",
+          "text": "Daegu's metro has three lines and one flat fare.",
+          "say": "Daegu's metro has three lines and one flat fare.",
+          "emoji": "🚇",
+          "label": "3 lines, 1 flat fare",
+          "photo": "Daegu Metro Line 3",
+          "photos": [
+            "Daegu Metro Line 3",
+            "Daegu Metro",
+            "대구 도시철도"
+          ]
+        },
+        {
+          "visual": "metro station platform",
+          "text": "Adults pay 1,500 won with a transit card.",
+          "say": "Adults pay fifteen hundred won with a transit card.",
+          "emoji": "💳",
+          "label": "Card: 1,500 won",
+          "photo": "Daegu Metro Line 1",
+          "photos": [
+            "Daegu Metro Line 1",
+            "Dongdaegu station Daegu metro line1",
+            "Daegu Metro"
+          ]
+        },
+        {
+          "visual": "station entrance",
+          "text": "No card? A single ticket costs 1,700 won.",
+          "say": "No card? A single ticket costs seventeen hundred won.",
+          "emoji": "🎫",
+          "label": "Ticket: 1,700 won",
+          "photo": "Daegu Subway Jungangno Station",
+          "photos": [
+            "Daegu Subway Jungangno Station",
+            "Daegu Metro Line 2",
+            "Daegu Metro"
+          ]
+        },
+        {
+          "visual": "Banwoldang transfer station",
+          "text": "Change between Lines 1 and 2 at Banwoldang.",
+          "say": "Change between lines one and two at Banwoldang.",
+          "emoji": "🔄",
+          "label": "Change at Banwoldang",
+          "photo": "Daegu subway line 2 Banwoldang station",
+          "photos": [
+            "Daegu subway line 2 Banwoldang station",
+            "Banwoldang Station",
+            "반월당역"
+          ]
+        },
+        {
+          "visual": "elevated monorail track",
+          "text": "Line 3 is a monorail above the streets.",
+          "say": "Line three is a monorail above the streets.",
+          "emoji": "🚝",
+          "label": "Line 3 = monorail",
+          "photo": "Daegu Metro Line 3",
+          "photos": [
+            "Daegu Metro Line 3",
+            "Paldal station Daegu",
+            "Myeongdeok station Daegu metro line3"
+          ]
+        },
+        {
+          "visual": "Line 3 monorail train",
+          "text": "Follow for daily Korea tips.",
+          "say": "Follow for daily Korea tips.",
+          "emoji": "👉",
+          "label": "Follow for more",
+          "photo": "Daegu Metro Line 3",
+          "photos": [
+            "Daegu Metro Line 3",
+            "Daegu Metro",
+            "대구 도시철도"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "region": "Daegu",
+      "place": "83 Tower",
+      "place_ko": "83타워",
+      "place_keywords": [
+        "83타워",
+        "83 tower",
+        "woobang",
+        "duryu",
+        "이월드",
+        "e world in daegu",
+        "e world, daegu"
+      ],
+      "accent": "violet",
+      "slug": "83-tower-eworld-daegu",
+      "hook": "Where to see Daegu at night?",
+      "title": "83 Tower, Daegu: Night View & Winter Lights (Daegu Travel)",
+      "desc": "83 Tower is a 202-meter landmark by the E-World theme park in Daegu, with an observatory over the city. E-World's winter lights festival opened on November 21, 2026; tickets are charged, and hours can change, so check the official site (eworld.kr) before you go. Take Daegu Metro Line 2 to Duryu Station. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 11 night: City lights from 83 Tower.",
+      "tags": "#83tower #eworld #daegu #daegutravel #koreatravel #shorts",
+      "pin": "Would you go up 83 Tower by day or at night?",
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=77261",
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1595020",
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=65600",
+        "https://www.telltrip.com/domestic-travel/eworld-83tower-daegu-landmark-night-view/",
+        "https://infosouthkorea.com/e-world-83-tower-guide/",
+        "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4090874"
+      ],
+      "scenes": [
+        {
+          "visual": "83 Tower",
+          "text": "See Daegu's city lights from 83 Tower.",
+          "say": "See Daegu's city lights from Eighty-three Tower.",
+          "emoji": "🌃",
+          "label": "83 Tower, Daegu",
+          "photo": "83타워",
+          "photos": [
+            "83타워",
+            "Woobang Tower",
+            "83 Tower Daegu"
+          ]
+        },
+        {
+          "visual": "the tower from below",
+          "text": "This Daegu landmark stands 202 meters tall.",
+          "say": "This Daegu landmark stands two hundred two meters tall.",
+          "emoji": "🗼",
+          "label": "202 meters tall",
+          "photo": "Woobang Tower",
+          "photos": [
+            "Woobang Tower",
+            "83타워",
+            "대구 83타워"
+          ]
+        },
+        {
+          "visual": "E-World park",
+          "text": "E-World, the park below, has winter lights now.",
+          "say": "E-World, the park below, has winter lights now.",
+          "emoji": "✨",
+          "label": "Winter lights at E-World",
+          "photo": "이월드",
+          "photos": [
+            "이월드",
+            "E WORLD Daegu",
+            "E-World Daegu"
+          ]
+        },
+        {
+          "visual": "Duryu Station",
+          "text": "Take Line 2 to Duryu Station, then walk.",
+          "say": "Take line two to Duryu Station, then walk.",
+          "emoji": "🚇",
+          "label": "Line 2: Duryu Station",
+          "photo": "Duryu Station",
+          "photos": [
+            "Duryu Station",
+            "Duryu Station Daegu",
+            "두류역"
+          ]
+        },
+        {
+          "visual": "tower view",
+          "text": "Hours can change, so check the official site.",
+          "say": "Hours can change, so check the official site.",
+          "emoji": "🕒",
+          "label": "Check hours first",
+          "photo": "대구 83타워",
+          "photos": [
+            "대구 83타워",
+            "83타워",
+            "Duryu Park Daegu"
+          ]
+        },
+        {
+          "visual": "83 Tower",
+          "text": "Follow for daily Korea tips.",
+          "say": "Follow for daily Korea tips.",
+          "emoji": "👉",
+          "label": "Follow for more",
+          "photo": "83타워",
+          "photos": [
+            "83타워",
+            "Woobang Tower",
+            "83 Tower Daegu"
+          ]
+        }
+      ]
+    }
+  ]
+}
