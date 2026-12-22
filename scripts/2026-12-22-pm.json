@@ -1,0 +1,213 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "기촉법 필리버스터",
+      "headline": "법안 9건 멈춘 필리버스터",
+      "title": "기촉법 필리버스터 시작, 법안 9건 처리 미뤄져…여야 입장은?",
+      "lines": [
+        "기촉법 필리버스터로 22일 법안 9건 처리가 미뤄졌습니다.",
+        "기촉법은 기업 워크아웃의 근거로 25일 효력이 끝납니다.",
+        "국민의힘은 법안엔 찬성하지만 대법원장 탄핵에 반발했습니다.",
+        "첫 토론자로는 정점식 국민의힘 원내대표가 나섰습니다.",
+        "민주당은 곧바로 토론을 끝내자는 동의서를 냈습니다."
+      ],
+      "why": "기촉법 표결은 23일 오후에 이뤄질 전망입니다",
+      "sides": [
+        {
+          "who": "한병도 민주당 원내대표",
+          "says": "합의 법안을 스스로 막는다는 입장입니다"
+        },
+        {
+          "who": "정점식 국민의힘 원내대표",
+          "says": "국회 정상화가 먼저라는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "한병도",
+          "en": "Han Byung-do",
+          "role": "더불어민주당 원내대표",
+          "wiki": ""
+        },
+        {
+          "name": "정점식",
+          "en": "Jeong Jeom-sig",
+          "role": "국민의힘 원내대표",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "Financial Services Commission South Korea",
+        "Korea Development Bank headquarters",
+        "Yeouido financial district Seoul",
+        "Government Complex Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "연합뉴스",
+          "url": "https://supple.kr/news/cmxyaobo718ef11etrdmlrih5",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "머니투데이",
+          "url": "https://supple.kr/news/cmxyaoc9o18fc11etr98ep6dj",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122215075056788",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "아주경제",
+          "url": "https://www.ajunews.com/view/20261222142825418",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612221443083539",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "디지털타임스",
+          "url": "https://www.dt.co.kr/article/12101905",
+          "date": "2026-12-22"
+        }
+      ],
+      "check": [
+        "종결 표결·법안 표결은 23일 오후 전망이며 결과는 아직 없음",
+        "연합뉴스·머니투데이 기사는 서플에 실린 전재본으로 확인",
+        "인물 영어 이름과 위키 문서는 확인 못 함(영어 이름은 추정, wiki 는 비움)"
+      ],
+      "tags": [
+        "기촉법 필리버스터",
+        "필리버스터",
+        "정점식",
+        "한병도",
+        "국회 본회의"
+      ],
+      "heat": {
+        "outlets": [
+          "연합뉴스",
+          "머니투데이",
+          "아시아경제",
+          "아주경제",
+          "파이낸셜뉴스",
+          "이데일리"
+        ],
+        "latest": "2026-12-22 15:07",
+        "reason": "대법원장 탄핵소추 뒤 첫 본회의에서 오후에 필리버스터가 시작돼 여러 매체가 동시에 보도"
+      },
+      "as_of": "2026-12-22 15:13 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "조희대 탄핵심판",
+      "headline": "조희대 측 대법관 증인 반대",
+      "title": "조희대 탄핵심판, 대법관 증인 채택 반대…양측 쟁점은?",
+      "lines": [
+        "조희대 탄핵심판에서 대법원장 측이 대법관 증인에 반대했습니다.",
+        "22일 오후 2시 헌재에 낸 입증계획에 담긴 내용입니다.",
+        "국회는 계엄 직후 대법원 회의에 참석한 대법관을 지목했습니다.",
+        "대통령 선거법 사건에 관여한 재판연구관도 증인으로 요구했습니다.",
+        "대법원장 측은 증인신문이 재판 독립을 해친다고 주장했습니다."
+      ],
+      "why": "첫 변론준비기일은 29일 오후 3시에 열립니다",
+      "sides": [
+        {
+          "who": "조희대 대법원장 측",
+          "says": "소추권 남용이라 각하하라는 입장입니다"
+        },
+        {
+          "who": "국회 탄핵소추단",
+          "says": "소추권 남용 주장은 틀렸다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "조희대",
+          "en": "Jo Hee-dae",
+          "role": "대법원장",
+          "wiki": ""
+        },
+        {
+          "name": "서영교",
+          "en": "Seo Young-kyo",
+          "role": "국회 법제사법위원장(소추위원)",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Constitutional Court of Korea",
+        "Supreme Court of Korea",
+        "National Assembly of South Korea building",
+        "Cheong Wa Dae",
+        "Seocho-gu Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612221450219085",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261222000859",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "세계일보",
+          "url": "https://www.segye.com/newsView/20261222512401",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009225",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "아시아뉴스통신",
+          "url": "https://m.anewsa.com/article_sub3.php?number=3230744&type=&mobile=",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "MBC",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002155_37004.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": [
+        "국회 측의 22일 입증계획 제출 여부와 내용은 확인 못 해 대본에서 뺌",
+        "소추단 입장은 21일 기자회견 내용(아시아뉴스통신 본문, MBC 는 제목만 확인)",
+        "인물 영어 이름과 위키 문서는 확인 못 함(조희대 영어 이름은 추정, wiki 는 비움)"
+      ],
+      "tags": [
+        "조희대 탄핵심판",
+        "조희대",
+        "헌법재판소",
+        "대법관 증인",
+        "서영교"
+      ],
+      "heat": {
+        "outlets": [
+          "파이낸셜뉴스",
+          "뉴스핌",
+          "세계일보",
+          "아시아투데이",
+          "연합뉴스",
+          "뉴스1",
+          "아시아경제"
+        ],
+        "latest": "2026-12-22 15:12",
+        "reason": "첫 대법원장 탄핵심판에서 증인을 둘러싼 새 쟁점이 오후에 나와 7곳 이상이 관련 소식을 보도"
+      },
+      "as_of": "2026-12-22 15:13 기준"
+    }
+  ]
+}
