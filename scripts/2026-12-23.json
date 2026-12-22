@@ -1,0 +1,317 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "조희대 탄핵",
+      "headline": "서울대도 탄핵 규탄안 가결",
+      "title": "조희대 탄핵 규탄안, 서울대·연세대 학생총회서 가결…여야 입장은?",
+      "lines": [
+        "조희대 탄핵 규탄안이 22일 서울대 학생총회에서 가결됐습니다.",
+        "표결한 2,410명 가운데 2,310명이 찬성했습니다.",
+        "연세대도 22일 새벽 2,780명 중 2,714명이 찬성했습니다.",
+        "서강대와 부산대 총회에서도 규탄 결의안이 통과됐습니다.",
+        "22일 여야 대표는 탄핵 철회를 두고 다른 입장을 냈습니다."
+      ],
+      "why": "헌재의 첫 변론준비기일은 29일 오후 3시입니다",
+      "sides": [
+        {
+          "who": "김민석 민주당 대표",
+          "says": "대화하되 헌재 판단을 구하자는 입장입니다"
+        },
+        {
+          "who": "장동혁 국민의힘 대표",
+          "says": "탄핵소추안을 철회해야 한다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "김민석",
+          "en": "Kim Min-seok",
+          "role": "더불어민주당 대표",
+          "wiki": ""
+        },
+        {
+          "name": "장동혁",
+          "en": "Jang Dong-hyeok",
+          "role": "국민의힘 대표",
+          "wiki": ""
+        },
+        {
+          "name": "조희대",
+          "en": "Jo Hee-dae",
+          "role": "대법원장",
+          "wiki": "조희대"
+        }
+      ],
+      "photos": [
+        "Seoul National University main gate",
+        "Yonsei University campus",
+        "Supreme Court of Korea",
+        "Constitutional Court of Korea",
+        "National Assembly Proceeding Hall"
+      ],
+      "chart": {
+        "title": "서울대 규탄 결의안 표결",
+        "unit": "명",
+        "source": "서울대 학생총회 12월 22일",
+        "items": [
+          {
+            "label": "찬성",
+            "value": 2310
+          },
+          {
+            "label": "반대",
+            "value": 31
+          },
+          {
+            "label": "기권",
+            "value": 50
+          },
+          {
+            "label": "무효",
+            "value": 19
+          }
+        ]
+      },
+      "sources": [
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612230005001",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/society/incident-accident/6395774",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2663687",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "뉴스핌",
+          "url": "https://newspim.com/news/view/20261222000345",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919758",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231135",
+          "date": "2026-12-14"
+        }
+      ],
+      "check": [
+        "찬성률은 매체별로 95.8%·95.9%로 달라 표 수만 사용",
+        "이화여대·경희대 등 다른 대학 결과는 확인 못 해 제외"
+      ],
+      "tags": [
+        "조희대 탄핵",
+        "서울대 학생총회",
+        "연세대 학생총회",
+        "김민석",
+        "장동혁"
+      ],
+      "heat": {
+        "outlets": [
+          "경향신문",
+          "뉴스1",
+          "뉴스핌",
+          "시사저널",
+          "서울경제",
+          "이투데이",
+          "스페셜타임스"
+        ],
+        "latest": "2026-12-23 02:30",
+        "reason": "22일 밤 서울대 가결을 여러 매체가 속보로 다뤘고 여야 대표가 같은 날 맞섬"
+      },
+      "as_of": "2026-12-23 06:45 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "이재명 대통령 전월세",
+      "headline": "전월세 물량 두고 공방",
+      "title": "이재명 대통령 전월세 발언 “물량 오히려 늘어”…여야 입장은?",
+      "lines": [
+        "이재명 대통령 전월세 발언의 핵심은 물량이 늘었다는 것입니다.",
+        "22일 국무회의에서 품귀 보도가 사실과 다르다고 말했습니다.",
+        "임대료 상승은 물량 부족과 별개의 문제라고 했습니다.",
+        "국토부 장관은 전세의 월세화를 그렇게 부르는 듯하다고 했습니다.",
+        "국민의힘에서는 전셋값과 월세가 올랐다는 반박이 나왔습니다."
+      ],
+      "why": "대통령은 사실과 다른 보도에 대응하라고 주문했습니다",
+      "sides": [
+        {
+          "who": "정희용 국민의힘 의원",
+          "says": "감당할 가격의 집이 없다는 입장입니다"
+        },
+        {
+          "who": "이재명 대통령",
+          "says": "물량과 가격은 구분하자는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "정희용",
+          "en": "",
+          "role": "국민의힘 의원",
+          "wiki": ""
+        },
+        {
+          "name": "이재명",
+          "en": "Lee Jae-myung",
+          "role": "대통령",
+          "wiki": "이재명"
+        },
+        {
+          "name": "홍지선",
+          "en": "",
+          "role": "국토교통부 장관",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Apartment complexes in Seoul",
+        "Government Complex Sejong",
+        "Cheong Wa Dae",
+        "Songpa District Seoul skyline",
+        "National Assembly of South Korea building"
+      ],
+      "sources": [
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10977477",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122213462290184",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "머니투데이방송",
+          "url": "https://news.mtn.co.kr/article/2026122215582254752",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "서울경제",
+          "url": "https://m.sedaily.com/article/20129887",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "디지털타임스",
+          "url": "https://www.dt.co.kr/article/12102071",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": [
+        "대통령이 본 통계의 구체적 수치는 기사에 없음",
+        "정희용 의원이 든 거래량·가격 수치는 한 매체에서만 확인해 제외"
+      ],
+      "tags": [
+        "이재명 대통령 전월세",
+        "전월세",
+        "국무회의",
+        "정희용",
+        "국토교통부"
+      ],
+      "heat": {
+        "outlets": [
+          "헤럴드경제",
+          "아시아경제",
+          "머니투데이방송",
+          "서울경제",
+          "디지털타임스",
+          "이데일리"
+        ],
+        "latest": "2026-12-23 05:40",
+        "reason": "집 문제에 대한 대통령 발언을 다수 매체가 다뤘고 야당 반박이 이어짐"
+      },
+      "as_of": "2026-12-23 06:45 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "선관위 투표록",
+      "headline": "중앙선관위 간부 구속",
+      "title": "선관위 투표록 위변조 혐의, 중앙선관위 간부 구속…2명은 기각",
+      "lines": [
+        "선관위 투표록 위변조 혐의로 중앙선관위 간부가 구속됐습니다.",
+        "서울중앙지법은 22일 증거인멸 염려를 이유로 들었습니다.",
+        "함께 청구된 선관위 직원 2명의 영장은 기각됐습니다.",
+        "특검은 6·3 지방선거 뒤 용지 번호를 써넣었다고 의심합니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "why": "특검은 법원 결정을 존중하며 수사를 잇겠다고 했습니다",
+      "sides": [],
+      "numbers": [],
+      "people": [],
+      "photos": [
+        "National Election Commission South Korea",
+        "Seoul Central District Court",
+        "Gwacheon Government Complex",
+        "Polling station South Korea",
+        "Seocho District Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "법률신문",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231625",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612222324090775",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "스페셜타임스",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501470",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "연합뉴스(서플 게재)",
+          "url": "https://supple.kr/news/cmxyt8yb0ixoncmloy0x8zw9z",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "머니투데이(서플 게재)",
+          "url": "https://supple.kr/news/cmxyvqz3jlp35cmlob6f5k9ie",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": [
+        "구속은 유죄 판단이 아니며 모두 혐의 단계",
+        "전체 영장 청구·구속 인원은 매체별로 달라 제외",
+        "당사자들은 심문 출석 때 답하지 않은 것으로 보도됨"
+      ],
+      "tags": [
+        "선관위 투표록",
+        "중앙선관위",
+        "선관위 특검",
+        "구속영장",
+        "지방선거"
+      ],
+      "heat": {
+        "outlets": [
+          "연합뉴스",
+          "법률신문",
+          "파이낸셜뉴스",
+          "머니투데이",
+          "스페셜타임스"
+        ],
+        "latest": "2026-12-23 00:50",
+        "reason": "22일 밤 11시쯤 나온 구속 결정을 여러 매체가 속보로 보도"
+      },
+      "as_of": "2026-12-23 06:45 기준"
+    }
+  ]
+}
