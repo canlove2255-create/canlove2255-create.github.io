@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-25",
+  "tips": [
+    {
+      "id": "31",
+      "time": "09:00",
+      "series": "Seoul & Korea Basics",
+      "topic": "tip",
+      "goal": "search",
+      "hook_type": "answer",
+      "search_term": "How to Take a Taxi in Korea",
+      "region": "Korea",
+      "place": "Taxi in Korea",
+      "place_ko": "한국 택시",
+      "place_keywords": [
+        "taxis in south korea",
+        "taxis in seoul",
+        "taxis in busan",
+        "dongdaegu"
+      ],
+      "accent": "lime",
+      "slug": "how-to-take-a-taxi-in-korea",
+      "hook": "How do taxis work in Korea?",
+      "title": "How to Take a Taxi in Korea: Simple Steps for Tourists",
+      "desc": "How to take a taxi in Korea, step by step: find a vacant one, show your destination in Korean, then pay by credit card, transit card or cash. Tipping isn't required. Save the Korean address as a screenshot before you go; for Daegu's main rail station, that's 동대구역 (Dongdaegu Station). Card machines are not guaranteed in every taxi, so carry some cash as a backup.",
+      "story": "Day 12: Taking a taxi in Korea, step by step.",
+      "tags": "#koreataxi #seoul #daegu #koreatravel #firsttimeinkorea #shorts",
+      "pin": "Where in Korea would you take your first taxi?",
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140661",
+        "https://www.koreaherald.com/article/10915844",
+        "https://centers.ibs.re.kr/html/living_en/transport/taxi-riding.html",
+        "https://blog.namanecard.com/en/calling-taxi-korea-kakao-t-vs-street-en/",
+        "https://www.koreajoongangdaily.com/korea/tips-for-that-next-taxi-trip-in-seoul/11445971"
+      ],
+      "scenes": [
+        {
+          "visual": "taxis on a Korean street",
+          "text": "Show your destination in Korean, ride, then pay.",
+          "say": "Show your destination in Korean, ride, then pay.",
+          "emoji": "🚕",
+          "label": "Show it, ride, pay",
+          "photo": "Taxis in Seoul",
+          "photos": [
+            "Taxis in Seoul",
+            "Seoul taxi",
+            "Taxis in South Korea"
+          ]
+        },
+        {
+          "visual": "taxi waiting for passengers",
+          "text": "A lit red sign usually means it's vacant.",
+          "say": "A lit red sign usually means it's vacant.",
+          "emoji": "🔴",
+          "label": "Red sign = usually vacant",
+          "photo": "Taxis in South Korea",
+          "photos": [
+            "Taxis in South Korea",
+            "Taxis in Pohang",
+            "Seoul taxi"
+          ]
+        },
+        {
+          "visual": "taxi on the road",
+          "text": "Show the driver the address written in Korean.",
+          "say": "Show the driver the address written in Korean.",
+          "emoji": "📱",
+          "label": "Show the Korean address",
+          "photo": "Taxi in Gwangju, South Korea",
+          "photos": [
+            "Taxi in Gwangju, South Korea",
+            "Taxis in Busan",
+            "Taxis in South Korea"
+          ]
+        },
+        {
+          "visual": "Dongdaegu Station",
+          "text": "Going to Daegu? Save Dongdaegu Station in Korean.",
+          "say": "Going to Daegu? Save Dongdaegu Station in Korean.",
+          "emoji": "🚄",
+          "label": "Daegu: Dongdaegu Station",
+          "photo": "Dongdaegu Station",
+          "photos": [
+            "Dongdaegu Station",
+            "동대구역",
+            "Dongdaegu Station Daegu"
+          ]
+        },
+        {
+          "visual": "taxi stop",
+          "text": "Pay by card, transit card or cash. No tip needed.",
+          "say": "Pay by card or cash. No tip needed.",
+          "emoji": "💳",
+          "label": "Card or cash, no tip",
+          "photo": "Taxi stop South Korea",
+          "photos": [
+            "Taxi stop South Korea",
+            "Taxis in Busan",
+            "Seoul taxi"
+          ]
+        },
+        {
+          "visual": "taxis on a Korean street",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "👉",
+          "label": "Save & follow",
+          "photo": "Taxis in Seoul",
+          "photos": [
+            "Taxis in Seoul",
+            "Seoul taxi",
+            "Taxis in South Korea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "hook_type": "question",
+      "search_term": "Suseongmot Lake, Daegu",
+      "region": "Daegu",
+      "place": "Suseongmot Lake",
+      "place_ko": "수성못",
+      "place_keywords": [
+        "suseongmot",
+        "suseong lake",
+        "suseonglake",
+        "수성못"
+      ],
+      "accent": "orange",
+      "slug": "suseongmot-lake-winter-lights",
+      "hook": "Where does Daegu glow in winter?",
+      "title": "Suseongmot Lake, Daegu: Free Winter Lights Until January 3",
+      "desc": "Suseongmot Lake, Daegu hosts the free 8th Suseong Light Art Festival from December 24, 2026 to January 3, 2027, 5 to 10 p.m. daily. Take Daegu Metro Line 3 to Suseongmot Station and walk; outdoor programs can change with the weather. Photos show the lake itself, not this year's festival. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 12 night: Winter lights at a Daegu lake.",
+      "tags": "#suseongmot #daegu #daegutravel #koreatravel #koreawinter #shorts",
+      "pin": "Which Daegu spot should we show next?",
+      "sources": [
+        "https://www.ftimes.kr/news/articleView.html?idxno=41773",
+        "https://www.telltrip.com/festival/suseong-light-art-festival-hanji-drone-show/",
+        "https://www.nocutnews.co.kr/news/6624516",
+        "https://popga.co.kr/popup/19127",
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=68482"
+      ],
+      "scenes": [
+        {
+          "visual": "wide lake view",
+          "text": "This Daegu lake has free lights until January 3.",
+          "say": "This Daegu lake has free lights until January third.",
+          "emoji": "✨",
+          "label": "Free lights until Jan 3",
+          "photo": "Suseong lake daegu korea",
+          "photos": [
+            "Suseong lake daegu korea",
+            "수성못",
+            "Suseong Lake"
+          ]
+        },
+        {
+          "visual": "lake and shore",
+          "text": "It's Suseongmot Lake, home of a light art festival.",
+          "say": "It's Suseongmot Lake, home of a light art festival.",
+          "emoji": "🏞️",
+          "label": "Suseongmot Lake",
+          "photo": "수성못",
+          "photos": [
+            "수성못",
+            "Suseong Lake on October",
+            "Suseong Lake"
+          ]
+        },
+        {
+          "visual": "lakeside path",
+          "text": "Lights are on daily, 5 to 10 p.m.",
+          "say": "Lights are on daily, five to ten P M.",
+          "emoji": "🕔",
+          "label": "Daily 5-10 p.m.",
+          "photo": "Suseong Lake Trail",
+          "photos": [
+            "Suseong Lake Trail",
+            "Suseong Lake Daegu",
+            "수성못"
+          ]
+        },
+        {
+          "visual": "Suseongmot Station",
+          "text": "Take Line 3 to Suseongmot Station, then walk.",
+          "say": "Take line three to Suseongmot Station, then walk.",
+          "emoji": "🚝",
+          "label": "Line 3: Suseongmot Station",
+          "photo": "Suseongmot Station",
+          "photos": [
+            "Suseongmot Station",
+            "수성못역",
+            "Suseong Lake"
+          ]
+        },
+        {
+          "visual": "lake shore",
+          "text": "Local students made paper light sculptures for it.",
+          "say": "Local students made paper light sculptures for it.",
+          "emoji": "🏮",
+          "label": "Handmade by local students",
+          "photo": "Suseong Lake Daegu",
+          "photos": [
+            "Suseong Lake Daegu",
+            "Love-locks in Suseong Lake",
+            "수성못"
+          ]
+        },
+        {
+          "visual": "wide lake view",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "👉",
+          "label": "Save & follow",
+          "photo": "Suseong lake daegu korea",
+          "photos": [
+            "Suseong lake daegu korea",
+            "수성못",
+            "Suseong Lake"
+          ]
+        }
+      ]
+    }
+  ]
+}
