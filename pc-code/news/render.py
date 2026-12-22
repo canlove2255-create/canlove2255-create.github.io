@@ -2,6 +2,7 @@
 """뉴스 대본(JSON 한 개) → 세로 쇼츠 mp4.
 그래픽은 코드로 그리고, 배경 사진은 자유 라이선스(위키미디어 커먼즈, Pexels)만, 증시는 추이 차트도 넣어."""
 import math
+import re
 import subprocess
 import sys
 import wave
@@ -175,7 +176,7 @@ def photo_queries(story):
         if q not in qs:
             qs.append(q)
     # 사진 최대 5장: 각자 자기 검색어 먼저, 못 찾으면 뒤 검색어로
-    return [qs[i:] for i in range(min(6, len(qs)))]
+    return [qs[i:] for i in range(min(8, len(qs)))]
 
 
 def get_photos(story):
@@ -184,12 +185,40 @@ def get_photos(story):
     qs = photo_queries(story)
     if not qs:
         return []
+    # 장면 사진 칸: 뉴스 관련 장소·기관 사진 사이사이에 '그 뉴스 인물'의 실제 사진(위키미디어 자유 라이선스)을 끼움
+    slots = [(q, (), True) for q in qs]
+    if story.get("category") in ("정치", "증시") and qs and qs[0][0] != "Seoul skyline":
+        k = 1
+        for p in (story.get("people") or [])[:3]:
+            en = (p.get("en") or "").strip()
+            name = (p.get("name") or "").strip()
+            wiki = re.sub(r"\s*\(.*\)$", "", (p.get("wiki") or "").strip())
+            if not (en or name):
+                continue
+            pq = list(dict.fromkeys(x for x in (en, wiki, name) if x))
+            must = list(dict.fromkeys(m for m in (en, wiki, name) if m and len(m) >= 2))              # 사진 제목·분류에 그 이름이 있어야 함 (다른 사람 방지)
+            slots.insert(min(k, len(slots)), (pq, must, False))
+            k += 2
+    slots = slots[:8]
+    found, seen = [], set()
     try:
         import photos
-        found = [p for p in photos.find_many(qs, prefer="commons", always=True) if p]
+        for q, must, fallback in slots:
+            try:
+                ph = photos.find(q, prefer="commons", avoid=seen, must=must) if must else \
+                    photos.find(q, prefer="commons", avoid=seen)
+            except TypeError:                                  # 아주 옛 photos.py
+                ph = photos.find(q, prefer="commons", avoid=seen)
+            if not ph and fallback and hasattr(photos, "cached"):
+                c = photos.cached(avoid=seen)
+                ph = c[0] if c else None
+                if ph:
+                    photos._mark_used(ph["id"])
+            if ph:
+                seen.add(ph["id"])
+                found.append(ph)
     except Exception as e:
-        print(f"   (배경 사진 단계 건너뜀: {e})")
-        return []
+        print(f"   (배경 사진 단계 일부 건너뜀: {e})")
     print(f"   배경 사진 {len(found)}장")
     return found
 

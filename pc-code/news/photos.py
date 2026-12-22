@@ -57,7 +57,7 @@ def _key(name):
 
 
 # ───────── 검색 ─────────
-def _commons(query, n=12):
+def _commons(query, n=40):
     params = {"action": "query", "format": "json", "formatversion": 2,
               "generator": "search", "gsrnamespace": 6, "gsrlimit": n,
               "gsrsearch": f"{query} filetype:bitmap filew:>1199",
@@ -206,17 +206,44 @@ def _search(query, prefer):
 
 
 # ───────── 캐시·사용 기록 ─────────
+RECENT_DAYS = 10          # 최근 며칠 안에 쓴 사진은 다른 사진이 있으면 다시 안 씀
+CACHE_DAYS = 7            # 검색 결과는 7일 지나면 새로 검색 (새로 올라온 사진도 쓰게)
+
+
+def _today():
+    import datetime
+    return datetime.date.today()
+
+
 def _used():
+    """{"사진 id": {"n": 쓴 횟수, "last": "YYYY-MM-DD"}} (예전 형식 숫자도 읽음)"""
     f = CACHE / "used.json"
     try:
-        return json.loads(f.read_text(encoding="utf-8"))
+        raw = json.loads(f.read_text(encoding="utf-8"))
     except Exception:
         return {}
+    return {k: (v if isinstance(v, dict) else {"n": int(v), "last": "2000-01-01"}) for k, v in raw.items()}
+
+
+def _uses(u, pid):
+    return (u.get(pid) or {}).get("n", 0)
+
+
+def _recent(u, pid):
+    import datetime
+    last = (u.get(pid) or {}).get("last")
+    if not last:
+        return False
+    try:
+        return (_today() - datetime.date.fromisoformat(last)).days < RECENT_DAYS
+    except ValueError:
+        return False
 
 
 def _mark_used(pid):
     u = _used()
-    u[pid] = u.get(pid, 0) + 1
+    e = u.get(pid) or {"n": 0}
+    u[pid] = {"n": e.get("n", 0) + 1, "last": _today().isoformat()}
     (CACHE / "used.json").write_text(json.dumps(u, ensure_ascii=False), encoding="utf-8")
 
 
@@ -224,7 +251,17 @@ def _candidates(query, prefer):
     h = hashlib.md5(f"{prefer}|{query}".encode("utf-8")).hexdigest()[:16]
     f = CACHE / f"q_{h}.json"
     if f.exists():
-        return json.loads(f.read_text(encoding="utf-8"))
+        old = json.loads(f.read_text(encoding="utf-8"))
+        if time.time() - f.stat().st_mtime < CACHE_DAYS * 86400:
+            return old
+        try:
+            new = _search(query, prefer)
+        except Exception:
+            new = []
+        if not new:                        # 새로 못 찾으면 예전 결과 그대로
+            return old
+        f.write_text(json.dumps(new, ensure_ascii=False), encoding="utf-8")
+        return new
     c = _search(query, prefer)
     if c:                                  # 못 찾았으면 저장 안 하고 다음에 다시 시도
         f.write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
@@ -278,20 +315,24 @@ def find(queries, prefer="commons", avoid=(), must=()):
     avoid 에 있는 id 는 건너뜀 (한 영상 안에서 같은 사진 반복 방지). 덜 쓴 사진을 먼저 고름."""
     CACHE.mkdir(exist_ok=True)
     used = _used()
-    for q in queries:
-        q = (q or "").strip()
-        if not q:
-            continue
-        cands = [c for c in _candidates(q, prefer) if c["id"] not in avoid and _matches(c, must)]
-        cands.sort(key=lambda c: used.get(c["id"], 0))     # 정렬은 안정적이라 같은 횟수면 검색 순위대로
-        for c in cands[:4]:
-            try:
-                path = _download(c)
-            except Exception as e:
-                print(f"   (사진 받기 실패: {type(e).__name__}: {str(e)[:140]})")
+    # 1차: 최근 RECENT_DAYS 일 안에 안 쓴 사진만 / 2차: 그래도 없으면 덜 쓴 순서로
+    for fresh_only in (True, False):
+        for q in queries:
+            q = (q or "").strip()
+            if not q:
                 continue
-            _mark_used(c["id"])
-            return dict(c, path=path)
+            cands = [c for c in _candidates(q, prefer) if c["id"] not in avoid and _matches(c, must)]
+            if fresh_only:
+                cands = [c for c in cands if not _recent(used, c["id"])]
+            cands.sort(key=lambda c: _uses(used, c["id"]))   # 정렬은 안정적이라 같은 횟수면 검색 순위대로
+            for c in cands[:4]:
+                try:
+                    path = _download(c)
+                except Exception as e:
+                    print(f"   (사진 받기 실패: {type(e).__name__}: {str(e)[:140]})")
+                    continue
+                _mark_used(c["id"])
+                return dict(c, path=path)
     return None
 
 
@@ -310,7 +351,7 @@ def cached(avoid=(), n=1):
             if c["id"] not in seen and (CACHE / name).exists():
                 seen.add(c["id"])
                 out.append(dict(c, path=CACHE / name))
-    out.sort(key=lambda c: used.get(c["id"], 0))
+    out.sort(key=lambda c: (_recent(used, c["id"]), _uses(used, c["id"])))
     return out[:n]
 
 
