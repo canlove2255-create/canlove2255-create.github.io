@@ -1,0 +1,219 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "headline": "한미회담 비판에 대통령 반박",
+      "title": "한미정상회담 비판 두고 이재명·장동혁 정면충돌…여야 입장은?",
+      "lines": [
+        "이재명 대통령이 22일 한미회담 비판에 반박했습니다.",
+        "국무회의에서 갈등은 언제나 있기 마련이라고 말했습니다.",
+        "갈등을 문제 삼는 공격은 국익에 맞지 않는다고 했습니다.",
+        "국민의힘은 회담에서 얻은 것이 없다고 비판해 왔습니다.",
+        "장동혁 대표는 22일 대통령 발언을 다시 비판했습니다."
+      ],
+      "why": "회담 평가를 두고 대통령과 야당의 공방이 이어졌습니다",
+      "sides": [
+        {
+          "who": "이재명 대통령",
+          "says": "갈등 조정이 국익이라는 입장입니다"
+        },
+        {
+          "who": "장동혁 국민의힘 대표",
+          "says": "회담이 안보 불안만 남겼다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "이재명",
+          "role": "대통령",
+          "wiki": ""
+        },
+        {
+          "name": "장동혁",
+          "role": "국민의힘 대표",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Cheong Wa Dae",
+        "National Assembly of South Korea building",
+        "National Assembly Proceeding Hall"
+      ],
+      "sources": [
+        {
+          "outlet": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009084",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "위키트리",
+          "url": "https://www.wikitree.co.kr/articles/1185339",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10977197",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "뉴스핌",
+          "url": "https://newspim.com/news/view/20261220000065",
+          "date": "2026-12-20"
+        }
+      ],
+      "check": [
+        "장동혁 대표의 회담 평가는 20일 전후 페이스북 글, 22일 글은 국무회의 발언 비판"
+      ],
+      "tags": [
+        "이재명",
+        "장동혁",
+        "한미정상회담",
+        "국무회의",
+        "국민의힘"
+      ],
+      "as_of": "2026-12-22 14:30 기준"
+    },
+    {
+      "category": "정치",
+      "headline": "탄핵 후 첫 본회의 필버 예고",
+      "title": "필리버스터 예고된 22일 본회의…일몰법안 두고 여야 입장은?",
+      "lines": [
+        "국민의힘이 22일 본회의에 필리버스터를 예고했습니다.",
+        "조희대 대법원장 탄핵소추 뒤 처음 잡힌 본회의입니다.",
+        "기업구조조정촉진법 등 일몰을 앞둔 법안이 대상입니다.",
+        "청해부대 등 해외 파병 연장안도 상정 대상에 꼽혔습니다.",
+        "민주당은 민생법안을 먼저 처리하자고 요구했습니다."
+      ],
+      "why": "기한이 끝나가는 법안들의 처리 여부가 걸려 있습니다",
+      "sides": [
+        {
+          "who": "국민의힘",
+          "says": "탄핵에 항의해 무제한 토론한다는 입장입니다"
+        },
+        {
+          "who": "한병도 민주당 원내대표",
+          "says": "민생보다 앞선 명분은 없다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "한병도",
+          "role": "더불어민주당 원내대표",
+          "wiki": ""
+        },
+        {
+          "name": "조희대",
+          "role": "대법원장",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "National Assembly of South Korea plenary chamber",
+        "Supreme Court of Korea"
+      ],
+      "sources": [
+        {
+          "outlet": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122210212920138",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612220500538064",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6394321",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": [
+        "본회의 실제 진행·표결 결과는 작성 시점에 확인되지 않음",
+        "필리버스터를 모든 안건에 할지는 미확정으로 보도됨"
+      ],
+      "tags": [
+        "필리버스터",
+        "국회 본회의",
+        "국민의힘",
+        "더불어민주당",
+        "기촉법"
+      ],
+      "as_of": "2026-12-22 14:30 기준"
+    },
+    {
+      "category": "화제",
+      "headline": "내년 민생에 50조 투입",
+      "title": "2027 경제정책방향 발표…일자리·금융·주거에 50조, 달라지는 것은?",
+      "lines": [
+        "정부가 내년 민생 분야에 50조 원을 투입합니다.",
+        "일자리와 서민금융, 주거에 올해보다 16조 원 늘립니다.",
+        "일자리와 훈련은 239만 명 이상에게 지원할 계획입니다.",
+        "공적주택은 내년에 약 22만 가구를 공급할 계획입니다.",
+        "정부는 내년 경제성장률을 3.9%로 전망했습니다."
+      ],
+      "why": "일자리·대출·주거 등 생활과 직접 닿는 계획입니다",
+      "sides": [],
+      "numbers": [
+        {
+          "label": "3대 민생 재정",
+          "value": "50조 원",
+          "change": "+16조 원"
+        },
+        {
+          "label": "내년 성장률 전망",
+          "value": "3.9%",
+          "change": ""
+        },
+        {
+          "label": "내년 공적주택",
+          "value": "약 22만 가구",
+          "change": ""
+        }
+      ],
+      "people": [],
+      "photos": [
+        "Government Complex Seoul",
+        "Government Complex Sejong",
+        "Seoul apartment buildings"
+      ],
+      "sources": [
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10977131",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261221001090",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "서울경제",
+          "url": "https://www.sedaily.com/article/20129607",
+          "date": "2026-12-22"
+        },
+        {
+          "outlet": "아이뉴스24",
+          "url": "https://m.inews24.com/v/9990831",
+          "date": "2026-12-22"
+        }
+      ],
+      "check": [
+        "성장률은 정부 전망치이며 한국은행 전망은 4.1%로 보도됨",
+        "사업별 세부 금액은 보도마다 반올림 차이가 있음"
+      ],
+      "tags": [
+        "2027 경제정책방향",
+        "서민금융",
+        "공적주택",
+        "일자리",
+        "경제성장률"
+      ],
+      "as_of": "2026-12-22 14:30 기준"
+    }
+  ]
+}
