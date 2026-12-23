@@ -1,0 +1,332 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "본회의 자동 산회",
+      "headline": "본회의 자동 산회",
+      "title": "본회의 자동 산회…정점식 “조속한 속개” 한병도 “이해할 수 없는 행동” | 12월 24일 정오 정치 헤드라인",
+      "lines": [
+        "국회 본회의 자동 산회로 법안 8건 처리가 무산됐습니다.",
+        "기업구조조정촉진법만 23일 찬성 172표로 통과됐습니다.",
+        "예금자보호법 등이 남은 채 24일 0시에 끝났습니다.",
+        "국민의힘은 8건 모두 필리버스터를 하겠다고 했습니다.",
+        "조정식 의장은 여야 합의가 없다며 회의를 멈췄습니다."
+      ],
+      "why": "기업 워크아웃 제도는 2030년 말까지 이어집니다",
+      "sides": [
+        {
+          "who": "정점식 국민의힘 원내대표",
+          "says": "본회의를 빨리 다시 열라는 입장입니다"
+        },
+        {
+          "who": "한병도 민주당 원내대표",
+          "says": "필리버스터를 철회하라는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "정점식",
+          "en": "Jeong Jeom-sig",
+          "role": "국민의힘 원내대표",
+          "wiki": "정점식"
+        },
+        {
+          "name": "한병도",
+          "en": "Han Byung-do",
+          "role": "더불어민주당 원내대표",
+          "wiki": "한병도"
+        },
+        {
+          "name": "조정식",
+          "en": "Cho Jeong-sik",
+          "role": "국회의장",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "National Assembly Building Seoul night",
+        "Korea Deposit Insurance Corporation",
+        "Yeouido financial district",
+        "Government Complex Sejong"
+      ],
+      "chart": {
+        "title": "기촉법 개정안 본회의 표결",
+        "unit": "명",
+        "source": "국회 본회의 12월 23일",
+        "items": [
+          {
+            "label": "찬성",
+            "value": 172
+          },
+          {
+            "label": "반대",
+            "value": 0
+          },
+          {
+            "label": "기권",
+            "value": 2
+          }
+        ]
+      },
+      "sources": [
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6397256",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "신아일보",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098904",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "뉴시스",
+          "url": "http://www.newstong.co.kr/view3.aspx?seq=14903572",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612232320188414",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "데일리한국",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438535",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2664689",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791461",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": [
+        "29일 본회의 개최는 전망 보도라 본문에서 제외",
+        "국민의힘은 기촉법 표결에 참여하지 않음"
+      ],
+      "tags": [
+        "본회의 자동 산회",
+        "필리버스터",
+        "기촉법",
+        "정점식",
+        "한병도"
+      ],
+      "heat": {
+        "outlets": [
+          "뉴스1",
+          "뉴시스",
+          "파이낸셜뉴스",
+          "신아일보",
+          "국제뉴스",
+          "스페셜타임스",
+          "매일일보"
+        ],
+        "latest": "2026-12-24 00:18",
+        "reason": "자정에 본회의가 자동 산회돼 여러 매체가 밤사이 속보와 종합으로 다룸"
+      },
+      "as_of": "2026-12-24 06:43 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "한동훈 제명",
+      "headline": "한동훈 제명, 1월에 결정",
+      "title": "한동훈 제명 심문…장동혁 “가처분 기각될 것” 한동훈 측 “연좌제” | 12월 24일 저녁 정치 헤드라인",
+      "lines": [
+        "한동훈 제명 효력을 멈출지 법원이 내년 1월 결정합니다.",
+        "서울남부지법은 23일 가처분 첫 심문을 열었습니다.",
+        "장동혁 대표는 직접 나와 제명이 정당하다고 했습니다.",
+        "한 의원 측은 가족의 글로 징계한 것을 문제 삼았습니다.",
+        "재판부는 31일까지 추가 자료를 받기로 했습니다."
+      ],
+      "why": "받아들여지면 본안 판결 전 당원 자격을 되찾습니다",
+      "sides": [
+        {
+          "who": "한동훈 의원 측",
+          "says": "헌법이 금지한 연좌제라는 입장입니다"
+        },
+        {
+          "who": "장동혁 국민의힘 대표",
+          "says": "적법하고 적절한 징계라는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "장동혁",
+          "en": "Jang Dong-hyeok",
+          "role": "국민의힘 대표",
+          "wiki": ""
+        },
+        {
+          "name": "한동훈",
+          "en": "Han Dong-hoon",
+          "role": "무소속 의원",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Seoul Southern District Court",
+        "People Power Party headquarters Yeouido",
+        "National Assembly Building Seoul",
+        "Cheong Wa Dae",
+        "Yangcheon District Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "서울신문",
+          "url": "https://www.seoul.co.kr/news/politics/2026/12/24/20261224006004",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398667",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612231621001/",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "폴리뉴스",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751545",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6397054",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": [
+        "결정 시점은 매체별로 1월 초중순·중순으로 달라 1월로만 표기",
+        "23일 저녁 영상과 같은 사건이라 심문 뒤 나온 양측 주장과 결정 일정을 앞세움"
+      ],
+      "tags": [
+        "한동훈 제명",
+        "장동혁",
+        "한동훈",
+        "가처분",
+        "국민의힘"
+      ],
+      "heat": {
+        "outlets": [
+          "서울신문",
+          "시사저널",
+          "경향신문",
+          "폴리뉴스",
+          "뉴스1",
+          "오마이뉴스"
+        ],
+        "latest": "2026-12-24 02:43",
+        "reason": "첫 심문에서 양측이 맞선 내용과 1월 결정 일정을 여러 매체가 밤까지 보도"
+      },
+      "as_of": "2026-12-24 06:43 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "부동산감독원",
+      "headline": "부동산감독원 설립 논의",
+      "title": "李대통령, 부동산감독원 설립 논의…집값 띄우기 대책회의 주재 | 12월 24일 밤 정치 헤드라인",
+      "lines": [
+        "이재명 대통령이 23일 부동산감독원 설립을 논의했습니다.",
+        "집값 띄우기와 기획부동산 단속 상황도 점검했습니다.",
+        "국토부와 경찰청, 국세청 등 6개 기관장이 참석했습니다.",
+        "설치 법안은 국회 상임위 단계에 머물러 있습니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "why": "감독원을 새로 만들려면 국회가 법을 통과시켜야 합니다",
+      "sides": [
+        {
+          "who": "청와대",
+          "says": "불법행위에 체계적으로 대응하자는 입장입니다"
+        },
+        {
+          "who": "국민의힘",
+          "says": "금융정보까지 보는 권한은 과하다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "이재명",
+          "en": "Lee Jae-myung",
+          "role": "대통령",
+          "wiki": "이재명"
+        }
+      ],
+      "photos": [
+        "Cheong Wa Dae",
+        "Apartment complex Seoul Gangnam",
+        "National Tax Service Korea building",
+        "Korean National Police Agency headquarters",
+        "Financial Supervisory Service Korea",
+        "Government Complex Sejong"
+      ],
+      "sources": [
+        {
+          "outlet": "디지털타임스",
+          "url": "https://www.dt.co.kr/article/12102290",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2664825",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612231938076148",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/president/6397163",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "SBS Biz",
+          "url": "https://supple.kr/news/cmxfx3gob7gg4ffe8y2utluf2",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0101_202602101336081263",
+          "date": "2026-02-10"
+        }
+      ],
+      "check": [
+        "국민의힘 입장은 2월 논평과 12월 9일 보도 기준, 23일 회의에 대한 새 논평은 확인 못 함"
+      ],
+      "tags": [
+        "부동산감독원",
+        "이재명 대통령",
+        "집값 띄우기",
+        "기획부동산",
+        "부동산 대책"
+      ],
+      "heat": {
+        "outlets": [
+          "디지털타임스",
+          "이투데이",
+          "파이낸셜뉴스",
+          "뉴스1",
+          "미디어펜"
+        ],
+        "latest": "2026-12-24 05:00",
+        "reason": "대통령이 직접 회의를 주재했고 집값은 관심이 큰 쟁점이라 여러 매체가 보도"
+      },
+      "as_of": "2026-12-24 06:43 기준"
+    }
+  ]
+}
