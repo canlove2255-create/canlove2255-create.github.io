@@ -1,0 +1,235 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "한동훈 제명",
+      "headline": "장동혁, 법정 직접 출석",
+      "title": "장동혁, 한동훈 제명 법정 직접 출석…“다시 징계할 수 있다” | 12월 23일 저녁 정치 헤드라인",
+      "lines": [
+        "한동훈 제명 사건 법정에 장동혁 대표가 23일 직접 나왔습니다.",
+        "한 의원이 낸 제명 효력정지 가처분의 첫 심문이 열렸습니다.",
+        "국민의힘은 당원게시판 사건을 이유로 1월 29일 제명했습니다.",
+        "윤석열 전 대통령 부부 비방 글에 가족이 연루됐다는 의혹입니다.",
+        "장 대표는 가처분이 인용돼도 다시 징계할 수 있다고 밝혀 왔습니다."
+      ],
+      "why": "인용되면 한 의원은 본안 판결 전 당원 신분을 되찾습니다",
+      "sides": [
+        {
+          "who": "한동훈 무소속 의원",
+          "says": "본인은 글을 쓴 적이 없다는 입장입니다"
+        },
+        {
+          "who": "장동혁 국민의힘 대표",
+          "says": "제명 징계는 정당했다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "한동훈",
+          "en": "Han Dong-hoon",
+          "role": "무소속 의원",
+          "wiki": ""
+        },
+        {
+          "name": "장동혁",
+          "en": "Jang Dong-hyeok",
+          "role": "국민의힘 대표",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Seoul Southern District Court",
+        "National Assembly of South Korea building",
+        "Yeouido Seoul skyline",
+        "Mok-dong Yangcheon District Seoul",
+        "People Power Party headquarters"
+      ],
+      "sources": [
+        {
+          "outlet": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122315003491789",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612230727001/",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10978135",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=398507",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6395437",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "월요신문",
+          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322587",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": [
+        "장 대표 출석은 23일 오후 출석 사진 기사 제목(네이트 게재)과 예고 기사로 확인, 법정 발언 내용은 기사 확인 전이라 제외",
+        "“다시 징계할 수 있다”는 심문 당일 발언이 아니라 이전부터 밝혀 온 입장",
+        "한 의원의 23일 페이스북 글은 매일신문 한 곳에서만 확인해 제외",
+        "가처분 결정은 확인되지 않음"
+      ],
+      "tags": [
+        "한동훈 제명",
+        "장동혁",
+        "한동훈 가처분",
+        "당원게시판",
+        "국민의힘"
+      ],
+      "heat": {
+        "outlets": [
+          "매일신문",
+          "경향신문",
+          "헤럴드경제",
+          "시사저널",
+          "뉴스1",
+          "MBC",
+          "문화일보",
+          "월요신문"
+        ],
+        "latest": "2026-12-23 15:13",
+        "reason": "당 대표가 직접 법정에 나온 첫 심문을 다수 매체가 23일 주요 기사로 다룸"
+      },
+      "as_of": "2026-12-23 15:23 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "국민의힘 필리버스터",
+      "headline": "법안 8건 모두 필리버스터",
+      "title": "국민의힘 필리버스터 8건 전부로 확대…민주당 탄핵 “재론의 여지 없다” | 12월 23일 밤 정치 헤드라인",
+      "lines": [
+        "국민의힘 필리버스터가 남은 법안 8건 전부로 확대됐습니다.",
+        "23일 의원총회에서 한 건만 하려던 방침을 바꿨습니다.",
+        "의원 전원이 나서 31일 밤까지 이어가겠다는 계획입니다.",
+        "조희대 대법원장 탄핵소추 취소 결의안도 내기로 했습니다.",
+        "민주당 대변인은 탄핵 철회에 재론의 여지가 없다고 했습니다."
+      ],
+      "why": "예금자보호법 등 연말에 효력이 끝나는 법안들이 걸려 있습니다",
+      "sides": [
+        {
+          "who": "한병도 민주당 원내대표",
+          "says": "합의를 깬 행위라는 입장입니다"
+        },
+        {
+          "who": "최수진 국민의힘 의원",
+          "says": "탄핵에 맞설 원내 수단이란 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "한병도",
+          "en": "Han Byung-do",
+          "role": "더불어민주당 원내대표",
+          "wiki": "한병도"
+        },
+        {
+          "name": "최수진",
+          "en": "Choi Su-jin",
+          "role": "국민의힘 원내수석대변인",
+          "wiki": ""
+        },
+        {
+          "name": "조희대",
+          "en": "Jo Hee-dae",
+          "role": "대법원장(직무 정지)",
+          "wiki": "조희대"
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "Supreme Court of Korea",
+        "Constitutional Court of Korea",
+        "Korea Deposit Insurance Corporation",
+        "Sejong City Hall"
+      ],
+      "sources": [
+        {
+          "outlet": "서울경제",
+          "url": "https://m.sedaily.com/article/20130241",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009649",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "신아일보",
+          "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098653",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "미디어펜",
+          "url": "https://www.mediapen.com/news/view/1146704",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "프레시안",
+          "url": "https://www.pressian.com/pages/articles/2026122310390600770&ref=rss",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "투데이코리아",
+          "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410843",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612231436341805",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "서울경제",
+          "url": "https://www.sedaily.com/article/20130272",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": [
+        "기촉법 표결 결과는 15시 23분까지 기사로 확인되지 않아 제외",
+        "결의안은 당일 제출 방침까지만 확인, 접수 여부는 미확인",
+        "대학생 집회는 저녁 행사라 결과를 알 수 없어 제외",
+        "'합의'는 한병도 원내대표의 주장으로만 표기",
+        "의원 1인당 발언 시간은 매체별로 달라 제외"
+      ],
+      "tags": [
+        "국민의힘 필리버스터",
+        "조희대 탄핵",
+        "탄핵소추 취소 결의안",
+        "한병도",
+        "예금자보호법"
+      ],
+      "heat": {
+        "outlets": [
+          "뉴스1",
+          "서울경제",
+          "아시아투데이",
+          "신아일보",
+          "미디어펜",
+          "머니투데이",
+          "로이슈",
+          "파이낸셜뉴스"
+        ],
+        "latest": "2026-12-23 15:15",
+        "reason": "23일 낮 방침 변경을 여러 매체가 다뤘고 탄핵 철회를 둘러싼 여야 입장이 정면으로 갈림"
+      },
+      "as_of": "2026-12-23 15:23 기준"
+    }
+  ]
+}
