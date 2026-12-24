@@ -94,7 +94,7 @@ def description(story):
     lines = [l for l in story["lines"]]
     out = "\n".join(lines)
     if story.get("why"):
-        out += f"\n\n왜 중요해? {story['why']}"
+        out += f"\n\n{str(story.get('why_label') or '왜 중요해?').strip()} {story['why']}"
     out += f"\n\n({story.get('as_of', '')} 보도 기준 요약)\n\n출처"
     for s in story["sources"]:
         out += f"\n- {s.get('outlet', '')}: {s.get('url', '')}"

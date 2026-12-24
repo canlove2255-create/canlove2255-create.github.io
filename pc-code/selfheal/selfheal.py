@@ -38,7 +38,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-SELFHEAL_VERSION = 3
+SELFHEAL_VERSION = 4
 REPO = "canlove2255-create/canlove2255-create.github.io"
 LOG_BRANCH = "pc-logs"
 CODE_DIR = "pc-code"
@@ -62,6 +62,8 @@ PIP_NAMES = {"PIL": "pillow", "cv2": "opencv-python", "googleapiclient": "google
              "google_auth_oauthlib": "google-auth-oauthlib", "yaml": "pyyaml", "bs4": "beautifulsoup4",
              "dateutil": "python-dateutil", "dotenv": "python-dotenv", "imageio_ffmpeg": "imageio-ffmpeg",
              "kokoro_onnx": "kokoro-onnx", "sklearn": "scikit-learn"}
+# 정해진 시각 + 70분이 지나도 오늘 돈 기록이 없으면 매시간 점검이 대신 실행 (요일: 월=0). 두 앱 모두 재실행해도 중복 업로드 안 함
+CATCH_UP = {"NewsShorts": ("07:30", range(7)), "TravelShorts": ("12:10", range(7)), "TravelWeekly": ("13:40", (2, 5))}
 RUN_TIMEOUT = 4 * 3600
 MAX_RERUNS_PER_DAY = 2
 
@@ -99,6 +101,43 @@ def save_json(p, data):
     tmp = p.with_suffix(".tmp")
     tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     os.replace(tmp, p)
+
+
+_state_base = {}
+
+
+def load_state():
+    """state.json 읽기. 여러 작업이 동시에 돌아서, 저장할 때 내가 바꾼 것만 합치려고 읽은 모습을 기억해 둠."""
+    st = load_json(STATE_FILE, {})
+    _state_base[id(st)] = json.loads(json.dumps(st))
+    return st
+
+
+def save_state(state):
+    """그 사이 다른 작업이 적은 기록(예: 뉴스 실행 결과)을 지우지 않게, 바뀐 칸만 지금 파일에 합쳐서 저장."""
+    base = _state_base.get(id(state), {})
+    cur = load_json(STATE_FILE, {})
+    for k in set(base) | set(state):
+        old, new = base.get(k), state.get(k)
+        if old == new:
+            continue
+        if isinstance(new, dict) and isinstance(cur.get(k), dict):
+            old = old if isinstance(old, dict) else {}
+            for kk in set(old) | set(new):
+                if old.get(kk) == new.get(kk):
+                    continue
+                if kk in new:
+                    cur[k][kk] = new[kk]
+                else:
+                    cur[k].pop(kk, None)
+        elif k in state:
+            cur[k] = new
+        else:
+            cur.pop(k, None)
+    save_json(STATE_FILE, cur)
+    state.clear()
+    state.update(cur)
+    _state_base[id(state)] = json.loads(json.dumps(cur))
 
 
 def sha256(b):
@@ -253,7 +292,7 @@ def update_code(apps, state, only_groups=None):
         say(f"최신 코드 확인 실패(인터넷?): {e}")
         return changed
     finally:
-        save_json(STATE_FILE, state)
+        save_state(state)
     if not m:
         say("저장소에 pc-code 가 아직 없음")
         return changed
@@ -335,7 +374,7 @@ def update_code(apps, state, only_groups=None):
             say(f"코드 업데이트: {g} → 버전 {ver} ({', '.join(new)}) [{m['_branch']}]")
         except Exception as e:
             say(f"코드 업데이트 실패 {g}: {e} (기존 코드로 계속)")
-    save_json(STATE_FILE, state)
+    save_state(state)
     return changed
 
 
@@ -406,7 +445,7 @@ def new_log_text(folder, before):
 def afternoon_alive():
     """어제 오후(15~19시대)에 이 PC 에서 매시간 점검이 돌았나 → 그럼 저녁 영상을 오후로 미뤄도 안전."""
     y = (now() - timedelta(days=1)).strftime("%Y-%m-%d")
-    return y in load_json(STATE_FILE, {}).get("pm_seen", [])
+    return y in load_state().get("pm_seen", [])
 
 
 def news_evening_pending(apps):
@@ -521,6 +560,23 @@ def pip_install(app, apps, mod):
     return r.returncode == 0
 
 
+def lock_alive(lock):
+    """잠금 파일을 만든 프로그램이 아직 도는지. PC 가 도중에 꺼지면 잠금만 남아서 다음 실행까지 막히는 걸 피함."""
+    try:
+        if time.time() - lock.stat().st_mtime >= RUN_TIMEOUT + 600:
+            return False
+        pid = int(lock.read_text().strip())
+    except Exception:
+        return False
+    if os.name != "nt":
+        return True
+    try:
+        r = subprocess.run(["tasklist", "/FI", f"PID eq {pid}", "/FO", "CSV", "/NH"], capture_output=True, timeout=30)
+        return "python" in decode_any(r.stdout).lower()
+    except Exception:
+        return True
+
+
 def run_app(app, why="schedule"):
     apps = load_json(APPS_FILE, {})
     if app not in apps:
@@ -528,7 +584,7 @@ def run_app(app, why="schedule"):
         return 2
     lock = HOME / f"{app}.lock"
     try:
-        if lock.exists() and time.time() - lock.stat().st_mtime < RUN_TIMEOUT + 600:
+        if lock.exists() and lock_alive(lock):
             say(f"[{app}] 이미 실행 중이라 건너뜀")
             return 0
         lock.write_text(str(os.getpid()))
@@ -546,7 +602,7 @@ def run_app(app, why="schedule"):
 def _run_app(app, apps, why):
     if why == "wait":
         os.environ["NEWS_WAIT_MINUTES"] = "10"      # 다시 시도할 땐 오래 안 기다림
-    state = load_json(STATE_FILE, {})
+    state = load_state()
     groups = APP_GROUPS.get(app, [])
     changed = update_code(apps, state, only_groups=groups)
     attempts, fixes = [], []
@@ -608,7 +664,7 @@ def finish(app, apps, state, attempts, fixes, why):
         st["failed_version"] = state.get("latest_seen", 0)
     else:
         st.pop("failed_at", None)
-    save_json(STATE_FILE, state)
+    save_state(state)
     say(f"[{app}] 결과: {r['kind']} {'; '.join(r['hard'])} {('/ 고친 시도: ' + ', '.join(fixes)) if fixes else ''}")
 
     status = {"app": app, "result": r["kind"], "why": why, "start": attempts[0]["start"], "end": r["end"],
@@ -663,21 +719,63 @@ def report_text(app, apps, state, attempts, fixes, why):
 
 
 # ---------------------------------------------------------------- 매시간 점검
+def task_enabled(name):
+    """작업 스케줄러에 있고 꺼져 있지 않은지. 사용자가 일부러 끈 작업은 대신 돌리지 않음."""
+    if os.name != "nt":
+        return True
+    xml = query_task_xml(name)
+    if not xml:
+        return False
+    settings = re.search(r"<Settings>.*?</Settings>", xml, re.S)
+    return not (settings and re.search(r"<Enabled>\s*false\s*</Enabled>", settings.group(0), re.I))
+
+
+def missed_today(app, state):
+    """오늘 돌았어야 하는데 기록이 없나."""
+    if app not in CATCH_UP or now().hour >= 22:
+        return False
+    at, days = CATCH_UP[app]
+    if now().weekday() not in days:
+        return False
+    hh, mm = map(int, at.split(":"))
+    due = now().replace(hour=hh, minute=mm, second=0, microsecond=0) + timedelta(minutes=70)
+    last = str(state.get("apps", {}).get(app, {}).get("last_run") or "")[:10]
+    return now() >= due and last != now().strftime("%Y-%m-%d") and task_enabled(app)
+
+
+def pc_snapshot(apps, state, latest):
+    """클라우드에서 PC 상태를 볼 수 있게: 작업별 마지막 실행, 스케줄 켜짐, 최근 실행 로그 몇 줄."""
+    tails = {}
+    for app, fn in (("NewsShorts", "auto_log.txt"), ("NewsWeekly", "weekly_log.txt"),
+                    ("TravelShorts", "travel_auto_log.txt"), ("TravelWeekly", "travel_weekly_log.txt")):
+        try:
+            f = Path(apps[app]["folder"]) / fn
+            tails[app] = [scrub(x)[:300] for x in f.read_text(encoding="utf-8", errors="replace").splitlines()[-25:]]
+        except Exception:
+            pass
+    return {"date": now().strftime("%Y-%m-%d"), "time": now().isoformat(timespec="seconds"),
+            "selfheal": SELFHEAL_VERSION,
+            "apps": {k: {"last_run": state.get("apps", {}).get(k, {}).get("last_run"),
+                         "last_result": state.get("apps", {}).get(k, {}).get("last_result"),
+                         "enabled": task_enabled(k), "running": lock_alive(HOME / f"{k}.lock")} for k in apps},
+            "code_version": state.get("installed", {}), "latest_seen": latest, "log_tail": tails}
+
+
 def check():
     apps = load_json(APPS_FILE, {})
-    state = load_json(STATE_FILE, {})
+    state = load_state()
     update_code(apps, state, only_groups=["__none__"])   # selfheal 자신 + 최신 버전 번호만
     latest = state.get("latest_seen", 0)
     today = now().strftime("%Y-%m-%d")
     ran = []
     if 15 <= now().hour < 20 and today not in state.get("pm_seen", []):
         state["pm_seen"] = (state.get("pm_seen", []) + [today])[-7:]
-        save_json(STATE_FILE, state)
+        save_state(state)
     if now().hour >= 15 and news_evening_pending(apps):
         say("[NewsShorts] 저녁 뉴스 영상: 오후 최신 대본 확인")
         run_app("NewsShorts", why="evening")
         ran.append("NewsShorts")
-        state = load_json(STATE_FILE, {})
+        state = load_state()
     for app in apps:
         st = state.get("apps", {}).get(app, {})
         if st.get("last_result") == "wait":
@@ -690,7 +788,7 @@ def check():
                 say(f"[{app}] 기다리던 것(대본 등)이 왔는지 다시 실행")
                 run_app(app, why="wait")
                 ran.append(app)
-                state = load_json(STATE_FILE, {})
+                state = load_state()
             continue
         if st.get("last_result") != "fail" or not st.get("failed_at"):
             continue
@@ -706,21 +804,23 @@ def check():
             say(f"[{app}] 고친 코드(버전 {latest})가 올라와서 다시 실행")
             run_app(app, why="rerun")
             ran.append(app)
-            state = load_json(STATE_FILE, {})
+            state = load_state()
+    # 기록은 실행 전에 먼저 올려 둠 (실행이 오래 걸리거나 막혀도 상태를 볼 수 있게). 하루 두 번: 첫 점검, 21시 이후
+    mark = f"{today} v{SELFHEAL_VERSION} {'night' if now().hour >= 21 else 'day'}"
+    if state.get("alive_mark") != mark:
+        info = pc_snapshot(apps, state, latest)
+        if push_file("status/_pc.json", json.dumps(info, ensure_ascii=False, indent=2), f"PC 켜짐 {today}"):
+            state["alive_mark"] = mark
+            save_state(state)
+    for app in apps:
+        if app not in ran and missed_today(app, state):
+            say(f"[{app}] 오늘 실행 기록이 없어서 지금 실행")
+            run_app(app, why="catchup")
+            state = load_state()
     try:
         adopt_travel_weekly(apps)
     except Exception as e:
         say(f"여행 주간 작업 자동 등록 문제(다음 점검 때 다시): {e}")
-    # 하루 한 번 PC 살아있음 기록
-    if state.get("alive_day") != today:
-        info = {"date": today, "time": now().isoformat(timespec="seconds"), "selfheal": SELFHEAL_VERSION,
-                "apps": {k: {"last_run": v.get("last_run"), "last_result": v.get("last_result")}
-                         for k, v in state.get("apps", {}).items()},
-                "code_version": state.get("installed", {}), "latest_seen": latest}
-        if push_file("status/_pc.json", json.dumps(info, ensure_ascii=False, indent=2), f"PC 켜짐 {today}"):
-            state = load_json(STATE_FILE, {})
-            state["alive_day"] = today
-            save_json(STATE_FILE, state)
     return 0
 
 
@@ -988,7 +1088,7 @@ def install():
     print(" - SelfHealCheck(매시간 점검): " + ("OK" if r.returncode == 0 else decode_any(r.stdout + r.stderr)))
 
     print("\n 최신 코드 받는 중...")
-    state = load_json(STATE_FILE, {})
+    state = load_state()
     ch = update_code(apps, state)
     print(f" 코드 업데이트: {', '.join(ch) if ch else '이미 최신이거나 받을 것 없음'}")
     try:
@@ -1033,11 +1133,11 @@ def main():
         if c == "check":
             return check()
         if c == "update":
-            ch = update_code(load_json(APPS_FILE, {}), load_json(STATE_FILE, {}))
+            ch = update_code(load_json(APPS_FILE, {}), load_state())
             print("업데이트:", ch or "없음")
             return 0
         if c == "adopt-travel-weekly":
-            update_code(load_json(APPS_FILE, {}), load_json(STATE_FILE, {}), only_groups=["travel"])
+            update_code(load_json(APPS_FILE, {}), load_state(), only_groups=["travel"])
             ok = adopt_travel_weekly(load_json(APPS_FILE, {}), force=True)
             print("여행 주간 작업 연결:", "OK" if ok else "안 됨 (TravelShorts 가 selfheal 에 없거나 travel_weekly.py 없음)")
             return 0 if ok else 1

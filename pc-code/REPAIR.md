@@ -50,3 +50,10 @@
 ## 저녁 뉴스는 오후 최신 대본으로 (12/22)
 - 아침 NewsShorts 는 첫 영상(12시)만 올리고, 18시·21시 몫은 아침 대본을 예비로 넣어 뉴스 폴더 `pending_pm.json` 에 남긴다. selfheal `check()` 가 15시부터 매시간 NewsShorts 를 다시 실행해 `scripts/날짜-pm.json`(오후 대본)으로 만들고, 공개 100분 전까지 없으면 예비로 올린다.
 - 어제 15~19시대에 점검이 돈 기록(state.json `pm_seen`)이 없으면 미루지 않고 아침에 다 올린다(PC 를 오후에 끄는 날 대비). 끄려면 config `EVENING_UPDATE=False`.
+
+## 12/24 추가 (수입 우선 전환, selfheal v4)
+- selfheal 상태 저장은 `load_state()`/`save_state()` 만 쓴다(바뀐 칸만 합침). 예전엔 동시에 끝난 작업이 서로의 기록을 지웠다.
+- `CATCH_UP`: 정해진 시각 + 70분 뒤에도 오늘 기록이 없으면 점검이 대신 실행(스케줄러에서 끈 작업은 안 건드림). TravelWeekly 는 수요일(실용 가이드)에도 이걸로 돈다.
+- `status/_pc.json` 에 작업별 켜짐·실행 중 여부와 최근 로그 25줄이 하루 두 번 올라온다.
+- 여행 쇼츠 `ending`(esim/arex/pickup/food/night/stay) → travel_auto.ENDINGS, 긴 영상 `links`·`stay_link`·`kind:"guide"` → travel_weekly. 제휴·가족 운영 공개 문구는 코드에 있으니 지우지 말 것.
+- 뉴스 `why_label` → render.WHY_LABELS 에 있는 값만.

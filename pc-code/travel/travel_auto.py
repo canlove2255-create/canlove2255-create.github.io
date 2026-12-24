@@ -37,6 +37,15 @@ SPEED = 1.1
 ADD_AFFILIATE_ENDING = True            # 마지막에 제휴 안내 한 장면 자동 추가 (자막+음성)
 AFFILIATE_SAY = "Travel links in my profile. Some are affiliate links."  # 2026-12-20 짧게(25초 목표). 자세한 제휴 안내는 설명란 첫 줄
 AFFILIATE_LABEL = "Link in profile"
+# 대본의 ending 값 → 마지막 장면 (문구, 라벨). 주제와 맞는 링크 하나만 안내. 제휴·가족 운영 공개 문구를 꼭 포함.
+ENDINGS = {
+    "esim": ("Korea eSIM link in my profile. It's an affiliate link.", "eSIM link in profile"),
+    "arex": ("Airport train link in my profile. It's an affiliate link.", "Train link in profile"),
+    "pickup": ("Airport pickup link in my profile. It's an affiliate link.", "Pickup link in profile"),
+    "food": ("Seoul food tour link in my profile. It's an affiliate link.", "Food tour in profile"),
+    "night": ("Seoul night tour link in my profile. It's an affiliate link.", "Night tour in profile"),
+    "stay": ("My family runs ENON STAY in Daegu. Link in my profile.", "Family-run stay in Daegu"),
+}
 DESC_FIRST_LINE = ("Korea travel essentials (eSIM, airport train, tours): linktr.ee/koreatravelhacks.tips. "
                    "Tap the channel name for the link. Some are affiliate links; I may earn a commission "
                    "at no extra cost to you.")
@@ -191,8 +200,9 @@ def to_render_tip(tip):
         scenes.append([s.get("visual", ""), s["text"], s.get("emoji", "📌"), s["label"]])
         says.append(s.get("say") or s["text"])
     if ADD_AFFILIATE_ENDING:
-        scenes.append(["", AFFILIATE_SAY, "🔗", AFFILIATE_LABEL])
-        says.append(AFFILIATE_SAY)
+        end_say, end_label = ENDINGS.get(str(tip.get("ending") or ""), (AFFILIATE_SAY, AFFILIATE_LABEL))
+        scenes.append(["", end_say, "🔗", end_label])
+        says.append(end_say)
     t["scenes"] = scenes
     t["_says"] = says
     t["_photo_q"] = [s.get("photo", "") for s in tip["scenes"]] + ([""] if ADD_AFFILIATE_ENDING else [])

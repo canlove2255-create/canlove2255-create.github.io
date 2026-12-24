@@ -246,6 +246,21 @@ def photo_index(seg_i, n):
 
 
 # ───────── 대본 → 장면 목록 ─────────
+# 해설 카드 제목(대본 why_label) → 읽을 말. 매번 같은 틀로 보이지 않게 이야기에 맞는 것을 대본이 고름.
+WHY_LABELS = {
+    "왜 중요해?": "왜 중요할까요?",
+    "비교해 보면": "비교해 보면 이렇습니다.",
+    "갈리는 지점": "두 쪽이 갈리는 지점은 이렇습니다.",
+    "숫자로 보면": "숫자로 보면 이렇습니다.",
+    "다음 순서는": "다음 순서는 이렇습니다.",
+}
+
+
+def why_label(story):
+    label = str(story.get("why_label") or "").strip()
+    return label if label in WHY_LABELS else "왜 중요해?"
+
+
 def build_segments(story):
     segs = []
     lines = [l.strip() for l in story["lines"] if l.strip()]
@@ -258,7 +273,8 @@ def build_segments(story):
         say = " ".join(f"{topic_particle(s['who'])} {s['says'].rstrip('.')}." for s in story["sides"])
         segs.append({"kind": "sides", "say": say, "sides": story["sides"]})
     if story.get("why"):
-        segs.append({"kind": "why", "say": "왜 중요할까요? " + story["why"], "text": story["why"]})
+        segs.append({"kind": "why", "say": f"{WHY_LABELS[why_label(story)]} {story['why']}", "text": story["why"],
+                     "label": why_label(story)})
     outro = "출처는 설명란에 있습니다."
     if story["category"] == "증시":
         outro += " 투자 권유가 아닌 정보 전달입니다."
@@ -492,7 +508,7 @@ def layer_for(seg, story, accent):
     elif k == "why":
         n = len(wrap(d, seg["text"], font(70), W - 250))
         rounded(d, (70, 560, W - 70, 840 + n * int(70 * 1.35)), 48, fill=(8, 12, 26, 215), outline=accent + (255,), width=4)
-        d.text((125, 630), "왜 중요해?", font=font(66), fill=accent)
+        d.text((125, 630), seg.get("label") or "왜 중요해?", font=font(66), fill=accent)
         text_block(d, seg["text"], font(70), 125, 780, W - 250, WHITE, gap=1.35)
     elif k == "outro":
         nsrc = len(story["sources"][:4])

@@ -1,9 +1,9 @@
 {
- "version": 202612221450,
- "note": "뉴스 저녁 영상은 오후 최신 정치뉴스로 (pending_pm), selfheal v3",
+ "version": 202612241227,
+ "note": "수입 우선: 여행 끝 문구·긴 영상 링크·수요일 가이드, 뉴스 해설 라벨, selfheal v4",
  "selfheal": {
   "files": {
-   "selfheal.py": "d6ed493b280c8897d2ae052fb07969c849d98d455505482f8b31b9951a70a321",
+   "selfheal.py": "a51a4309bc8ba2309a5d7503717ccc8bb3174df03f8965f704ae52d0ce52eaf4",
    "selfheal_boot.py": "63fca7c387eaed70e76eaa6e772c8d02122c83497c220c95740f5d64fd7875a8"
   }
  },
@@ -17,10 +17,10 @@
     "people.py": "d413a187b48430e6e3c853817bdde6878b00ef8471bb65fb1c58e2d6475a098a",
     "photos.py": "73c692304371fbf67dd86b3b680bda4733b146f3392c0a546b301ca1a398d066",
     "relogin.py": "615dd972a480e8bcf054ec8d1bd44876289a98b7b2b5b166c11e28f60fa4dc86",
-    "render.py": "52fe11eaa5344afe7398665ff6be6d281a46a93b5cf4a1c8c85d2fd6960406de",
+    "render.py": "a43beae19a9c51265dbc5125e37be1ff7323eb8f03257a84a52853b13ef470ce",
     "setup_schedule.py": "acc9bafece6a653d594b6dfc5886851828a0a0fb873743a7e0368a37f6218ca4",
     "tts.py": "f313c6b01b67bab83d97bf19cac4c174ee9e31b3b2a9c2761c3318d9b26c0f59",
-    "uploader.py": "dd3d1eeab50f2c8e18737ed5c2cdcecc8c5a2812881f8fbba747f5146d3837cc",
+    "uploader.py": "d3ce416e3c12b3a2a6dd5b0b2420d4c7d2dc064a63777669037684c801faedd2",
     "writer.py": "41a265fb3011e9eff7838e4be81e123ce19f2cd3657788aa2abfb325477482cd"
    },
    "defaults": {
@@ -52,8 +52,8 @@
     "render_spots.py": "82a681098d658dec4005452d1ec27ed811d1af7ae3f9c4621fec285f4bde33f5",
     "render_tip.py": "711c83242670184edf7d69d12dabf34fa2c6bd66da095b9d3f25343ca68e1061",
     "setup_schedule_travel.py": "757f9ac6aa3434ad89a9ae0c827c5f64d1c4d313915f0ff4b32480271be62bf4",
-    "travel_auto.py": "18821e87e1a4c76802ac6b2153119377011b87c3cf7d4fac9e4391cd6bab303b",
-    "travel_weekly.py": "88602f1fcd8634c8b9299ca061d9bda6acd8ee3580c274d7a1c1be9537537df4",
+    "travel_auto.py": "9547c6e7eac7363589db89b6b4b963c58aacdfa0f3329fe945f7ea820254c34e",
+    "travel_weekly.py": "5271bf97254e3d20fe454cd2bae38df7d33cc9c95d28f9f5a9a33d5fc7a3116a",
     "travel_weekly_render.py": "6cec8a388ecd5a2417e15af4803f321f167d974738d2d2eb0c11335291febce5",
     "upload_shorts.py": "15c9528ec76d0f0bf8fcaa188e2f4cab9d44054c7a9c8f58b1bb3967606b7f10"
    },

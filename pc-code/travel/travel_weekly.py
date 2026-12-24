@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Korea Travel Hacks - 이번 주 관광지 모음 가로 롱폼 (5~8분) 자동 제작 + 예약 업로드. 매주 토요일.
+Korea Travel Hacks - 가로 롱폼 (5~8분) 자동 제작 + 예약 업로드. 토요일 = 이번 주 관광지 모음, 수요일 = 실용 가이드.
 
   1) 토요일 새벽 Claude 예약 작업이 이번 주 여행 쇼츠(Korea Spots + Daegu) 대본과 성과 메모를 보고
      주간 대본(travel-scripts/weekly/날짜.json)을 GitHub에 올려 (무료, 자동학습: 순서·제목·공개 시간 실험).
@@ -44,7 +44,18 @@ DEFAULTS = {
     "GITHUB_REPO": "canlove2255-create/canlove2255-create.github.io",
     "BRANCH_PREFIX": "claude/",
     "WEEKLY_DIR": "travel-scripts/weekly",
-    "WEEKDAY": 5,                    # 토요일 (월=0)
+    "WEEKDAY": 5,                    # 토요일 (월=0) 관광지 모음
+    "GUIDE_WEEKDAY": 2,              # 수요일 실용 가이드 (대본 kind="guide"). 끄려면 -1
+    # 긴 영상 설명란에 바로 넣는 링크. 대본의 links 에 적힌 것만, 적힌 순서로.
+    "LINKS": {
+        "esim": ("Korea eSIM", "https://airalo.tpk.lv/gM2SNoGa"),
+        "arex": ("Airport train to Seoul (AREX)", "https://klook.tpk.lv/8tchX7BE"),
+        "pickup": ("Airport pickup", "https://klook.tpk.lv/8r7BAaQH"),
+        "food": ("Seoul food tour", "https://klook.tpk.lv/nbRWS2rh"),
+        "night": ("Seoul night tour", "https://klook.tpk.lv/L4tEb6KJ"),
+    },
+    "STAY_LINE": ("Staying in Daegu? ENON STAY is run by my family (full disclosure): "
+                  "https://www.airbnb.com/rooms/1504139761878869505"),
     "PUBLISH_TIME": "21:00",         # KST. 대본의 publish_time 이 있으면 그게 우선 (자동학습)
     "WAIT_MINUTES": 0,               # 대본 기다리는 시간 (없으면 쇼츠 대본으로 직접 만듦)
     "MAX_SPOTS": 8,
@@ -124,10 +135,12 @@ def add_history(row):
 
 
 def week_date(arg=None):
-    """이번 주간 영상 날짜 = 가장 최근 토요일(오늘이 토요일이면 오늘)."""
+    """이번 영상 날짜 = 오늘이 가이드 요일(수)이면 오늘, 아니면 가장 최근 토요일(오늘이 토요일이면 오늘)."""
     if arg:
         return datetime.strptime(arg, "%Y-%m-%d").date()
     today = datetime.now(TZ).date()
+    if today.weekday() == int(S["GUIDE_WEEKDAY"]):
+        return today
     return today - timedelta(days=(today.weekday() - int(S["WEEKDAY"])) % 7)
 
 
@@ -180,7 +193,7 @@ def fetch_weekly(d, wait_minutes=0):
         except Exception as e:
             why = f"연결 문제: {e}"
         if waited >= wait_minutes:
-            log(f"주간 대본 없음 ({why}) → 이번 주 쇼츠 대본으로 직접 만듦")
+            log(f"긴 영상 대본 없음 ({why})")
             return None, why
         print(f"   주간 대본 기다리는 중... ({waited}분)")
         time.sleep(300)
@@ -374,6 +387,7 @@ NUM_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eig
 
 
 def card_say(c, k, n):
+    """장 카드에서 읽을 말."""
     if c.get("say_title"):
         return c["say_title"]
     where = f", in {c['region']}" if c.get("region") and c["region"].lower() not in c["place"].lower() else ""
@@ -444,6 +458,12 @@ def shorts_links(wk):
 
 def description(wk):
     parts = [S["DESC_FIRST_LINE"], (wk.get("description_lead") or "").strip()]
+    picks = [S["LINKS"][k] for k in wk.get("links") or [] if k in S["LINKS"]]
+    if picks:
+        parts.append("Affiliate links (I may earn a commission at no extra cost to you):\n"
+                     + "\n".join(f"{name}: {url}" for name, url in picks))
+    if any(str(c.get("region") or "").lower() == "daegu" for c in wk["_chapters"]) or wk.get("stay_link"):
+        parts.append(S["STAY_LINE"])
     times = wk.get("_chapter_times") or []
     if len(times) >= 3:
         parts.append("\n".join(f"{ts(t)} {name}" for t, name in times))
@@ -555,7 +575,7 @@ def prepare(wk, wd):
         except Exception as e:
             print(f"   ({c.get('place')} 사진 찾기 문제: {type(e).__name__}: {str(e)[:120]})")
             got = []
-        if not got:
+        if not got and wk.get("kind") != "guide":
             dropped.append(c.get("place", "?"))
             continue
         c = dict(c)
@@ -566,6 +586,13 @@ def prepare(wk, wd):
         print(f"   사진 {len(got)}장: {c['place']}", flush=True)
         if len(chs) >= int(S["MAX_SPOTS"]):
             break
+    if wk.get("kind") == "guide":          # 가이드는 설명 순서가 중요 → 장을 빼지 않고 다른 장 사진을 빌려 씀
+        pool = [p for c in chs for p in c["photos"]]
+        if not pool:
+            return [c.get("place", "?") for c in chs]
+        for i, c in enumerate(chs):
+            if not c["photos"]:
+                c["photos"] = c["_photos"] = [pool[(i + j) % len(pool)] for j in range(min(3, len(pool)))]
     for k, c in enumerate(chs, 1):
         c["num"] = k
     n0, n = len(wk["chapters"]), len(chs)
@@ -608,7 +635,11 @@ def run(args):
         wk, source = fetch_weekly(d, int(S["WAIT_MINUTES"]) if args.auto else 0)
         if wk:
             log(f"주간 대본 받음 ({source})")
+        elif d.weekday() == int(S["GUIDE_WEEKDAY"]):
+            print("[RETRY_LATER] 수요일 가이드 대본이 아직 없음", flush=True)
+            return
         else:
+            log("이번 주 쇼츠 대본으로 직접 만듦")
             wk = build_from_shorts(d)
             source = "shorts"
             if not wk:
@@ -622,8 +653,8 @@ def run(args):
     dropped = prepare(wk, work)
     if dropped:
         log(f"사진을 못 찾아서 뺀 장소: {', '.join(dropped)}")
-    if len(wk["_chapters"]) < int(S["MIN_SPOTS"]):
-        raise RuntimeError(f"사진 있는 장소가 {len(wk['_chapters'])}개뿐이라 영상을 못 만듦 (인터넷·위키미디어 확인)")
+    if len(wk.get("_chapters") or []) < int(S["MIN_SPOTS"]):
+        raise RuntimeError(f"사진 있는 장소가 {len(wk.get('_chapters') or [])}개뿐이라 영상을 못 만듦 (인터넷·위키미디어 확인)")
 
     import travel_weekly_render as R
     wd = work / "_voice"
