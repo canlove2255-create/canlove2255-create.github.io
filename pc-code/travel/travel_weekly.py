@@ -46,9 +46,9 @@ DEFAULTS = {
     "WEEKLY_DIR": "travel-scripts/weekly",
     "WEEKDAY": 5,                    # 토요일 (월=0) 관광지 모음
     "GUIDE_WEEKDAY": 2,              # 수요일 실용 가이드 (대본 kind="guide"). 끄려면 -1
-    # 긴 영상 설명란에 바로 넣는 링크. 대본의 links 에 적힌 것만, 적힌 순서로.
+    # 긴 영상 설명란에 바로 넣는 링크. 대본의 links 에 적힌 것만, 적힌 순서로 (links 가 아예 없으면 esim, arex).
     "LINKS": {
-        "esim": ("Korea eSIM", "https://airalo.tpk.lv/gM2SNoGa"),
+        "esim": ("Korea eSIM (data from day 1)", "https://airalo.tpk.lv/gM2SNoGa"),
         "arex": ("Airport train to Seoul (AREX)", "https://klook.tpk.lv/8tchX7BE"),
         "pickup": ("Airport pickup", "https://klook.tpk.lv/8r7BAaQH"),
         "food": ("Seoul food tour", "https://klook.tpk.lv/nbRWS2rh"),
@@ -458,7 +458,7 @@ def shorts_links(wk):
 
 def description(wk):
     parts = [S["DESC_FIRST_LINE"], (wk.get("description_lead") or "").strip()]
-    picks = [S["LINKS"][k] for k in wk.get("links") or [] if k in S["LINKS"]]
+    picks = [S["LINKS"][k] for k in wk.get("links", ["esim", "arex"]) or [] if k in S["LINKS"]]
     if picks:
         parts.append("Affiliate links (I may earn a commission at no extra cost to you):\n"
                      + "\n".join(f"{name}: {url}" for name, url in picks))
