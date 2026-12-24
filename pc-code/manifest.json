@@ -1,0 +1,63 @@
+{
+ "version": 202612241231,
+ "note": "숙소 안내 영상에 유료 프로모션 표시",
+ "selfheal": {
+  "files": {
+   "selfheal.py": "a51a4309bc8ba2309a5d7503717ccc8bb3174df03f8965f704ae52d0ce52eaf4",
+   "selfheal_boot.py": "63fca7c387eaed70e76eaa6e772c8d02122c83497c220c95740f5d64fd7875a8"
+  }
+ },
+ "groups": {
+  "news": {
+   "marker": "news_shorts.py",
+   "files": {
+    "charts.py": "5121c766e410c3411f4c148e50e970da2e5f9f19fb4403ac82ff2a776b426c2d",
+    "config_defaults.py": "8cb9215e5443ecc0500f0a018daf9f7b90434472cb5f7e203e700119984356d1",
+    "news_shorts.py": "107148547d5ba60a4d36b9323d63e87c09613216943b5ec81c11da5301915210",
+    "people.py": "d413a187b48430e6e3c853817bdde6878b00ef8471bb65fb1c58e2d6475a098a",
+    "photos.py": "73c692304371fbf67dd86b3b680bda4733b146f3392c0a546b301ca1a398d066",
+    "relogin.py": "615dd972a480e8bcf054ec8d1bd44876289a98b7b2b5b166c11e28f60fa4dc86",
+    "render.py": "a43beae19a9c51265dbc5125e37be1ff7323eb8f03257a84a52853b13ef470ce",
+    "setup_schedule.py": "acc9bafece6a653d594b6dfc5886851828a0a0fb873743a7e0368a37f6218ca4",
+    "tts.py": "f313c6b01b67bab83d97bf19cac4c174ee9e31b3b2a9c2761c3318d9b26c0f59",
+    "uploader.py": "d3ce416e3c12b3a2a6dd5b0b2420d4c7d2dc064a63777669037684c801faedd2",
+    "writer.py": "41a265fb3011e9eff7838e4be81e123ce19f2cd3657788aa2abfb325477482cd"
+   },
+   "defaults": {
+    "config.py": "461ba21b7de54c32d8f7bee0f9dcd255d6cb9a580c131224804a93d8aa4e25cc"
+   }
+  },
+  "weekly": {
+   "marker": "weekly_news.py",
+   "files": {
+    "weekly_news.py": "5ef0efa3d8e2ef654b70f7db463c9750e8df199ee21ff17e4f9e1bdb79f06ac9",
+    "weekly_render.py": "a15408ce4736b971a016e719e6fdaf1b7e0f40f6d068361a997c5476c4605131",
+    "weekly_setup_schedule.py": "c1b24ddeed061833fe13fdb7c3117b3e1288145f04c455788be7fdec9514b9d5"
+   },
+   "defaults": {}
+  },
+  "growth": {
+   "marker": "growth_boost.py",
+   "files": {
+    "growth_boost.py": "79d5a7c552cf944677b874be11f42ac7d02d9dd6cc46c3cab910da07255c6a24"
+   },
+   "defaults": {}
+  },
+  "travel": {
+   "marker": "travel_auto.py",
+   "files": {
+    "couple.py": "05a49e6c33ce4b3410e19da0b9144588cb8518bdde41069595fcece1314df919",
+    "photos.py": "73c692304371fbf67dd86b3b680bda4733b146f3392c0a546b301ca1a398d066",
+    "render_clean.py": "8544187cc41e5535c2737fcb728043b461b43e0983b03bc66280029ea12ecbc9",
+    "render_spots.py": "82a681098d658dec4005452d1ec27ed811d1af7ae3f9c4621fec285f4bde33f5",
+    "render_tip.py": "711c83242670184edf7d69d12dabf34fa2c6bd66da095b9d3f25343ca68e1061",
+    "setup_schedule_travel.py": "757f9ac6aa3434ad89a9ae0c827c5f64d1c4d313915f0ff4b32480271be62bf4",
+    "travel_auto.py": "5100fbb2fd1f1e60ccfa5d46c47dc2cedbdf26c345be18ecce7274c0fc9b8ae9",
+    "travel_weekly.py": "ac46f81d5a98971dab102e41710a15e485e6736d9f95d51c46297b047879ea63",
+    "travel_weekly_render.py": "6cec8a388ecd5a2417e15af4803f321f167d974738d2d2eb0c11335291febce5",
+    "upload_shorts.py": "09cc2bd5d71a357232f6960aa78fbc1bcca707146ab5d7eea15a3b845fba3a7d"
+   },
+   "defaults": {}
+  }
+ }
+}
