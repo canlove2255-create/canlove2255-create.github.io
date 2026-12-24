@@ -1,0 +1,232 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "한국은행 세종 이전",
+      "headline": "한은 이전, 李 “독립성과 별개”",
+      "title": "한국은행 세종 이전…李대통령 “독립성, 소재지 따라 결정되는 것 아냐” | 12월 24일 저녁 정치 해설",
+      "lines": [
+        "한국은행 세종 이전 논란에 이 대통령이 24일 입장을 밝혔습니다.",
+        "업무 독립성은 소재지가 아닌 법과 제도로 보장된다고 했습니다.",
+        "현행 한국은행법 7조는 본점을 서울에 두도록 정합니다.",
+        "그래서 본점을 옮기려면 국회의 법 개정이 필요합니다.",
+        "민주당 의원은 본점을 세종으로 바꾸는 개정안을 냈습니다.",
+        "국민의힘 의원은 강제 이전을 막는 개정안을 냈습니다."
+      ],
+      "analysis": {
+        "type": "절차해설",
+        "basis": "정부 이전 계획과 현행 한국은행법 7조, 여야가 각각 낸 개정안을 견줌",
+        "lines": [
+          "현행 한국은행법 7조는 본점을 서울에 두도록 정합니다.",
+          "그래서 본점을 옮기려면 국회의 법 개정이 필요합니다.",
+          "민주당 의원은 본점을 세종으로 바꾸는 개정안을 냈습니다.",
+          "국민의힘 의원은 강제 이전을 막는 개정안을 냈습니다."
+        ]
+      },
+      "why": "법이 바뀌기 전까지 본점 소재지는 서울입니다",
+      "why_label": "다음 순서는",
+      "sides": [
+        {
+          "who": "송언석 국민의힘 의원",
+          "says": "이전 대상에서 빼자는 입장입니다"
+        },
+        {
+          "who": "이재명 대통령",
+          "says": "국민 전체 편익이 기준이란 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "송언석",
+          "en": "Song Eon-seok",
+          "role": "국민의힘 의원",
+          "wiki": "송언석"
+        },
+        {
+          "name": "이재명",
+          "en": "Lee Jae-myung",
+          "role": "대통령",
+          "wiki": "이재명"
+        }
+      ],
+      "photos": [
+        "Bank of Korea headquarters",
+        "Government Complex Sejong",
+        "Sejong City skyline",
+        "Cheong Wa Dae",
+        "National Assembly Building Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612241416310561",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "한국경제TV",
+          "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240105",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122409512372513",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2664989",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "아주경제",
+          "url": "https://www.ajunews.com/view/20261224085855443",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122388557",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": [
+        "대통령 발언이 한국은행을 직접 지목했는지는 기사마다 표현이 달라 '논란에 입장'으로만 적음",
+        "국회 심사 일정은 미정"
+      ],
+      "tags": [
+        "한국은행 세종 이전",
+        "이재명 대통령",
+        "한국은행법",
+        "공공기관 이전",
+        "송언석"
+      ],
+      "heat": {
+        "outlets": [
+          "파이낸셜뉴스",
+          "아시아경제",
+          "한국경제TV",
+          "서울경제",
+          "대전일보"
+        ],
+        "latest": "2026-12-24 14:35",
+        "reason": "24일 오후 대통령 발언이 속보로 나왔고 여야가 반대 방향 법안을 낸 쟁점"
+      },
+      "as_of": "2026-12-24 15:14 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "배현진 징계",
+      "headline": "배현진 징계 무효 1심 판결",
+      "title": "배현진 징계 무효 1심 승소…“장동혁 지도부 일괄 사퇴하라” | 12월 24일 밤 정치 해설",
+      "lines": [
+        "법원이 24일 배현진 징계는 무효라고 1심 판결했습니다.",
+        "2월 국민의힘이 아동 사진 게시를 이유로 내린 징계입니다.",
+        "당원권 정지 1년은 3월 가처분으로 이미 멈춰 있었습니다.",
+        "3월에는 김종혁 전 최고위원의 제명도 효력이 정지됐습니다.",
+        "앞선 두 건은 임시 결정이고, 이번은 본안 판결입니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "analysis": {
+        "type": "과거비교",
+        "basis": "3월 5일·20일 가처분 결정 두 건과 12월 24일 본안 1심 판결을 견줌",
+        "lines": [
+          "당원권 정지 1년은 3월 가처분으로 이미 멈춰 있었습니다.",
+          "3월에는 김종혁 전 최고위원의 제명도 효력이 정지됐습니다.",
+          "앞선 두 건은 임시 결정이고, 이번은 본안 판결입니다."
+        ]
+      },
+      "why": "한동훈 의원 제명 가처분은 내년 1월 결정됩니다",
+      "why_label": "비교해 보면",
+      "sides": [
+        {
+          "who": "배현진 국민의힘 의원",
+          "says": "지도부가 물러나라는 입장입니다"
+        },
+        {
+          "who": "장동혁 국민의힘 대표",
+          "says": "징계 조작은 없었다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "배현진",
+          "en": "Bae Hyun-jin",
+          "role": "국민의힘 의원",
+          "wiki": "배현진"
+        },
+        {
+          "name": "장동혁",
+          "en": "Jang Dong-hyuk",
+          "role": "국민의힘 대표",
+          "wiki": "장동혁 (정치인)"
+        }
+      ],
+      "photos": [
+        "Seoul Southern District Court",
+        "National Assembly Proceeding Hall",
+        "Yeouido skyline",
+        "Supreme Court of Korea",
+        "Seoul City Hall"
+      ],
+      "sources": [
+        {
+          "outlet": "세계일보",
+          "url": "https://www.segye.com/newsView/20261224507114",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10979567",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908472",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "일간투데이",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=812923",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "폴리뉴스",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751583",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20260320_0003557444",
+          "date": "2026-03-20"
+        }
+      ],
+      "check": [
+        "본안 판결의 구체적 이유는 기사에서 확인 안 됨",
+        "장동혁 대표 입장은 판결 전 11월에 밝힌 것, 판결 뒤 공식 반응과 항소 여부는 미확인"
+      ],
+      "tags": [
+        "배현진 징계",
+        "배현진",
+        "장동혁",
+        "국민의힘",
+        "한동훈"
+      ],
+      "heat": {
+        "outlets": [
+          "세계일보",
+          "헤럴드경제",
+          "SBS",
+          "시사저널",
+          "뉴스1",
+          "서울경제"
+        ],
+        "latest": "2026-12-24 14:12",
+        "reason": "24일 오전 판결 직후 여러 매체가 일제히 보도, 당 지도부 사퇴 요구로 번짐"
+      },
+      "as_of": "2026-12-24 15:14 기준"
+    }
+  ]
+}
