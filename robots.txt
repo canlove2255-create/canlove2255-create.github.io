@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://canlove2255-create.github.io/korea/sitemap.xml
