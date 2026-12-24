@@ -213,13 +213,29 @@ def check_channel(youtube):
 
 
 def upload(youtube, r):
+    """r["paid"] 이면 '유료 프로모션 포함' 표시를 넣고, 유튜브가 그 항목을 안 받으면 표시 없이 올림."""
+    from googleapiclient.errors import HttpError
+    if r.get("paid"):
+        try:
+            return _upload(youtube, r, True)
+        except HttpError as e:
+            if "paidproduct" not in str(e).lower().replace("_", ""):
+                raise
+            print("   (유료 프로모션 표시를 유튜브가 안 받아서 표시 없이 올림)")
+    return _upload(youtube, r, False)
+
+
+def _upload(youtube, r, paid):
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
 
     media = MediaFileUpload(str(BASE / r["file"]), chunksize=8 * 1024 * 1024,
                             resumable=True)
-    request = youtube.videos().insert(part="snippet,status",
-                                      body=build_body(r), media_body=media)
+    body, part = build_body(r), "snippet,status"
+    if paid:
+        body["paidProductPlacementDetails"] = {"hasPaidProductPlacement": True}
+        part += ",paidProductPlacementDetails"
+    request = youtube.videos().insert(part=part, body=body, media_body=media)
     response, tries = None, 0
     while response is None:
         try:

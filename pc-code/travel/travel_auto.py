@@ -293,7 +293,8 @@ def upload(youtube, path, tip, when):
     import upload_shorts as us
     row = {"title": tip["title"], "description": description(tip), "hashtags": "",
            "tags": ",".join(t.lstrip("#") for t in (tip.get("tags") or "").split()),
-           "ai": "yes", "publish_at": when.strftime("%Y-%m-%d %H:%M"),
+           "ai": "yes", "paid": str(tip.get("ending") or "") == "stay",   # 가족 운영 숙소 안내
+           "publish_at": when.strftime("%Y-%m-%d %H:%M"),
            "file": str(Path(path).relative_to(BASE))}
     return us.upload(youtube, row)
 

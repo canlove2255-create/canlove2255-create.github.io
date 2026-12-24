@@ -462,7 +462,7 @@ def description(wk):
     if picks:
         parts.append("Affiliate links (I may earn a commission at no extra cost to you):\n"
                      + "\n".join(f"{name}: {url}" for name, url in picks))
-    if any(str(c.get("region") or "").lower() == "daegu" for c in wk["_chapters"]) or wk.get("stay_link"):
+    if shows_stay(wk):
         parts.append(S["STAY_LINE"])
     times = wk.get("_chapter_times") or []
     if len(times) >= 3:
@@ -508,6 +508,11 @@ def build_tags(wk):
     return out
 
 
+def shows_stay(wk):
+    """가족 운영 숙소 안내가 들어가는 영상인지 (설명란 줄 + 유료 프로모션 표시)."""
+    return bool(wk.get("stay_link")) or any(str(c.get("region") or "").lower() == "daegu" for c in wk["_chapters"])
+
+
 def publish_time(wk, d):
     t = str(wk.get("publish_time") or S["PUBLISH_TIME"])
     try:
@@ -519,6 +524,18 @@ def publish_time(wk, d):
 
 
 def upload(youtube, mp4, wk, when, hold, thumb):
+    from googleapiclient.errors import HttpError
+    if shows_stay(wk):
+        try:
+            return _upload(youtube, mp4, wk, when, hold, thumb, True)
+        except HttpError as e:
+            if "paidproduct" not in str(e).lower().replace("_", ""):
+                raise
+            log("(유료 프로모션 표시를 유튜브가 안 받아서 표시 없이 올림)")
+    return _upload(youtube, mp4, wk, when, hold, thumb, False)
+
+
+def _upload(youtube, mp4, wk, when, hold, thumb, paid):
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
     status = {"selfDeclaredMadeForKids": False, "containsSyntheticMedia": bool(S.get("AI_DISCLOSURE", True)),
@@ -536,7 +553,11 @@ def upload(youtube, mp4, wk, when, hold, thumb):
                         "defaultAudioLanguage": "en"},
             "status": status}
     media = MediaFileUpload(str(mp4), chunksize=8 * 1024 * 1024, resumable=True)
-    req = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
+    part = "snippet,status"
+    if paid:
+        body["paidProductPlacementDetails"] = {"hasPaidProductPlacement": True}
+        part += ",paidProductPlacementDetails"
+    req = youtube.videos().insert(part=part, body=body, media_body=media)
     resp, tries = None, 0
     while resp is None:
         try:

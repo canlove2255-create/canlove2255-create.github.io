@@ -1,6 +1,6 @@
 {
- "version": 202612241229,
- "note": "여행 긴 영상 기본 제휴 링크",
+ "version": 202612241230,
+ "note": "숙소 안내 영상에 유료 프로모션 표시",
  "selfheal": {
   "files": {
    "selfheal.py": "a51a4309bc8ba2309a5d7503717ccc8bb3174df03f8965f704ae52d0ce52eaf4",
@@ -52,10 +52,10 @@
     "render_spots.py": "82a681098d658dec4005452d1ec27ed811d1af7ae3f9c4621fec285f4bde33f5",
     "render_tip.py": "711c83242670184edf7d69d12dabf34fa2c6bd66da095b9d3f25343ca68e1061",
     "setup_schedule_travel.py": "757f9ac6aa3434ad89a9ae0c827c5f64d1c4d313915f0ff4b32480271be62bf4",
-    "travel_auto.py": "9547c6e7eac7363589db89b6b4b963c58aacdfa0f3329fe945f7ea820254c34e",
-    "travel_weekly.py": "5655af4a00186c76fe149338a506cdc2debc69ac3fa10bfe69d223b1ce88d054",
+    "travel_auto.py": "5100fbb2fd1f1e60ccfa5d46c47dc2cedbdf26c345be18ecce7274c0fc9b8ae9",
+    "travel_weekly.py": "ac46f81d5a98971dab102e41710a15e485e6736d9f95d51c46297b047879ea63",
     "travel_weekly_render.py": "6cec8a388ecd5a2417e15af4803f321f167d974738d2d2eb0c11335291febce5",
-    "upload_shorts.py": "15c9528ec76d0f0bf8fcaa188e2f4cab9d44054c7a9c8f58b1bb3967606b7f10"
+    "upload_shorts.py": "09cc2bd5d71a357232f6960aa78fbc1bcca707146ab5d7eea15a3b845fba3a7d"
    },
    "defaults": {}
   }
