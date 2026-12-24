@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-24",
+  "time": "2026-12-24T11:34:02+09:00",
+  "selfheal": 3,
+  "apps": {
+    "TravelShorts": {
+      "last_run": "2026-12-23T12:28:57+09:00",
+      "last_result": "ok"
+    },
+    "GrowthBoost": {
+      "last_run": "2026-12-23T13:20:57+09:00",
+      "last_result": "warn"
+    }
+  },
+  "code_version": {
+    "news": 202612221414,
+    "weekly": 202612221414,
+    "growth": 202612221450,
+    "travel": 202612221450
+  },
+  "latest_seen": 202612221450
+}
