@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-27",
+  "tips": [
+    {
+      "id": "35",
+      "time": "09:00",
+      "series": "Daegu Tips",
+      "topic": "tip",
+      "goal": "stay",
+      "ending": "stay",
+      "hook_type": "answer",
+      "search_term": "Where to Stay in Daegu",
+      "region": "Daegu",
+      "place": "Daegu neighborhoods",
+      "place_ko": "대구 숙소 지역",
+      "place_keywords": [
+        "dongseong",
+        "suseong",
+        "dongdaegu",
+        "banwoldang"
+      ],
+      "accent": "cyan",
+      "slug": "where-to-stay-in-daegu",
+      "hook": "Where should you stay in Daegu?",
+      "title": "Where to Stay in Daegu: 3 Areas Compared for First-Timers",
+      "desc": "Where to stay in Daegu depends on your plan. Downtown (Dongseongno and Banwoldang) puts shops and food within walking distance and has the Line 1 and Line 2 transfer, but evenings can be noisy. Dongdaegu Station is easiest for KTX and early trains; Suseong Lake is calmer, but farther from the central sights. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 14: Picking the right Daegu neighborhood.",
+      "tags": "#daegu #daegutravel #wheretostay #koreatravel #visitkorea #shorts",
+      "pin": "Which would you pick in Daegu: downtown, the station or the lake?",
+      "sources": [
+        "https://travelstayguide.com/best-areas-to-stay-in-daegu/",
+        "https://thegirlwithabigbag.com/where-to-stay-in-daegu-hiking/",
+        "https://en.wikipedia.org/wiki/Banwoldang_station",
+        "https://en.wikipedia.org/wiki/Daegu_Metro_Line_1"
+      ],
+      "scenes": [
+        {
+          "visual": "lake view",
+          "text": "First trip to Daegu? Downtown is the easy base.",
+          "say": "First trip to Daegu? Downtown is the easy base.",
+          "emoji": "📍",
+          "label": "First trip: downtown",
+          "photo": "Suseong Lake Daegu",
+          "photos": [
+            "Suseong Lake Daegu",
+            "Suseongmot Lake Resort",
+            "수성못"
+          ]
+        },
+        {
+          "visual": "downtown street",
+          "text": "Dongseongno has shops and food, but nights get noisy.",
+          "say": "Dongseongno has shops and food, but nights get noisy.",
+          "emoji": "🛍️",
+          "label": "Downtown: lively, noisy",
+          "photo": "Dongseongno",
+          "photos": [
+            "Dongseongno",
+            "Daegu from Migliore",
+            "동성로"
+          ]
+        },
+        {
+          "visual": "metro transfer",
+          "text": "Banwoldang Station connects metro lines 1 and 2.",
+          "say": "Banwoldang Station connects metro lines one and two.",
+          "emoji": "🚇",
+          "label": "Banwoldang: Lines 1 + 2",
+          "photo": "Daegu Banwoldang station entrance",
+          "photos": [
+            "Daegu Banwoldang station entrance",
+            "Banwoldang Station",
+            "Dongseongno"
+          ]
+        },
+        {
+          "visual": "KTX station",
+          "text": "Early train? Stay near Dongdaegu Station.",
+          "say": "Early train? Stay near Dongdaegu Station.",
+          "emoji": "🚄",
+          "label": "Early KTX: Dongdaegu",
+          "photo": "Dongdaegu Station Daegu",
+          "photos": [
+            "Dongdaegu Station Daegu",
+            "Dongdaegu Station",
+            "동대구역"
+          ]
+        },
+        {
+          "visual": "lake walk",
+          "text": "Want quiet? Suseong Lake, but it's farther out.",
+          "say": "Want quiet? Suseong Lake, but it's farther out.",
+          "emoji": "🌙",
+          "label": "Quiet: Suseong Lake",
+          "photo": "Suseong Lake Trail",
+          "photos": [
+            "Suseong Lake Trail",
+            "Suseong lake daegu korea",
+            "수성못"
+          ]
+        },
+        {
+          "visual": "lake view",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Suseong Lake Daegu",
+          "photos": [
+            "Suseong Lake Daegu",
+            "Suseongmot Lake Resort",
+            "수성못"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "ending": "stay",
+      "hook_type": "question",
+      "search_term": "Gyesan Cathedral",
+      "region": "Daegu",
+      "place": "Gyesan Cathedral",
+      "place_ko": "계산성당",
+      "place_keywords": [
+        "our lady of lourdes cathedral",
+        "kyesan cathedral",
+        "gyesan cathedral",
+        "계산동 성당"
+      ],
+      "accent": "amber",
+      "slug": "gyesan-cathedral-daegu",
+      "hook": "Would you guess this is Daegu?",
+      "title": "Gyesan Cathedral, Daegu: 1902 Church & the 90 Steps (Daegu Travel)",
+      "desc": "Gyesan Cathedral is a brick church with twin spires in downtown Daegu, completed in 1902 after a fire destroyed the earlier wooden one. It is on the Modern Culture Alley walk, close to the 90 steps of March 1st Independence Movement Road, which are free and always open. It is an active church, so avoid Mass times for photos inside; Sundays have many Masses. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 14 night: A 1902 cathedral in downtown Daegu.",
+      "tags": "#gyesancathedral #daegu #daegutravel #koreatravel #visitkorea #shorts",
+      "pin": "Which Daegu spot should we show next?",
+      "sources": [
+        "https://www.lonelyplanet.com/points-of-interest/our-lady-of-lourdes-cathedral/1600037",
+        "https://www.trvlogue.com/en/daegu-gyesan-cathedral-guide",
+        "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=218&menuSn=217",
+        "https://ktriptips.com/eng/tourspot/2944926"
+      ],
+      "scenes": [
+        {
+          "visual": "twin spires",
+          "text": "These twin spires stand in downtown Daegu.",
+          "say": "These twin spires stand in downtown Daegu.",
+          "emoji": "⛪",
+          "label": "Twin spires in Daegu",
+          "photo": "Our Lady of Lourdes Cathedral Daegu",
+          "photos": [
+            "Our Lady of Lourdes Cathedral Daegu",
+            "Kyesan Cathedral Front",
+            "계산동 성당"
+          ]
+        },
+        {
+          "visual": "brick front",
+          "text": "This is Gyesan Cathedral, completed in 1902.",
+          "say": "This is Gyesan Cathedral, completed in nineteen oh two.",
+          "emoji": "🧱",
+          "label": "Gyesan Cathedral, 1902",
+          "photo": "Kyesan Cathedral Front",
+          "photos": [
+            "Kyesan Cathedral Front",
+            "Gyesan Cathedral Daegu",
+            "계산동 성당"
+          ]
+        },
+        {
+          "visual": "stained glass",
+          "text": "Look for the stained glass inside.",
+          "say": "Look for the stained glass inside.",
+          "emoji": "🎨",
+          "label": "Stained glass inside",
+          "photo": "계산동 성당 내부 스테인드글라스",
+          "photos": [
+            "계산동 성당 내부 스테인드글라스",
+            "Kyesan Cathedral Inner",
+            "계산동 성당"
+          ]
+        },
+        {
+          "visual": "church interior",
+          "text": "Skip Mass times, especially on Sundays.",
+          "say": "Skip Mass times, especially on Sundays.",
+          "emoji": "🕊️",
+          "label": "Avoid Mass times",
+          "photo": "Kyesan Cathedral Inner",
+          "photos": [
+            "Kyesan Cathedral Inner",
+            "계산동 성당 내부",
+            "계산동 성당"
+          ]
+        },
+        {
+          "visual": "historic stairs",
+          "text": "Nearby, climb 90 historic steps for free.",
+          "say": "Nearby, climb ninety historic steps for free.",
+          "emoji": "👣",
+          "label": "90 steps, free",
+          "photo": "Cathedral and Migliore Daegu",
+          "photos": [
+            "Cathedral and Migliore Daegu",
+            "계산동 성당",
+            "Gyesan Cathedral Daegu"
+          ]
+        },
+        {
+          "visual": "twin spires",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Our Lady of Lourdes Cathedral Daegu",
+          "photos": [
+            "Our Lady of Lourdes Cathedral Daegu",
+            "Kyesan Cathedral Front",
+            "계산동 성당"
+          ]
+        }
+      ]
+    }
+  ]
+}
