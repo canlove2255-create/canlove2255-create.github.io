@@ -1,9 +1,9 @@
 {
- "version": 202612241231,
- "note": "숙소 안내 영상에 유료 프로모션 표시",
+ "version": 202612251744,
+ "note": "selfheal v5: 매시간 점검이 모든 코드 최신화, 상태 먼저 올림, 멈춘 실행 강제 종료, selfheal 안 거치는 작업 자동 재연결",
  "selfheal": {
   "files": {
-   "selfheal.py": "a51a4309bc8ba2309a5d7503717ccc8bb3174df03f8965f704ae52d0ce52eaf4",
+   "selfheal.py": "4b7046efef504fa4f69f06a5a530192bf17dd5100f78df6107faf0983d50af79",
    "selfheal_boot.py": "63fca7c387eaed70e76eaa6e772c8d02122c83497c220c95740f5d64fd7875a8"
   }
  },

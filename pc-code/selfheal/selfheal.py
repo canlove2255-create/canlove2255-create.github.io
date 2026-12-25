@@ -38,7 +38,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-SELFHEAL_VERSION = 4
+SELFHEAL_VERSION = 5
 REPO = "canlove2255-create/canlove2255-create.github.io"
 LOG_BRANCH = "pc-logs"
 CODE_DIR = "pc-code"
@@ -478,6 +478,11 @@ def run_once(app, apps):
         proc = subprocess.Popen(cmd, cwd=str(folder), env=env, stdin=subprocess.DEVNULL,
                                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, creationflags=flags)
         deadline = time.time() + RUN_TIMEOUT
+        import threading
+        # 출력 없이 멈춰도 4시간 뒤엔 반드시 끝냄 (readline 이 막혀서 시간 검사를 못 하는 경우 대비)
+        watchdog = threading.Timer(RUN_TIMEOUT + 60, lambda: proc.poll() is None and proc.kill())
+        watchdog.daemon = True
+        watchdog.start()
         for raw in iter(proc.stdout.readline, b""):
             line = raw.decode("utf-8", errors="replace").rstrip("\r\n")
             lines.append(line)
@@ -758,16 +763,99 @@ def pc_snapshot(apps, state, latest):
             "apps": {k: {"last_run": state.get("apps", {}).get(k, {}).get("last_run"),
                          "last_result": state.get("apps", {}).get(k, {}).get("last_result"),
                          "enabled": task_enabled(k), "running": lock_alive(HOME / f"{k}.lock")} for k in apps},
-            "code_version": state.get("installed", {}), "latest_seen": latest, "log_tail": tails}
+            "code_version": state.get("installed", {}), "latest_seen": latest, "log_tail": tails,
+            "selfheal_log_tail": selfheal_tail(), "task_commands": task_commands(apps)}
+
+
+def adopt_unlinked(apps):
+    """누가 작업을 다시 등록해서 selfheal 을 안 거치게 됐으면 (예: 옛 설치 파일 재실행) 다시 연결."""
+    runner = sys.executable
+    if runner.lower().endswith("pythonw.exe") and Path(runner).with_name("python.exe").exists():
+        runner = str(Path(runner).with_name("python.exe"))
+    for name in KNOWN_TASKS:
+        xml = query_task_xml(name)
+        if not xml or "selfheal.py" in xml:
+            continue
+        info = parse_task(name, xml)
+        if not info or info == "already":
+            continue
+        (HOME / "original_tasks").mkdir(exist_ok=True)
+        (HOME / "original_tasks" / f"{name}.xml").write_bytes(xml.encode("utf-16"))
+        apps[name] = info
+        save_json(APPS_FILE, apps)
+        ok, msg = rewrite_task(name, xml, runner)
+        say(f"[{name}] selfheal 을 안 거치고 있어서 다시 연결: {'OK' if ok else '실패 ' + msg[:200]}")
+
+
+def selfheal_tail(n=40):
+    try:
+        return [scrub(x)[:300] for x in LOG_FILE.read_text(encoding="utf-8", errors="replace").splitlines()[-n:]]
+    except Exception:
+        return []
+
+
+def task_commands(apps):
+    """작업 스케줄러가 실제로 무엇을 실행하는지 (selfheal 을 거치는지 확인용)."""
+    out = {}
+    if os.name != "nt":
+        return out
+    for name in sorted(set(KNOWN_TASKS) | set(apps) | {"SelfHealCheck", "NewsShortsRetry"}):
+        try:
+            xml = query_task_xml(name)
+            if not xml:
+                continue
+            c = re.search(r"<Command>(.*?)</Command>", xml, re.S)
+            a = re.search(r"<Arguments>(.*?)</Arguments>", xml, re.S)
+            out[name] = scrub(((c.group(1) if c else "") + " " + (a.group(1) if a else "")).replace("&quot;", '"'))[:300]
+        except Exception:
+            pass
+    return out
 
 
 def check():
+    lock = HOME / "check.lock"
+    if lock.exists() and lock_alive(lock):
+        say("매시간 점검: 이전 점검이 아직 도는 중이라 건너뜀")
+        return 0
+    try:
+        lock.write_text(str(os.getpid()))
+    except Exception:
+        pass
+    try:
+        return _check()
+    finally:
+        try:
+            lock.unlink()
+        except Exception:
+            pass
+
+
+def _check():
     apps = load_json(APPS_FILE, {})
     state = load_state()
-    update_code(apps, state, only_groups=["__none__"])   # selfheal 자신 + 최신 버전 번호만
+    busy = [a for a in apps if (HOME / f"{a}.lock").exists() and lock_alive(HOME / f"{a}.lock")]
+    if busy:
+        update_code(apps, state, only_groups=["__none__"])   # 작업 도는 중엔 selfheal 자신만
+    else:
+        update_code(apps, state)       # 작업이 selfheal 을 안 거쳐 돌아도 코드는 매시간 최신으로
     latest = state.get("latest_seen", 0)
     today = now().strftime("%Y-%m-%d")
     ran = []
+    if os.name == "nt" and state.get("adopt_day") != today:
+        try:
+            adopt_unlinked(apps)
+        except Exception as e:
+            say(f"작업 연결 점검 문제(내일 다시): {e}")
+        state["adopt_day"] = today
+        save_state(state)
+        apps = load_json(APPS_FILE, {})
+    # 상태 기록은 무슨 실행보다도 먼저 (실행이 길어지거나 막혀도 클라우드에서 볼 수 있게)
+    mark = f"{today} v{SELFHEAL_VERSION} {'night' if now().hour >= 21 else 'day'}"
+    if state.get("alive_mark") != mark:
+        info = pc_snapshot(apps, state, latest)
+        if push_file("status/_pc.json", json.dumps(info, ensure_ascii=False, indent=2), f"PC 켜짐 {today}"):
+            state["alive_mark"] = mark
+            save_state(state)
     if 15 <= now().hour < 20 and today not in state.get("pm_seen", []):
         state["pm_seen"] = (state.get("pm_seen", []) + [today])[-7:]
         save_state(state)
@@ -805,13 +893,6 @@ def check():
             run_app(app, why="rerun")
             ran.append(app)
             state = load_state()
-    # 기록은 실행 전에 먼저 올려 둠 (실행이 오래 걸리거나 막혀도 상태를 볼 수 있게). 하루 두 번: 첫 점검, 21시 이후
-    mark = f"{today} v{SELFHEAL_VERSION} {'night' if now().hour >= 21 else 'day'}"
-    if state.get("alive_mark") != mark:
-        info = pc_snapshot(apps, state, latest)
-        if push_file("status/_pc.json", json.dumps(info, ensure_ascii=False, indent=2), f"PC 켜짐 {today}"):
-            state["alive_mark"] = mark
-            save_state(state)
     for app in apps:
         if app not in ran and missed_today(app, state):
             say(f"[{app}] 오늘 실행 기록이 없어서 지금 실행")
