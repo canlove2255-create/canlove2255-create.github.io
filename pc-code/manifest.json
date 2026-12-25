@@ -1,9 +1,9 @@
 {
- "version": 202612251744,
- "note": "selfheal v5: 매시간 점검이 모든 코드 최신화, 상태 먼저 올림, 멈춘 실행 강제 종료, selfheal 안 거치는 작업 자동 재연결",
+ "version": 202612251746,
+ "note": "selfheal v6: 5시간 넘게 멈춘 selfheal 프로세스만 정리",
  "selfheal": {
   "files": {
-   "selfheal.py": "4b7046efef504fa4f69f06a5a530192bf17dd5100f78df6107faf0983d50af79",
+   "selfheal.py": "9c2b332a9269c0c76dfce35b83b87e18d06d52a4ff06ebfc47614afada55a819",
    "selfheal_boot.py": "63fca7c387eaed70e76eaa6e772c8d02122c83497c220c95740f5d64fd7875a8"
   }
  },

@@ -38,7 +38,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-SELFHEAL_VERSION = 5
+SELFHEAL_VERSION = 6
 REPO = "canlove2255-create/canlove2255-create.github.io"
 LOG_BRANCH = "pc-logs"
 CODE_DIR = "pc-code"
@@ -582,7 +582,30 @@ def lock_alive(lock):
         return True
 
 
+def kill_stale(hours=5):
+    """5시간 넘게 멈춰 있는 selfheal 자신의 프로세스만 끝냄 (명령줄에 selfheal.py 또는 selfheal_boot.py 가 있는 것만).
+    다른 프로그램(자동매매 등)은 절대 건드리지 않음."""
+    if os.name != "nt":
+        return
+    ps = ("$cut=(Get-Date).AddHours(-%d); Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -and "
+          "($_.CommandLine -like '*\\selfheal\\selfheal.py*' -or $_.CommandLine -like '*\\selfheal\\selfheal_boot.py*') "
+          "-and $_.CreationDate -lt $cut -and $_.ProcessId -ne %d } | ForEach-Object { "
+          "Write-Output ($_.ProcessId.ToString() + ' ' + $_.CommandLine); Stop-Process -Id $_.ProcessId -Force }") % (hours, os.getpid())
+    try:
+        r = subprocess.run(["powershell", "-NoProfile", "-Command", ps], capture_output=True, timeout=120)
+        out = decode_any(r.stdout).strip()
+        if out:
+            say("멈춰 있던 selfheal 프로세스 정리: " + scrub(out)[:500])
+            for f in HOME.glob("*.lock"):
+                if not lock_alive(f):
+                    f.unlink(missing_ok=True)
+    except Exception as e:
+        say(f"멈춘 프로세스 정리 못 함: {e}")
+
+
 def run_app(app, why="schedule"):
+    if why in ("schedule", "manual"):
+        kill_stale()
     apps = load_json(APPS_FILE, {})
     if app not in apps:
         say(f"'{app}' 작업을 apps.json 에서 못 찾음. START_selfheal_windows.bat 을 다시 실행해 줘.")
@@ -831,6 +854,7 @@ def check():
 
 
 def _check():
+    kill_stale()
     apps = load_json(APPS_FILE, {})
     state = load_state()
     busy = [a for a in apps if (HOME / f"{a}.lock").exists() and lock_alive(HOME / f"{a}.lock")]
@@ -1168,6 +1192,7 @@ def install():
                        capture_output=True)
     print(" - SelfHealCheck(매시간 점검): " + ("OK" if r.returncode == 0 else decode_any(r.stdout + r.stderr)))
 
+    kill_stale()
     print("\n 최신 코드 받는 중...")
     state = load_state()
     ch = update_code(apps, state)
