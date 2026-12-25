@@ -1,0 +1,251 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "일몰법",
+      "headline": "필버 계속 땐 일몰법 최대 2건",
+      "title": "일몰법 8건 대치…이주희 “많아야 2건” 정점식 “민주당과 국회의장의 책임” | 12월 25일 저녁 정치 해설",
+      "lines": [
+        "일몰법 8건 표결을 민주당이 25일 국민의힘에 요구했습니다.",
+        "연말에 효력이 끝나는 제도를 연장하려는 법안들입니다.",
+        "필리버스터는 종결동의 24시간 뒤에야 표결로 끝낼 수 있습니다.",
+        "23일부터 하루 1건이면 8건은 31일에 끝나는 일정이었습니다.",
+        "29일에 시작하면 연내 표결할 수 있는 법안은 최대 2건입니다."
+      ],
+      "why": "시작이 23일이면 8건, 29일이면 최대 2건입니다",
+      "why_label": "숫자로 보면",
+      "sides": [
+        {
+          "who": "정점식 국민의힘 원내대표",
+          "says": "의장의 정회 때문이라는 입장입니다"
+        },
+        {
+          "who": "이주희 민주당 원내대변인",
+          "says": "29일 표결에 참여하라는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "정점식",
+          "en": "Jeong Jeom-sig",
+          "role": "국민의힘 원내대표",
+          "wiki": "정점식"
+        },
+        {
+          "name": "이주희",
+          "en": "",
+          "role": "더불어민주당 원내대변인",
+          "wiki": ""
+        },
+        {
+          "name": "조정식",
+          "en": "Cho Jeong-sik",
+          "role": "국회의장",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "Government Complex Sejong",
+        "Korea Deposit Insurance Corporation",
+        "Yeouido skyline",
+        "Government Complex Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "매일경제(KioskNews)",
+          "url": "https://kiosknews.app/article/36ab60eaf57d101e",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6398748",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "한국사회복지저널",
+          "url": "https://www.ksw-news.com/news/articleView.html?idxno=3080856",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "투데이신문",
+          "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131959",
+          "date": "2026-12-24"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612231500032641",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2665281",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569509",
+          "date": "2026-12-24"
+        }
+      ],
+      "check": [
+        "최대 2건은 필리버스터가 계속되고 29일에 본회의가 열릴 때의 계산(투데이신문·매일경제). 국무회의 의결까지 치면 1건이라는 계산도 있음",
+        "정점식 원내대표 발언은 24일 기자간담회"
+      ],
+      "tags": [
+        "일몰법",
+        "필리버스터",
+        "정점식",
+        "이주희",
+        "국회 본회의"
+      ],
+      "heat": {
+        "outlets": [
+          "매일경제",
+          "뉴스1",
+          "이투데이",
+          "파이낸셜뉴스",
+          "투데이신문",
+          "한국사회복지저널"
+        ],
+        "latest": "2026-12-25 14:01",
+        "reason": "25일 오후 민주당이 표결 참여를 공개 요구해 연말 여야 대치의 핵심 쟁점으로 여러 매체가 보도"
+      },
+      "as_of": "2026-12-25 15:14 기준",
+      "analysis": {
+        "type": "숫자비교",
+        "lines": [
+          "필리버스터는 종결동의 24시간 뒤에야 표결로 끝낼 수 있습니다.",
+          "23일부터 하루 1건이면 8건은 31일에 끝나는 일정이었습니다.",
+          "29일에 시작하면 연내 표결할 수 있는 법안은 최대 2건입니다."
+        ],
+        "basis": "필리버스터 24시간 규칙으로 23일에 시작했을 때(8건)와 29일에 시작할 때(최대 2건) 연내 표결 가능한 법안 수를 견줌"
+      }
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "조희대 탄핵심판",
+      "headline": "조희대 심판 주 2~3회 요청",
+      "title": "조희대 탄핵심판 “주 2~3회 집중심리” 요청 방침…대리인단 “소추권 남용” | 12월 25일 밤 정치 해설",
+      "lines": [
+        "조희대 탄핵심판, 국회 측이 주 2~3회 심리를 요청하기로 했습니다.",
+        "국회 탄핵소추단이 25일 입장문에서 밝힌 방침입니다.",
+        "윤석열 전 대통령 때는 약 6주간 변론을 11차례 열었습니다.",
+        "평균 주 2회에 조금 못 미쳤고, 접수 111일 만에 선고됐습니다.",
+        "조 대법원장 측은 변론을 열지 말고 각하하라고 주장합니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "why": "요청 횟수는 윤 전 대통령 때 평균보다 많습니다",
+      "why_label": "비교해 보면",
+      "sides": [
+        {
+          "who": "국회 탄핵소추단",
+          "says": "집중심리로 지연을 막자는 입장입니다"
+        },
+        {
+          "who": "조희대 대법원장 측",
+          "says": "소추권 남용이라 각하하라는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "조희대",
+          "en": "Jo Hee-dae",
+          "role": "대법원장(직무 정지)",
+          "wiki": "조희대"
+        },
+        {
+          "name": "윤석열",
+          "en": "Yoon Suk Yeol",
+          "role": "전 대통령",
+          "wiki": "윤석열"
+        }
+      ],
+      "photos": [
+        "Constitutional Court of Korea",
+        "Supreme Court of Korea",
+        "National Assembly Building Seoul",
+        "Bukchon Hanok Village",
+        "Seocho-gu Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612251016005533",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "서울경제",
+          "url": "https://m.sedaily.com/article/20131054",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "폴리뉴스",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751691",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10980266",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735327",
+          "date": "2026-12-25"
+        },
+        {
+          "outlet": "뉴스핌",
+          "url": "https://newspim.com/news/view/20261223000365",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "전북일보",
+          "url": "https://www.jjan.kr/article/20250401580067",
+          "date": "2025-04-01"
+        },
+        {
+          "outlet": "뉴시스",
+          "url": "https://mobile.newsis.com/view/NISX20250404_0003126827",
+          "date": "2025-04-04"
+        }
+      ],
+      "check": [
+        "주당 평균은 2025년 1월 14일~2월 25일 11차례 변론을 직접 계산한 값(약 1.8회)",
+        "조 대법원장 측 주장은 23일 보도 기준, 집중심리 요청에 대한 25일 반응은 미확인"
+      ],
+      "tags": [
+        "조희대 탄핵심판",
+        "조희대",
+        "헌법재판소",
+        "탄핵소추단",
+        "집중심리"
+      ],
+      "heat": {
+        "outlets": [
+          "파이낸셜뉴스",
+          "서울경제",
+          "헤럴드경제",
+          "한국경제",
+          "폴리뉴스",
+          "경북도민일보"
+        ],
+        "latest": "2026-12-25 14:44",
+        "reason": "25일 오전 입장문 직후 여러 매체가 일제히 보도, 여야 대치의 중심 사건"
+      },
+      "as_of": "2026-12-25 15:14 기준",
+      "analysis": {
+        "type": "과거비교",
+        "lines": [
+          "윤석열 전 대통령 때는 약 6주간 변론을 11차례 열었습니다.",
+          "평균 주 2회에 조금 못 미쳤고, 접수 111일 만에 선고됐습니다."
+        ],
+        "basis": "국회 측이 요청하려는 주 2~3회와 2025년 윤석열 전 대통령 탄핵심판 변론 11차례(약 6주)를 견줌"
+      }
+    }
+  ]
+}
