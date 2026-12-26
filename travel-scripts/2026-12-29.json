@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-29",
+  "tips": [
+    {
+      "id": "39",
+      "time": "09:00",
+      "series": "Korea Spots",
+      "topic": "spot",
+      "goal": "search",
+      "hook_type": "surprise",
+      "search_term": "Seoraksan in Winter",
+      "region": "Sokcho",
+      "place": "Seoraksan",
+      "place_ko": "설악산",
+      "place_keywords": [
+        "seoraksan",
+        "설악산"
+      ],
+      "accent": "cyan",
+      "slug": "seoraksan-winter-cable-car",
+      "hook": "Snow over four feet deep?",
+      "title": "Seoraksan in Winter: Snow, Cable Car & How to Get There (Korea)",
+      "desc": "Seoraksan in winter: park entry is free, and the cable car takes about 5 minutes up to the Gwongeumseong area. It costs 16,000 won round trip for adults, with same-day tickets only, and strong wind can stop it, so check the operator's site that morning. Express buses from Seoul to Sokcho take about 2.5 to 3 hours, then city bus 7 or 7-1 goes to the park. The 1.3 m of snow was reported on hiking trails in December 2026; conditions change, so check trail status and bring ice cleats if you hike. Photos may show other seasons.",
+      "story": "Day 16: Snowy peaks without the long climb.",
+      "tags": "#seoraksan #sokcho #koreatravel #koreawinter #visitkorea #shorts",
+      "pin": "Would you ride the cable car or hike in the snow?",
+      "sources": [
+        "https://www.newsis.com/view/NISX20261221_0003917452",
+        "https://www.everytrail.co.kr/curated/sokcho/guides/seorak-cablecar",
+        "https://travelmapjourney.com/seoraksan-cablecar-parking-onsite-ticket-2026/",
+        "https://www.ivisitkorea.com/seoraksan-national-park/",
+        "https://korean-vibe.com/article/179544089698013"
+      ],
+      "scenes": [
+        {
+          "visual": "snowy ridge",
+          "text": "This month, crews cleared four-foot-deep snow here.",
+          "say": "This month, crews cleared four-foot-deep snow here.",
+          "emoji": "❄️",
+          "label": "Snow over 4 feet deep",
+          "photo": "2010-12-31 SeoraksanNationalPark SouthKorea",
+          "photos": [
+            "2010-12-31 SeoraksanNationalPark SouthKorea",
+            "Heights of Seoraksan",
+            "Seoraksan 설악산 01"
+          ]
+        },
+        {
+          "visual": "mountain peaks",
+          "text": "This is Seoraksan, a national park near Sokcho.",
+          "say": "This is Seoraksan, a national park near Sokcho.",
+          "emoji": "🏔️",
+          "label": "Seoraksan, near Sokcho",
+          "photo": "Seoraksan 설악산 01",
+          "photos": [
+            "Seoraksan 설악산 01",
+            "Mountain Seorak - 1",
+            "Heights of Seoraksan"
+          ]
+        },
+        {
+          "visual": "cable car",
+          "text": "The cable car climbs in about five minutes.",
+          "say": "The cable car climbs in about five minutes.",
+          "emoji": "🚡",
+          "label": "About 5 minutes up",
+          "photo": "Sokcho, Seoraksan National Park, Seorak Cable Car",
+          "photos": [
+            "Sokcho, Seoraksan National Park, Seorak Cable Car",
+            "Korea-Seoraksan-Cablecar-01",
+            "Mountain Seorak Cable Car view"
+          ]
+        },
+        {
+          "visual": "rocky summit area",
+          "text": "It's 16,000 won round trip, same-day tickets only.",
+          "say": "It's sixteen thousand won round trip, same-day tickets only.",
+          "emoji": "🎫",
+          "label": "16,000 won round trip",
+          "photo": "Sokcho, Seoraksan National Park, Gwongeumseong",
+          "photos": [
+            "Sokcho, Seoraksan National Park, Gwongeumseong",
+            "Korea-Seoraksan-Mount Gwongeumseong-01",
+            "Mountain Seorak Cable Car view"
+          ]
+        },
+        {
+          "visual": "rock wall",
+          "text": "Strong wind can stop it, so check first.",
+          "say": "Strong wind can stop it, so check first.",
+          "emoji": "💨",
+          "label": "Windy? Check first",
+          "photo": "Seoraksan National Park, Ulsanbawi",
+          "photos": [
+            "Seoraksan National Park, Ulsanbawi",
+            "Korea-Seoraksan-Ulsanbawi-01",
+            "Seoraksan National Park panorama 1"
+          ]
+        },
+        {
+          "visual": "snowy ridge",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "2010-12-31 SeoraksanNationalPark SouthKorea",
+          "photos": [
+            "2010-12-31 SeoraksanNationalPark SouthKorea",
+            "Heights of Seoraksan",
+            "Seoraksan 설악산 01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "ending": "stay",
+      "hook_type": "question",
+      "search_term": "Gatbawi",
+      "region": "Daegu",
+      "place": "Gatbawi",
+      "place_ko": "팔공산 갓바위",
+      "place_keywords": [
+        "gatbawi",
+        "갓바위",
+        "관봉 석조여래좌상"
+      ],
+      "accent": "amber",
+      "slug": "gatbawi-one-wish-buddha-daegu",
+      "hook": "Would you climb 1,365 steps?",
+      "title": "Gatbawi, Daegu: 1,365 Steps to the One-Wish Buddha (Daegu Travel)",
+      "desc": "Gatbawi is a stone Buddha about 850 m up on Palgongsan, just over the Daegu line in Gyeongsan, and popular belief says it grants one sincere wish. It is free and open 24 hours, though bad weather can limit access. From the Daegu side, allow about 90 minutes up: 30 to Gwanamsa Temple, then about 60 on roughly 1,365 steps. City bus 401 ends at Gatbawi and also stops by Dongdaegu Station. Steps can be icy in winter, so check conditions and bring ice cleats. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 16 night: One wish at the top of the stairs.",
+      "tags": "#gatbawi #palgongsan #daegu #daegutravel #koreatravel #shorts",
+      "pin": "Would you make this climb for one wish?",
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=109342",
+        "https://www.telltrip.com/domestic-travel/palgongsan-gatbawi-buddha-trekking-course/",
+        "https://thetravelnews.co.kr/2026/12/daegu-palgongsan-donghwasa-gatbawi-winter-travel/",
+        "https://makka.co.kr/bus/region/daegu/DGB3000401000",
+        "https://info.koreacharts.com/citybus/route/DGB3000401078/contents.html"
+      ],
+      "scenes": [
+        {
+          "visual": "mountaintop statue under sky",
+          "text": "People climb up here to make one wish.",
+          "say": "People climb up here to make one wish.",
+          "emoji": "🙏",
+          "label": "One wish at the top",
+          "photo": "갓바위 석조여래좌상 2022-11-15",
+          "photos": [
+            "갓바위 석조여래좌상 2022-11-15",
+            "대구 갓바위",
+            "Gyeongsan Gatbawi Buddha"
+          ]
+        },
+        {
+          "visual": "stone Buddha",
+          "text": "This is Gatbawi, a stone Buddha near Daegu.",
+          "say": "This is Gatbawi, a stone Buddha near Daegu.",
+          "emoji": "🗿",
+          "label": "Gatbawi, near Daegu",
+          "photo": "관봉 석조여래좌상-1",
+          "photos": [
+            "관봉 석조여래좌상-1",
+            "팔공산 관봉 석조여래좌상",
+            "Gyeongsan Gatbawi Buddha"
+          ]
+        },
+        {
+          "visual": "stone hat close view",
+          "text": "That flat stone hat gives Gatbawi its name.",
+          "say": "That flat stone hat gives Gatbawi its name.",
+          "emoji": "🎩",
+          "label": "Gat = traditional hat",
+          "photo": "관봉 석조여래좌상-2",
+          "photos": [
+            "관봉 석조여래좌상-2",
+            "Gyeongsan Gatbawi Buddha",
+            "대구 갓바위-1"
+          ]
+        },
+        {
+          "visual": "mountain steps",
+          "text": "From Gwanamsa Temple, climb about 1,365 steps.",
+          "say": "From Gwanamsa Temple, climb about thirteen hundred sixty-five steps.",
+          "emoji": "🥾",
+          "label": "About 1,365 steps",
+          "photo": "팔공산 갓바위 계단",
+          "photos": [
+            "팔공산 갓바위 계단",
+            "대구 갓바위-1",
+            "갓바위"
+          ]
+        },
+        {
+          "visual": "summit prayer area",
+          "text": "It's free. Take bus 401 to the last stop.",
+          "say": "It's free. Take bus four-oh-one to the last stop.",
+          "emoji": "🚌",
+          "label": "Free, bus 401",
+          "photo": "대구 갓바위-1",
+          "photos": [
+            "대구 갓바위-1",
+            "갓바위",
+            "Gatbawi"
+          ]
+        },
+        {
+          "visual": "mountaintop statue under sky",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "갓바위 석조여래좌상 2022-11-15",
+          "photos": [
+            "갓바위 석조여래좌상 2022-11-15",
+            "대구 갓바위",
+            "Gyeongsan Gatbawi Buddha"
+          ]
+        }
+      ]
+    }
+  ]
+}
