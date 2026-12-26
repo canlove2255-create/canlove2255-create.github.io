@@ -1,0 +1,246 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "핵잠",
+      "headline": "핵잠 건조절차 이미 시작",
+      "title": "李대통령 “핵잠 이미 건조절차 시작”…핵연료는 미국과 협의 중 | 12월 26일 저녁 정치 해설",
+      "lines": [
+        "이재명 대통령이 26일 핵잠 건조절차를 이미 시작했다고 밝혔습니다.",
+        "핵추진잠수함을 우리 독자기술로 만들 수 있다는 설명입니다.",
+        "올해 5월 기본계획이 나왔고, 내년 예산 966억 원도 확정됐습니다.",
+        "내년에는 상세설계에 들어가고 건조 계약도 추진합니다.",
+        "남은 절차는 핵연료 도입 협의와 국회의 특별법 심사입니다.",
+        "연료로 쓸 농축우라늄은 미국에서 들여와야 합니다."
+      ],
+      "why": "설계 예산은 확정, 핵연료 도입은 협의 중입니다",
+      "why_label": "다음 순서는",
+      "sides": [],
+      "numbers": [
+        {
+          "label": "내년 핵잠 예산",
+          "value": "966억 원",
+          "change": ""
+        }
+      ],
+      "people": [
+        {
+          "name": "이재명",
+          "en": "Lee Jae-myung",
+          "role": "대통령",
+          "wiki": "이재명"
+        }
+      ],
+      "photos": [
+        "Republic of Korea Navy submarine",
+        "Cheong Wa Dae",
+        "Mar-a-Lago",
+        "Gyeongju Donggung Palace",
+        "Geoje shipyard",
+        "Ministry of National Defense South Korea"
+      ],
+      "sources": [
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612261136440404",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261339001/",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/president/6399011",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10980536",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "시대",
+          "url": "https://www.sidae.com/article/2026122613073076640",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261223001182",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612231619259611",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "뉴스토마토",
+          "url": "http://www.newstomato.com/ReadNews.aspx?no=1325263",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": [
+        "26일 발언에 대한 야당의 공식 반응은 찾지 못해 sides 를 비움",
+        "건조절차 시작은 대통령의 설명으로, 실제 상세설계 착수와 건조 계약은 내년 계획"
+      ],
+      "tags": [
+        "핵잠",
+        "핵추진잠수함",
+        "이재명 대통령",
+        "핵연료",
+        "자력방위"
+      ],
+      "heat": {
+        "outlets": [
+          "파이낸셜뉴스",
+          "경향신문",
+          "뉴스1",
+          "헤럴드경제",
+          "뉴스핌",
+          "시대",
+          "아이뉴스24"
+        ],
+        "latest": "2026-12-26 14:38",
+        "reason": "26일 오전 대통령 X 글 직후 7곳 이상이 보도한 대통령·안보 소식"
+      },
+      "as_of": "2026-12-26 15:13 기준",
+      "analysis": {
+        "type": "절차해설",
+        "lines": [
+          "올해 5월 기본계획이 나왔고, 내년 예산 966억 원도 확정됐습니다.",
+          "내년에는 상세설계에 들어가고 건조 계약도 추진합니다.",
+          "남은 절차는 핵연료 도입 협의와 국회의 특별법 심사입니다."
+        ],
+        "basis": "핵잠 사업에서 끝난 절차(기본계획·내년 예산)와 남은 절차(상세설계·핵연료 협의·특별법)를 국방부 발표 보도와 견줌"
+      }
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "필버 철회",
+      "headline": "필버 철회 요청에 국힘 반발",
+      "title": "필버 철회 요청한 李대통령…정점식 “대법원장 탄핵 입장부터” | 12월 26일 밤 정치 해설",
+      "lines": [
+        "이재명 대통령이 26일 국민의힘에 일몰법안 필버 철회를 요청했습니다.",
+        "청년고용촉진법의 청년 의무고용 규정은 31일 효력이 끝납니다.",
+        "일몰 법안을 처리하자는 말은 양쪽이 같습니다.",
+        "갈리는 것은 필버 철회가 먼저냐, 탄핵소추 취소가 먼저냐입니다.",
+        "민주당은 29일 본회의에서 처리하자며 협조를 요구했습니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "why": "법안 처리엔 같은 말, 먼저 풀 조건이 다릅니다",
+      "why_label": "갈리는 지점",
+      "sides": [
+        {
+          "who": "정점식 국민의힘 원내대표",
+          "says": "탄핵 입장부터 밝히라는 입장입니다"
+        },
+        {
+          "who": "이재명 대통령",
+          "says": "정쟁과 법안은 나누자는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "정점식",
+          "en": "Jeong Jeom-sig",
+          "role": "국민의힘 원내대표",
+          "wiki": "정점식"
+        },
+        {
+          "name": "이재명",
+          "en": "Lee Jae-myung",
+          "role": "대통령",
+          "wiki": "이재명"
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "Government Complex Sejong",
+        "Blue House Seoul",
+        "Supreme Court of Korea",
+        "Yeouido skyline"
+      ],
+      "sources": [
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261409001/",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "뉴스토마토",
+          "url": "http://www.newstomato.com/ReadNews.aspx?no=1325396",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "머니투데이",
+          "url": "https://www.mt.co.kr/politics/2026/12/26/2026122611270776121",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924300",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "매일신문",
+          "url": "https://www.imaeil.com/page/view/2026122612445139413",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2665392",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "머니투데이(서플)",
+          "url": "https://supple.kr/news/cmy3yncztzixhz2y9wfsjp7le",
+          "date": "2026-12-26"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10974967",
+          "date": "2026-12-20"
+        }
+      ],
+      "check": [
+        "국민의힘의 처리 의사는 최은석 원내수석대변인 논평 기준",
+        "25일 저녁 일몰법 편 이후 새로 나온 대통령 요청과 국민의힘 반응이 핵심"
+      ],
+      "tags": [
+        "필버 철회",
+        "필리버스터",
+        "청년고용촉진법",
+        "정점식",
+        "이재명 대통령"
+      ],
+      "heat": {
+        "outlets": [
+          "경향신문",
+          "뉴스토마토",
+          "머니투데이",
+          "뉴시스",
+          "매일신문",
+          "이투데이",
+          "헤럴드경제",
+          "이데일리"
+        ],
+        "latest": "2026-12-26 14:18",
+        "reason": "대통령이 두 차례 직접 요청하고 국민의힘이 바로 반박해 26일 가장 많은 매체가 다룬 여야 쟁점"
+      },
+      "as_of": "2026-12-26 15:13 기준",
+      "analysis": {
+        "type": "쟁점정리",
+        "lines": [
+          "일몰 법안을 처리하자는 말은 양쪽이 같습니다.",
+          "갈리는 것은 필버 철회가 먼저냐, 탄핵소추 취소가 먼저냐입니다."
+        ],
+        "basis": "대통령·민주당과 국민의힘의 26일 발언에서 같은 점(일몰 법안 처리)과 갈리는 점(먼저 할 일)을 견줌"
+      }
+    }
+  ]
+}
