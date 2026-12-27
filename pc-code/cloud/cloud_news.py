@@ -1,5 +1,6 @@
 # 클라우드에서 뉴스 쇼츠 렌더 (PC 없이). 사용: python3 cloud_news.py 대본.json 출력폴더 [번호...]
-import sys, os, json, glob
+import sys, os, json, glob, time
+os.environ["TZ"] = "Asia/Seoul"; time.tzset()   # 화면 날짜는 한국 시간 (클라우드는 UTC)
 sys.path.insert(0, "/home/user/nr"); os.chdir("/home/user/nr")
 import numpy as np, sherpa_onnx as so
 import config, config_defaults; config_defaults.fill(config)
