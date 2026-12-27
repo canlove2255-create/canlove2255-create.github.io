@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-28",
+  "tips": [
+    {
+      "id": "37",
+      "time": "09:00",
+      "series": "Seoul & Korea Basics",
+      "topic": "tip",
+      "goal": "affiliate",
+      "ending": "pickup",
+      "hook_type": "answer",
+      "search_term": "Incheon Airport Late at Night",
+      "region": "Incheon",
+      "place": "Incheon Airport",
+      "place_ko": "인천국제공항",
+      "place_keywords": [
+        "incheon international airport",
+        "incheon airport",
+        "인천국제공항"
+      ],
+      "accent": "violet",
+      "slug": "incheon-airport-late-night-arrival",
+      "hook": "Landing at Incheon late at night?",
+      "title": "Incheon Airport Late at Night: How to Get to Seoul (Korea Travel)",
+      "desc": "Landing at Incheon Airport late at night? The last AREX express train to Seoul Station leaves before 11 p.m., so check the exact time for your terminal. After that, late-night airport buses are the cheaper choice, and official taxis add roughly 20 to 40 percent between 10 p.m. and 4 a.m. A pre-booked pickup mostly makes sense for groups, kids or heavy bags; if you land in the daytime, you probably don't need one. Schedules change, so check airport.kr before you fly.",
+      "story": "Day 15: Landing in Korea after the trains slow down.",
+      "tags": "#incheonairport #seoultravel #koreatravel #koreatips #firsttimeinkorea #shorts",
+      "pin": "What time does your flight land in Korea?",
+      "sources": [
+        "https://www.airport.kr/ap/en/tpt/pblcTptTaxi.do",
+        "https://lacha.co.kr/korea-guide/en/incheon-airport-late-night-arrival/",
+        "https://ktravelmaster.com/blog/incheon-airport-late-night-bus-midnight-taxi-guide/"
+      ],
+      "scenes": [
+        {
+          "visual": "arrival hall",
+          "text": "Yes, you can still reach Seoul after midnight.",
+          "say": "Yes, you can still reach Seoul after midnight.",
+          "emoji": "🌙",
+          "label": "Late arrival? You're OK",
+          "photo": "2025-10-14 Incheon International Airport",
+          "photos": [
+            "2025-10-14 Incheon International Airport",
+            "Incheon International Airport Terminal 1 Arrival",
+            "Incheon airport arrivals"
+          ]
+        },
+        {
+          "visual": "airport railroad",
+          "text": "The last express train leaves before 11 p.m.",
+          "say": "The last express train leaves before eleven p.m.",
+          "emoji": "🚆",
+          "label": "Last express: before 11 PM",
+          "photo": "AREX Express Train Concourse at Incheon International Airport",
+          "photos": [
+            "AREX Express Train Concourse at Incheon International Airport",
+            "AREX Incheon International Airport Terminal 1 Station",
+            "Incheon International Airport Terminal 1 Station"
+          ]
+        },
+        {
+          "visual": "airport bus",
+          "text": "After that, night buses are the cheaper choice.",
+          "say": "After that, night buses are the cheaper choice.",
+          "emoji": "🚌",
+          "label": "Cheaper: night bus",
+          "photo": "Incheon Airport Bus Stop",
+          "photos": [
+            "Incheon Airport Bus Stop",
+            "Incheon International Airport Terminal Shuttle Bus",
+            "Incheon International Airport Terminal 1 Arrival"
+          ]
+        },
+        {
+          "visual": "arrivals curb",
+          "text": "Official taxis cost 20 to 40% more overnight.",
+          "say": "Official taxis cost twenty to forty percent more overnight.",
+          "emoji": "🚕",
+          "label": "Night taxi: +20 to 40%",
+          "photo": "Incheon International Airport Terminal 1 Arrival",
+          "photos": [
+            "Incheon International Airport Terminal 1 Arrival",
+            "Incheon International Airport Terminal 1",
+            "Incheon International Airport"
+          ]
+        },
+        {
+          "visual": "travelers with bags",
+          "text": "Group or heavy bags? Consider a pre-booked ride.",
+          "say": "Group or heavy bags? Consider a pre-booked ride.",
+          "emoji": "🧳",
+          "label": "Groups: pre-book a ride",
+          "photo": "Incheon airport arrivals queue",
+          "photos": [
+            "Incheon airport arrivals queue",
+            "Incheon International Airport Terminal 1 Departure",
+            "Incheon International Airport"
+          ]
+        },
+        {
+          "visual": "arrival hall",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "2025-10-14 Incheon International Airport",
+          "photos": [
+            "2025-10-14 Incheon International Airport",
+            "Incheon International Airport Terminal 1 Arrival",
+            "Incheon airport arrivals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "hook_type": "question",
+      "search_term": "Duryu Park",
+      "region": "Daegu",
+      "place": "Duryu Park",
+      "place_ko": "두류공원 성당못",
+      "place_keywords": [
+        "duryu park",
+        "seongdang-mot",
+        "seongdangmot",
+        "성당못"
+      ],
+      "accent": "lime",
+      "slug": "duryu-park-seongdangmot-daegu",
+      "hook": "A free lake walk in Daegu?",
+      "title": "Duryu Park, Daegu: Free Pond Walk With 83 Tower Views (Daegu Travel)",
+      "desc": "Duryu Park is a big free city park in Daegu, open all year. Walk around Seongdangmot Pond with 83 Tower in the background, or take the forest trail on Geumbongsan, a 139 m hill, in about 30 minutes up and down. The pond is about 600 m from Seobu Bus Terminal Station on Metro Line 1. It is mostly outdoors, so dress warmly in winter; photos may show other seasons. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 15 night: A free pond walk in Daegu.",
+      "tags": "#duryupark #daegu #daegutravel #koreatravel #visitkorea #shorts",
+      "pin": "Would you walk here by day or in the evening?",
+      "sources": [
+        "https://www.ktriptips.com/kor/tourspot/126131",
+        "https://www.ktriptips.com/eng/tourspot/1151395",
+        "https://www.telltrip.com/domestic-travel/daegu-healing-spots/"
+      ],
+      "scenes": [
+        {
+          "visual": "pond view",
+          "text": "This Daegu park is free and open all year.",
+          "say": "This Daegu park is free and open all year.",
+          "emoji": "🌳",
+          "label": "Free, open all year",
+          "photo": "Daegu Duryu Park Seongdang-mot",
+          "photos": [
+            "Daegu Duryu Park Seongdang-mot",
+            "성당못",
+            "Daegu, South Korea from Duryu Park"
+          ]
+        },
+        {
+          "visual": "park pond",
+          "text": "This is Duryu Park, with Seongdangmot Pond.",
+          "say": "This is Duryu Park, with Seongdangmot Pond.",
+          "emoji": "🌊",
+          "label": "Duryu Park, Daegu",
+          "photo": "Daegu Duryu Park Seongdang-mot 2",
+          "photos": [
+            "Daegu Duryu Park Seongdang-mot 2",
+            "성당못",
+            "Daegu Duryu Park"
+          ]
+        },
+        {
+          "visual": "city view from park",
+          "text": "Look up for 83 Tower behind the water.",
+          "say": "Look up for eighty-three Tower behind the water.",
+          "emoji": "🗼",
+          "label": "83 Tower views",
+          "photo": "Daegu, South Korea from Duryu Park",
+          "photos": [
+            "Daegu, South Korea from Duryu Park",
+            "Daegu Duryu Park Seongdang-mot 3",
+            "Duryu Park Daegu"
+          ]
+        },
+        {
+          "visual": "forest hill",
+          "text": "The forest hill trail takes about 30 minutes.",
+          "say": "The forest hill trail takes about thirty minutes.",
+          "emoji": "🥾",
+          "label": "Hill trail: 30 minutes",
+          "photo": "Colorful DAEGU Sculpture Duryu Park",
+          "photos": [
+            "Colorful DAEGU Sculpture Duryu Park",
+            "Duryu Park Daegu",
+            "Daegu Duryu Park"
+          ]
+        },
+        {
+          "visual": "pond path",
+          "text": "Get off at Seobu Bus Terminal, Line 1.",
+          "say": "Get off at Seobu Bus Terminal, line one.",
+          "emoji": "🚇",
+          "label": "Line 1: Seobu Terminal",
+          "photo": "Daegu Duryu Park Seongdang-mot 1",
+          "photos": [
+            "Daegu Duryu Park Seongdang-mot 1",
+            "성당못",
+            "Duryu Park Daegu"
+          ]
+        },
+        {
+          "visual": "pond view",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Daegu Duryu Park Seongdang-mot",
+          "photos": [
+            "Daegu Duryu Park Seongdang-mot",
+            "성당못",
+            "Daegu, South Korea from Duryu Park"
+          ]
+        }
+      ]
+    }
+  ]
+}
