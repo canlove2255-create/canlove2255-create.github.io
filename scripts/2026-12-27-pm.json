@@ -1,0 +1,307 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "탄핵 취소",
+      "headline": "탄핵 취소 상정 땐 필버 철회",
+      "title": "정점식 “탄핵 취소 결의안 상정하면 필버 철회”…민주당 “민생을 볼모로 한 흥정” | 12월 27일 저녁 정치 해설",
+      "lines": [
+        "국민의힘이 27일 탄핵 취소안을 상정하면 필버를 철회하겠다고 했습니다.",
+        "필리버스터를 신청한 법안은 연말 일몰법안 등 8건입니다.",
+        "조희대 대법원장 탄핵안은 10일 찬성 169표로 가결됐습니다.",
+        "취소에도 재적 과반인 150명이 필요하다는 해석이 나옵니다.",
+        "이 기준이면 국민의힘 109명 외에 41명의 찬성이 더 필요합니다.",
+        "민주당은 27일 필리버스터부터 철회하라고 요구했습니다."
+      ],
+      "analysis": {
+        "type": "숫자비교",
+        "lines": [
+          "취소에도 재적 과반인 150명이 필요하다는 해석이 나옵니다.",
+          "이 기준이면 국민의힘 109명 외에 41명의 찬성이 더 필요합니다."
+        ],
+        "basis": "재적 299명의 과반 150명(법조계 해석)과 국민의힘 소속 의원 109명을 견줌, 150-109=41"
+      },
+      "why": "상정과 가결은 다르고, 가결 기준은 150명으로 거론됩니다",
+      "why_label": "숫자로 보면",
+      "sides": [
+        {
+          "who": "정점식 국민의힘 원내대표",
+          "says": "취소안 상정이 먼저라는 입장입니다"
+        },
+        {
+          "who": "이주희 민주당 원내대변인",
+          "says": "민생을 볼모로 한 흥정이란 입장입니다"
+        }
+      ],
+      "numbers": [
+        {
+          "label": "거론되는 가결 기준",
+          "value": "150명",
+          "change": ""
+        },
+        {
+          "label": "국민의힘 의원",
+          "value": "109명",
+          "change": ""
+        },
+        {
+          "label": "탄핵안 찬성",
+          "value": "169표",
+          "change": ""
+        }
+      ],
+      "people": [
+        {
+          "name": "정점식",
+          "en": "Jeong Jeom-sig",
+          "role": "국민의힘 원내대표",
+          "wiki": "정점식"
+        },
+        {
+          "name": "이주희",
+          "en": "",
+          "role": "민주당 원내대변인",
+          "wiki": ""
+        },
+        {
+          "name": "조희대",
+          "en": "Jo Hee-dae",
+          "role": "대법원장(직무 정지)",
+          "wiki": "조희대"
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "Supreme Court of Korea",
+        "Constitutional Court of Korea",
+        "National Assembly Building Seoul",
+        "Yeouido skyline"
+      ],
+      "sources": [
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6399424",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "서울경제",
+          "url": "https://m.sedaily.com/article/20131287",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "머니투데이(서플 전재)",
+          "url": "https://supple.kr/news/cmy5e37ydcikiz2y9kz3trnci",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=735528",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "M이코노미뉴스",
+          "url": "https://www.m-economynews.com/news/article.html?no=74840",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "쿠키뉴스",
+          "url": "https://www.kukinews.com/article/view/kuk202612230175",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612231823097268",
+          "date": "2026-12-23"
+        },
+        {
+          "outlet": "법률저널",
+          "url": "https://www.lec.co.kr/news/articleView.html?idxno=753181",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612101846001/",
+          "date": "2026-12-10"
+        },
+        {
+          "outlet": "서울경제",
+          "url": "https://m.sedaily.com/article/20130241",
+          "date": "2026-12-23"
+        }
+      ],
+      "check": [
+        "취소 의결 정족수는 법에 없고 법조계 해석이라 '해석이 나옵니다'로 씀",
+        "제목의 정점식 발언은 언론이 줄인 표현",
+        "재적 299명은 10일 표결 때 기준",
+        "국민의힘 109명은 쿠키뉴스 본문과 서울경제 기사 제목으로 확인",
+        "26일 밤 필버 철회 요청 편 이후 27일 오후 새로 나온 철회 조건이 핵심. 28일 국민의힘 의원총회 결과는 아직 없음"
+      ],
+      "tags": [
+        "탄핵 취소",
+        "조희대 탄핵",
+        "정점식",
+        "필리버스터",
+        "일몰법"
+      ],
+      "heat": {
+        "outlets": [
+          "뉴스1",
+          "서울경제",
+          "머니투데이",
+          "경북도민일보",
+          "M이코노미뉴스",
+          "아시아타임즈"
+        ],
+        "latest": "2026-12-27 14:50",
+        "reason": "27일 오후 기자간담회 직후 여러 매체가 동시에 보도, 29일 본회의를 앞둔 여야 최대 쟁점"
+      },
+      "as_of": "2026-12-27 15:15 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "대통령 권한",
+      "headline": "李 권한 글에 野 “독재 선언”",
+      "title": "李대통령 권한 글 “약속한 일 꼭 해내야”…장동혁 “독재 선언” | 12월 27일 밤 정치 해설",
+      "lines": [
+        "이 대통령 권한 글을 국민의힘이 27일 독재 선언이라고 비판했습니다.",
+        "대통령은 26일 밤 권한을 의사에 반해 강제할 수 있는 힘이라 썼습니다.",
+        "선거로 잠시 맡긴 것이며, 약속한 일은 해내야 한다고도 했습니다.",
+        "선거로 맡긴 권한이라는 점은 대통령과 국민의힘의 말이 같습니다.",
+        "대통령은 약속 이행을, 국민의힘은 권한의 한계를 강조합니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "analysis": {
+        "type": "쟁점정리",
+        "lines": [
+          "선거로 맡긴 권한이라는 점은 대통령과 국민의힘의 말이 같습니다.",
+          "대통령은 약속 이행을, 국민의힘은 권한의 한계를 강조합니다."
+        ],
+        "basis": "대통령 X 글('선거를 통해 공직자에게 잠시 맡긴 것')과 최보윤 수석대변인 논평('권한을 맡긴 것이지 한계를 면제한 것이 아니다')을 견줌"
+      },
+      "why": "맡긴 권한이라는 말은 같고, 강조하는 곳이 다릅니다",
+      "why_label": "갈리는 지점",
+      "sides": [
+        {
+          "who": "이재명 대통령",
+          "says": "약속한 일은 해내야 한단 입장입니다"
+        },
+        {
+          "who": "장동혁 국민의힘 대표",
+          "says": "국민 의사를 무시한단 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "이재명",
+          "en": "Lee Jae-myung",
+          "role": "대통령",
+          "wiki": "이재명"
+        },
+        {
+          "name": "장동혁",
+          "en": "Jang Dong-hyeok",
+          "role": "국민의힘 대표",
+          "wiki": "장동혁 (정치인)"
+        },
+        {
+          "name": "최보윤",
+          "en": "",
+          "role": "국민의힘 수석대변인",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Cheong Wa Dae",
+        "Bank of Korea headquarters",
+        "Government Complex Sejong",
+        "National Assembly Building Seoul",
+        "Gwanghwamun Square"
+      ],
+      "sources": [
+        {
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911017",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6399266",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "법률방송뉴스",
+          "url": "https://www.lawtv.kr/news/articleView.html?idxno=61832",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "세계일보",
+          "url": "https://www.segye.com/newsView/20261227503972",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10980853",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "쿠키뉴스",
+          "url": "https://www.kukinews.com/article/view/kuk202612270017",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "아시아투데이",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010531",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "뉴스핌",
+          "url": "https://newspim.com/news/view/20261227000066",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612270012474970",
+          "date": "2026-12-27"
+        },
+        {
+          "outlet": "SBS Biz(서플 전재)",
+          "url": "https://supple.kr/news/cmy5f5ujadch8z2y954b6kakg",
+          "date": "2026-12-27"
+        }
+      ],
+      "check": [
+        "글 게시 시각은 법률방송뉴스 기준 26일 밤 11시 59분, 일부 매체는 27일로 표기",
+        "제목의 '약속한 일 꼭 해내야'는 글의 문장을 줄인 표현",
+        "이 글에 대한 민주당의 별도 논평은 확인하지 못해 넣지 않음",
+        "정오 편은 한은 이전 공개질의, 이 편은 그 뒤 올라온 권한 글과 27일 야당 반응"
+      ],
+      "tags": [
+        "대통령 권한",
+        "이재명 대통령",
+        "장동혁",
+        "독재 선언",
+        "국민의힘"
+      ],
+      "heat": {
+        "outlets": [
+          "SBS",
+          "뉴스1",
+          "세계일보",
+          "헤럴드경제",
+          "쿠키뉴스",
+          "아시아투데이",
+          "뉴스핌",
+          "파이낸셜뉴스",
+          "법률방송뉴스",
+          "머니투데이"
+        ],
+        "latest": "2026-12-27 14:40",
+        "reason": "26일 밤 대통령 글에 27일 야당 대표와 대변인이 잇따라 반응해 10곳 이상이 하루 종일 보도"
+      },
+      "as_of": "2026-12-27 15:15 기준"
+    }
+  ]
+}
