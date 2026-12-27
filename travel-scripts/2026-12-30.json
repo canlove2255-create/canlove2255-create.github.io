@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-30",
+  "tips": [
+    {
+      "id": "41",
+      "time": "09:00",
+      "series": "Daegu Tips",
+      "topic": "tip",
+      "goal": "stay",
+      "ending": "stay",
+      "hook_type": "answer",
+      "search_term": "What to Eat in Daegu",
+      "region": "Daegu",
+      "place": "Daegu local food",
+      "place_ko": "대구 10미",
+      "place_keywords": [
+        "jjimgalbi",
+        "찜갈비",
+        "napjak",
+        "makchang"
+      ],
+      "accent": "orange",
+      "slug": "what-to-eat-in-daegu",
+      "hook": "What should you eat in Daegu?",
+      "title": "What to Eat in Daegu: 4 Local Dishes for a Winter Night (Korea)",
+      "desc": "What to eat in Daegu on your first night: jjimgalbi (spicy braised ribs with garlic and chili), napjak mandu (thin flat dumplings with a light filling), makchang (grilled pork or beef intestine with soybean sauce) and ttaro gukbap (spicy beef soup with rice). Dongin-dong has a street known for jjimgalbi. If you don't eat meat or spicy food, ask before ordering. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 17: Eating through Daegu in one evening.",
+      "tags": "#daegufood #daegu #daegutravel #koreanfood #koreatravel #shorts",
+      "pin": "Which Daegu dish would you try first?",
+      "sources": [
+        "https://theculturetrip.com/asia/south-korea/articles/10-specialties-you-must-try-in-daegu",
+        "https://ca.hotels.com/see/go/south-korea/best-local-dishes-from-daegu",
+        "https://www.ktriptips.com/kor/food/637751"
+      ],
+      "scenes": [
+        {
+          "visual": "braised ribs",
+          "text": "Start with jjimgalbi: braised ribs, garlic and chili.",
+          "say": "Start with jjimgalbi: braised ribs, garlic and chili.",
+          "emoji": "🌶️",
+          "label": "Jjimgalbi: spicy ribs",
+          "photo": "동인동찜갈비",
+          "photos": [
+            "동인동찜갈비",
+            "Daegu jjimgalbi",
+            "Jjimgalbi"
+          ]
+        },
+        {
+          "visual": "rib street",
+          "text": "Dongin-dong has a whole street for it.",
+          "say": "Dongin-dong has a whole street for it.",
+          "emoji": "🍖",
+          "label": "Go to Dongin-dong",
+          "photo": "Daegu jjimgalbi street",
+          "photos": [
+            "Daegu jjimgalbi street",
+            "동인동찜갈비",
+            "Jjimgalbi"
+          ]
+        },
+        {
+          "visual": "flat dumplings",
+          "text": "Next, napjak mandu: thin, flat, pan-fried dumplings.",
+          "say": "Next, napjak mandu: thin, flat, pan-fried dumplings.",
+          "emoji": "🥟",
+          "label": "Napjak mandu",
+          "photo": "Napjak mandu",
+          "photos": [
+            "Napjak mandu",
+            "Napjak-mandu",
+            "납작만두"
+          ]
+        },
+        {
+          "visual": "grilled intestine",
+          "text": "Feeling brave? Makchang is grilled intestine.",
+          "say": "Feeling brave? Makchang is grilled intestine.",
+          "emoji": "🔥",
+          "label": "Makchang: grilled",
+          "photo": "Makchang",
+          "photos": [
+            "Makchang",
+            "Makchang gui",
+            "막창구이"
+          ]
+        },
+        {
+          "visual": "beef soup",
+          "text": "Cold night? Order ttaro gukbap, spicy beef soup.",
+          "say": "Cold night? Order ttaro gukbap, spicy beef soup.",
+          "emoji": "🍲",
+          "label": "Ttaro gukbap: hot soup",
+          "photo": "Ttaro gukbap",
+          "photos": [
+            "Ttaro gukbap",
+            "따로국밥",
+            "동인동찜갈비"
+          ]
+        },
+        {
+          "visual": "braised ribs",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "동인동찜갈비",
+          "photos": [
+            "동인동찜갈비",
+            "Daegu jjimgalbi",
+            "Jjimgalbi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "hook_type": "surprise",
+      "search_term": "Daegu Yangnyeongsi",
+      "region": "Daegu",
+      "place": "Daegu Yangnyeongsi",
+      "place_ko": "대구 약령시",
+      "place_keywords": [
+        "yangnyeongsi",
+        "약령시",
+        "daegu-market",
+        "daegu-herb"
+      ],
+      "accent": "violet",
+      "slug": "daegu-yangnyeongsi-herbal-market",
+      "hook": "A Korean market from 1658?",
+      "title": "Daegu Yangnyeongsi: 1658 Herbal Medicine Market & Free Museum",
+      "desc": "Daegu Yangnyeongsi is a herbal medicine market street in downtown Daegu, dating back to 1658. The Museum of Oriental Medicine here is free and open 9 a.m. to 6 p.m., with last entry at 5:30 p.m. It closes on Mondays (unless it's a public holiday), January 1, and on Lunar New Year's Day and Chuseok. Hands-on programs cost extra. The street is in the city center, near Banwoldang and Jungangno stations. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 17 night: Daegu's herbal medicine street.",
+      "tags": "#yangnyeongsi #daegu #daegutravel #koreatravel #visitkorea #shorts",
+      "pin": "Would you try a Korean herbal tea?",
+      "sources": [
+        "https://www.ktriptips.com/kor/tourspot/2470057",
+        "https://www.yugacrew.com/daegu/junggu/museum/128_2",
+        "https://creatrip.com/en/blog/9057"
+      ],
+      "scenes": [
+        {
+          "visual": "market street",
+          "text": "This Daegu market dates back to 1658.",
+          "say": "This Daegu market dates back to sixteen fifty-eight.",
+          "emoji": "🌿",
+          "label": "Since 1658",
+          "photo": "Yangnyeongsi (Daegu)",
+          "photos": [
+            "Yangnyeongsi (Daegu)",
+            "Yangnyeongsi Daegu 20221126",
+            "Daegu Herb Culture Festival Yangnyeongsi"
+          ]
+        },
+        {
+          "visual": "herbal shops",
+          "text": "This is Yangnyeongsi, a street of herbal medicine.",
+          "say": "This is Yangnyeongsi, a street of herbal medicine.",
+          "emoji": "🏮",
+          "label": "Daegu Yangnyeongsi",
+          "photo": "Yangnyeongsi (Daegu) 20221126 003",
+          "photos": [
+            "Yangnyeongsi (Daegu) 20221126 003",
+            "Yangnyeongsi (Daegu)",
+            "Crude Korean Drugs Daegu Market"
+          ]
+        },
+        {
+          "visual": "museum",
+          "text": "The oriental medicine museum is free.",
+          "say": "The oriental medicine museum is free.",
+          "emoji": "🏛️",
+          "label": "Free museum",
+          "photo": "Yangnyeongsi Oriental Medicine Museum (Daegu)",
+          "photos": [
+            "Yangnyeongsi Oriental Medicine Museum (Daegu)",
+            "Yangnyeongsi Oriental Medicine Museum",
+            "Yangnyeongsi (Daegu)"
+          ]
+        },
+        {
+          "visual": "herbs",
+          "text": "Go before 5:30 p.m., when last entry ends.",
+          "say": "Go before five thirty, when last entry ends.",
+          "emoji": "🕠",
+          "label": "Last entry 5:30 PM",
+          "photo": "Crude-Korean-Drugs-Daegu-Market",
+          "photos": [
+            "Crude-Korean-Drugs-Daegu-Market",
+            "Yangnyeongsi (Daegu) 20221126 002",
+            "Yangnyeongsi (Daegu)"
+          ]
+        },
+        {
+          "visual": "wall painting",
+          "text": "It's closed on Mondays and January first.",
+          "say": "It's closed on Mondays and January first.",
+          "emoji": "🚫",
+          "label": "Closed Mon & Jan 1",
+          "photo": "Traditional Drugstore Medicine Market Daegu Wallpainting",
+          "photos": [
+            "Traditional Drugstore Medicine Market Daegu Wallpainting",
+            "Yangnyeongsi (Daegu) 20221126 004",
+            "Yangnyeongsi (Daegu)"
+          ]
+        },
+        {
+          "visual": "market street",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Yangnyeongsi (Daegu)",
+          "photos": [
+            "Yangnyeongsi (Daegu)",
+            "Yangnyeongsi Daegu 20221126",
+            "Daegu Herb Culture Festival Yangnyeongsi"
+          ]
+        }
+      ]
+    }
+  ]
+}
