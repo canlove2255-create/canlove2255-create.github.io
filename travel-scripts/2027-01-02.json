@@ -1,0 +1,235 @@
+{
+  "date": "2027-01-02",
+  "tips": [
+    {
+      "id": "47",
+      "time": "09:00",
+      "series": "Daegu Tips",
+      "topic": "tip",
+      "goal": "stay",
+      "ending": "stay",
+      "hook_type": "answer",
+      "search_term": "Daegu Airport to Downtown",
+      "region": "Daegu",
+      "place": "Daegu International Airport",
+      "place_ko": "대구국제공항",
+      "place_keywords": [
+        "daegu international airport",
+        "daegu airport",
+        "대구국제공항",
+        "dongdaegu"
+      ],
+      "accent": "cyan",
+      "slug": "daegu-airport-to-downtown",
+      "hook": "How do you leave Daegu Airport?",
+      "title": "Daegu Airport to Downtown: Bus, Taxi & Metro for Winter Trips",
+      "desc": "Daegu Airport to downtown is a short trip, but there is no metro station at the terminal. Bus 401 runs to Dongdaegu Station and on to Banwoldang downtown for 1,500 won by transit card; Express 1 costs 1,950 won. The nearest metro stop is Ayanggyo on Line 1, about 1.8 km away, so most people with bags are better off with a bus or taxi. Taxi fares in Daegu were under review for early 2027, so check the meter. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 20: Landing at Daegu Airport and getting into town.",
+      "tags": "#daeguairport #daegu #daegutravel #koreatravel #visitkorea #shorts",
+      "pin": "Are you flying straight into Daegu, or coming from Seoul or Busan?",
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1594915",
+        "https://www.daegu.go.kr/tra/index.do?menu_id=00000354",
+        "https://makka.co.kr/bus/airport/tae",
+        "https://aifly.one/2026/05/tae-airport-guide/",
+        "https://ko.wikipedia.org/wiki/대구광역시의_시내버스_노선_목록",
+        "https://makka.co.kr/taxi/fare/daegu",
+        "https://citiesinsider.com/country/south-korea/daegu/airport-guide/en"
+      ],
+      "scenes": [
+        {
+          "visual": "airplane at Daegu",
+          "text": "Take a bus or a taxi. There's no metro station.",
+          "say": "Take a bus or a taxi. There's no metro station.",
+          "emoji": "✈️",
+          "label": "No metro at the airport",
+          "photo": "Korean Air B737 Daegu International Airport",
+          "photos": [
+            "Korean Air B737 Daegu International Airport",
+            "Daegu International Airport 20170709",
+            "대구국제공항"
+          ]
+        },
+        {
+          "visual": "Dongdaegu Station",
+          "text": "Bus 401 reaches Dongdaegu Station, then downtown.",
+          "say": "Bus four oh one reaches Dongdaegu Station, then downtown.",
+          "emoji": "🚌",
+          "label": "Bus 401",
+          "photo": "Dongdaegu Station",
+          "photos": [
+            "Dongdaegu Station",
+            "Dongdaegu Station Daegu",
+            "동대구역"
+          ]
+        },
+        {
+          "visual": "airport interior",
+          "text": "Tap a transit card: 1,500 won.",
+          "say": "Tap a transit card: fifteen hundred won.",
+          "emoji": "💳",
+          "label": "Card fare: 1,500 won",
+          "photo": "Daegu Airport Interior",
+          "photos": [
+            "Daegu Airport Interior",
+            "Daegu International Airport 20161012",
+            "대구국제공항"
+          ]
+        },
+        {
+          "visual": "Dongdaegu Station area",
+          "text": "A taxi to Dongdaegu Station takes about ten minutes.",
+          "say": "A taxi to Dongdaegu Station takes about ten minutes.",
+          "emoji": "🚕",
+          "label": "Taxi: about 10 min",
+          "photo": "Dongdaegu Station Daegu",
+          "photos": [
+            "Dongdaegu Station Daegu",
+            "Dongdaegu Station",
+            "동대구역"
+          ]
+        },
+        {
+          "visual": "airport",
+          "text": "After 11 p.m., taxis add a night surcharge.",
+          "say": "After eleven P M, taxis add a night surcharge.",
+          "emoji": "🌙",
+          "label": "Night surcharge after 11",
+          "photo": "Daegu International Airport 20161012",
+          "photos": [
+            "Daegu International Airport 20161012",
+            "Daegu International Airport 2005",
+            "대구국제공항"
+          ]
+        },
+        {
+          "visual": "airplane at Daegu",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Korean Air B737 Daegu International Airport",
+          "photos": [
+            "Korean Air B737 Daegu International Airport",
+            "Daegu International Airport 20170709",
+            "대구국제공항"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "ending": "stay",
+      "hook_type": "question",
+      "search_term": "Daegu National Museum",
+      "region": "Daegu",
+      "place": "Daegu National Museum",
+      "place_ko": "국립대구박물관",
+      "place_keywords": [
+        "daegu national museum",
+        "국립대구박물관"
+      ],
+      "accent": "amber",
+      "slug": "daegu-national-museum",
+      "hook": "Why is this jug a duck?",
+      "title": "Daegu National Museum: Free Winter Visit, Hours & Duck Pottery",
+      "desc": "Daegu National Museum is a free, indoor winter stop with ancient, medieval and costume galleries, open 9:00 to 18:00 with last entry at 17:30. It closes on Mondays (or the next working day if Monday is a holiday), January 1, Seollal and Chuseok, and some special exhibitions may charge. The duck-shaped ewer is in its collection, but displays rotate, so it may not be out on the day you visit. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 20 night: Ancient duck pottery at Daegu's free museum.",
+      "tags": "#daegunationalmuseum #daegu #daegutravel #koreanhistory #koreatravel #shorts",
+      "pin": "Which Daegu spot should we show next?",
+      "sources": [
+        "https://www.ktriptips.com/eng/culture/268119",
+        "https://www.inamhub.com/2026/08/daegu-museum-children-hours-2026.html",
+        "https://korea.stripes.com/incoming/korea-museum-daegu.html",
+        "https://www.idaegu.com/news/articleView.html?idxno=651498",
+        "https://commons.wikimedia.org/wiki/Category:Collections_of_the_Daegu_National_Museum",
+        "https://asianart.emuseum.com/objects/12532/vessel-in-the-shape-of-a-duck",
+        "https://artsandculture.google.com/asset/duck-shaped-vessels/MgFKedVuqwLpxg"
+      ],
+      "scenes": [
+        {
+          "visual": "duck-shaped pottery",
+          "text": "This duck is a jug, over 1,300 years old.",
+          "say": "This duck is a jug, over thirteen hundred years old.",
+          "emoji": "🦆",
+          "label": "1,300+ years old",
+          "photo": "Duck-shaped Ewer Daegu National Museum",
+          "photos": [
+            "Duck-shaped Ewer Daegu National Museum",
+            "Clay Boat Figurine Daegu National Museum",
+            "국립대구박물관"
+          ]
+        },
+        {
+          "visual": "museum",
+          "text": "It belongs to Daegu National Museum.",
+          "say": "It belongs to Daegu National Museum.",
+          "emoji": "🏛️",
+          "label": "Daegu National Museum",
+          "photo": "Daegu National Museum",
+          "photos": [
+            "Daegu National Museum",
+            "Daegu National Museum 20161004",
+            "국립대구박물관"
+          ]
+        },
+        {
+          "visual": "ancient pottery",
+          "text": "Duck vessels were likely used in ancient rituals.",
+          "say": "Duck vessels were likely used in ancient rituals.",
+          "emoji": "🏺",
+          "label": "Likely ritual vessels",
+          "photo": "Clay Boat Figurine Daegu National Museum",
+          "photos": [
+            "Clay Boat Figurine Daegu National Museum",
+            "Big Jars Three Kingdoms Period Daegu National Museum",
+            "국립대구박물관"
+          ]
+        },
+        {
+          "visual": "museum grounds",
+          "text": "Behind it, a garden shows donated stone statues and pagodas.",
+          "say": "Behind it, a garden shows donated stone statues and pagodas.",
+          "emoji": "🗿",
+          "label": "Stone garden out back",
+          "photo": "Daegu National Museum 20161004",
+          "photos": [
+            "Daegu National Museum 20161004",
+            "Daegu National Museum",
+            "국립대구박물관"
+          ]
+        },
+        {
+          "visual": "bridal robe",
+          "text": "Entry is free. It's closed on Mondays.",
+          "say": "Entry is free. It's closed on Mondays.",
+          "emoji": "🎟️",
+          "label": "Free, closed Mondays",
+          "photo": "Bridal robe Daegu National Museum",
+          "photos": [
+            "Bridal robe Daegu National Museum",
+            "Long Coat for Women Daegu National Museum",
+            "활옷 국립대구박물관"
+          ]
+        },
+        {
+          "visual": "duck-shaped pottery",
+          "text": "Weekly guide on our channel. Follow for more.",
+          "say": "Weekly guide on our channel. Follow for more.",
+          "emoji": "👉",
+          "label": "Weekly guide",
+          "photo": "Duck-shaped Ewer Daegu National Museum",
+          "photos": [
+            "Duck-shaped Ewer Daegu National Museum",
+            "Clay Boat Figurine Daegu National Museum",
+            "국립대구박물관"
+          ]
+        }
+      ]
+    }
+  ]
+}
