@@ -1,0 +1,230 @@
+{
+  "date": "2027-01-01",
+  "tips": [
+    {
+      "id": "45",
+      "time": "09:00",
+      "series": "Seoul & Korea Basics",
+      "topic": "tip",
+      "goal": "search",
+      "hook_type": "question",
+      "search_term": "Seollal 2027",
+      "region": "Korea",
+      "place": "Seollal holiday",
+      "place_ko": "설 연휴",
+      "place_keywords": [
+        "tteokguk",
+        "gyeongbokgung",
+        "national museum of korea",
+        "ktx"
+      ],
+      "accent": "cyan",
+      "slug": "seollal-2027-whats-open",
+      "hook": "What's open in Korea during Seollal?",
+      "title": "Seollal 2027: What's Open in Korea Over Lunar New Year (Feb 6-9)",
+      "desc": "Seollal 2027, Korea's Lunar New Year holiday, runs from Saturday, February 6 to Tuesday, February 9, with Seollal Day on Sunday the 7th. Many restaurants, malls and department stores close on the day or for part of the holiday, while convenience stores and shops near tourist areas often stay open. Major national museums usually close on Seollal Day. The palaces were free over Seollal 2026 and closed the day after the holiday, so check the official 2027 notice, and book trains and buses early.",
+      "story": "Day 19: Planning around Korea's Lunar New Year.",
+      "tags": "#seollal #lunarnewyear #koreatravel #seoul #visitkorea #shorts",
+      "pin": "Will you be in Korea for Lunar New Year?",
+      "sources": [
+        "https://www.segye.com/newsView/20260629506183",
+        "https://publicholidays.co.kr/seollal/",
+        "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=1567033",
+        "https://seoulstart.com/guides/korea-holiday-closures-guide",
+        "https://www.newsis.com/view/NISX20260211_0003510898"
+      ],
+      "scenes": [
+        {
+          "visual": "rice cake soup",
+          "text": "Many places close, but convenience stores often stay open.",
+          "say": "Many places close, but convenience stores often stay open.",
+          "emoji": "🏪",
+          "label": "Convenience stores: often",
+          "photo": "Tteokguk",
+          "photos": [
+            "Tteokguk",
+            "Tteokguk (rice cake soup)",
+            "떡국"
+          ]
+        },
+        {
+          "visual": "palace",
+          "text": "In 2027, the holiday runs February 6 to 9.",
+          "say": "In twenty twenty-seven, the holiday runs February sixth to ninth.",
+          "emoji": "📅",
+          "label": "Feb 6-9, 2027",
+          "photo": "Gyeongbokgung",
+          "photos": [
+            "Gyeongbokgung",
+            "Gyeongbokgung Palace",
+            "경복궁"
+          ]
+        },
+        {
+          "visual": "national museum",
+          "text": "Seollal Day is the 7th. Major national museums usually close.",
+          "say": "Seollal Day is the seventh. Major national museums usually close.",
+          "emoji": "🏛️",
+          "label": "Feb 7: museums closed",
+          "photo": "National Museum of Korea",
+          "photos": [
+            "National Museum of Korea",
+            "National Museum of Korea Seoul",
+            "Gyeongbokgung"
+          ]
+        },
+        {
+          "visual": "palace pavilion",
+          "text": "Palaces were free last Seollal. Check this year's notice.",
+          "say": "Palaces were free last Seollal. Check this year's notice.",
+          "emoji": "🏯",
+          "label": "Palaces: check notice",
+          "photo": "Gyeonghoeru Gyeongbokgung",
+          "photos": [
+            "Gyeonghoeru Gyeongbokgung",
+            "Gyeonghoeru",
+            "Gyeongbokgung"
+          ]
+        },
+        {
+          "visual": "train",
+          "text": "Trains sell out fast, so book early.",
+          "say": "Trains sell out fast, so book early.",
+          "emoji": "🚄",
+          "label": "Book trains early",
+          "photo": "KTX Seoul Station",
+          "photos": [
+            "KTX Seoul Station",
+            "KTX-Sancheon",
+            "KTX"
+          ]
+        },
+        {
+          "visual": "rice cake soup",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Tteokguk",
+          "photos": [
+            "Tteokguk",
+            "Tteokguk (rice cake soup)",
+            "떡국"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "hook_type": "question",
+      "search_term": "Bullo-dong Ancient Tombs",
+      "region": "Daegu",
+      "place": "Bullo-dong Ancient Tombs",
+      "place_ko": "대구 불로동 고분군",
+      "place_keywords": [
+        "불로동 고분군",
+        "불로동고분군",
+        "bullo-dong"
+      ],
+      "accent": "amber",
+      "slug": "bullo-dong-ancient-tombs-daegu",
+      "hook": "What are these hills in Daegu?",
+      "title": "Bullo-dong Ancient Tombs, Daegu: Free Winter Walk & Visiting Tips",
+      "desc": "Bullo-dong Ancient Tombs in Daegu is a hillside park with more than 200 burial mounds, thought to date from around the 5th to 6th centuries. Entry is free, it's open all year, and seeing most of the mounds takes about an hour. Some steps are high, so wear comfortable shoes and stay on the paths. The lone pine tree you may see in older photos was cut down in 2026 because of disease. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 19 night: Walking among Daegu's ancient tombs.",
+      "tags": "#bullodong #daegu #daegutravel #koreanhistory #koreatravel #shorts",
+      "pin": "Which Daegu spot should we show next?",
+      "sources": [
+        "https://info.koreacharts.com/tour/en/583576/contents.html",
+        "https://www.ktriptips.com/eng/tourspot/583576",
+        "https://www.news-wa.com/article/travel/tour-korea/2026/08/23/20260823500056",
+        "https://www.imaeil.com/page/view/2026062608545496514",
+        "https://encykorea.aks.ac.kr/Article/E0014092"
+      ],
+      "scenes": [
+        {
+          "visual": "grassy mounds",
+          "text": "These round hills in Daegu aren't natural.",
+          "say": "These round hills in Daegu aren't natural.",
+          "emoji": "⛰️",
+          "label": "Not natural hills",
+          "photo": "불로동 고분군",
+          "photos": [
+            "불로동 고분군",
+            "대구 불로동 고분군",
+            "Bullo-dong tombs Daegu"
+          ]
+        },
+        {
+          "visual": "tomb park",
+          "text": "They're the Bullo-dong tombs, more than 200 of them.",
+          "say": "They're the Bullo-dong tombs, more than two hundred.",
+          "emoji": "🏛️",
+          "label": "Bullo-dong Ancient Tombs",
+          "photo": "불로동 고분군 ( 3 )",
+          "photos": [
+            "불로동 고분군 ( 3 )",
+            "불로동 고분군",
+            "대구 불로동 고분군"
+          ]
+        },
+        {
+          "visual": "mounds",
+          "text": "They date back around 1,500 years.",
+          "say": "They date back around fifteen hundred years.",
+          "emoji": "📜",
+          "label": "About 1,500 years old",
+          "photo": "불로동 고분군 ( 2 )",
+          "photos": [
+            "불로동 고분군 ( 2 )",
+            "불로동 고분군",
+            "대구 불로동 고분군"
+          ]
+        },
+        {
+          "visual": "path",
+          "text": "Entry is free, and it's open all year.",
+          "say": "Entry is free, and it's open all year.",
+          "emoji": "🎟️",
+          "label": "Free, open all year",
+          "photo": "불로동 고분군 ( 4 )",
+          "photos": [
+            "불로동 고분군 ( 4 )",
+            "불로동 고분군",
+            "대구 불로동 고분군"
+          ]
+        },
+        {
+          "visual": "walking path",
+          "text": "Allow about an hour, and stay on the paths.",
+          "say": "Allow about an hour, and stay on the paths.",
+          "emoji": "👟",
+          "label": "About 1 hour on foot",
+          "photo": "불로동 고분군 ( 5 )",
+          "photos": [
+            "불로동 고분군 ( 5 )",
+            "불로동 고분군",
+            "대구 불로동 고분군"
+          ]
+        },
+        {
+          "visual": "grassy mounds",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "불로동 고분군",
+          "photos": [
+            "불로동 고분군",
+            "대구 불로동 고분군",
+            "Bullo-dong tombs Daegu"
+          ]
+        }
+      ]
+    }
+  ]
+}
