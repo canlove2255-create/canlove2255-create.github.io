@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-31",
+  "tips": [
+    {
+      "id": "43",
+      "time": "09:00",
+      "series": "Seoul & Korea Basics",
+      "topic": "tip",
+      "goal": "affiliate",
+      "ending": "food",
+      "hook_type": "answer",
+      "search_term": "Gwangjang Market Street Food",
+      "region": "Seoul",
+      "place": "Gwangjang Market",
+      "place_ko": "광장시장",
+      "place_keywords": [
+        "gwangjang",
+        "광장시장",
+        "bindae",
+        "빈대떡"
+      ],
+      "accent": "lime",
+      "slug": "gwangjang-market-street-food-how-to-order",
+      "hook": "How do you order street food?",
+      "title": "Gwangjang Market Street Food: Winter Tips, Hours & Prices (Seoul)",
+      "desc": "Gwangjang Market street food in Seoul: how to order without surprises. There have been overcharging complaints at some stalls, so check the posted price, ask about the portion and confirm the total before you order. The food street is listed as open daily from about 9 a.m. to 11 p.m., but each stall sets its own hours, and many fabric and clothing shops close on Sundays. Many stalls take cards, but some prefer cash or don't take foreign cards. You can easily visit on your own: Jongno 5-ga Station, Line 1, Exit 8.",
+      "story": "Day 18: Ordering street food at a Seoul market.",
+      "tags": "#gwangjangmarket #seoul #koreanstreetfood #seoulfood #koreatravel #shorts",
+      "pin": "Which Korean street food would you order first?",
+      "sources": [
+        "https://www.ktriptips.com/eng/shopping/273761",
+        "https://seoulstart.com/places/gwangjang-market",
+        "https://www.seoultourism.org/gwangjang-market-food-guide/",
+        "https://en.fnnews.com/news/202603081850498747",
+        "https://gowithguide.com/blog/gwangjang-market-can-you-eat-well-here-without-getting-ripped-off-6398",
+        "https://www.koreajoongangdaily.com/business/foreign-tourists-international-residents-seek-fair-prices-and-local-flavors-in-seouls-lesserknown-traditional-markets/12928247"
+      ],
+      "scenes": [
+        {
+          "visual": "market food stalls",
+          "text": "Check the price and portion before you order.",
+          "say": "Check the price and portion before you order.",
+          "emoji": "🍢",
+          "label": "Price and portion first",
+          "photo": "Gwangjang Market, Seoul 02",
+          "photos": [
+            "Gwangjang Market, Seoul 02",
+            "Gwangjang Market, Seoul 01",
+            "Gwangjang Market"
+          ]
+        },
+        {
+          "visual": "bindaetteok frying",
+          "text": "At Gwangjang Market, start with bindaetteok, a mung bean pancake.",
+          "say": "At Gwangjang Market, start with bindaetteok, a mung bean pancake.",
+          "emoji": "🥞",
+          "label": "Bindaetteok",
+          "photo": "Gwangjang Market bindaetteok",
+          "photos": [
+            "Gwangjang Market bindaetteok",
+            "Frying bindae-tteok",
+            "Bindaetteok"
+          ]
+        },
+        {
+          "visual": "small gimbap",
+          "text": "Then try small gimbap rolls with mustard sauce.",
+          "say": "Then try small gimbap rolls with mustard sauce.",
+          "emoji": "🍙",
+          "label": "Mini gimbap + mustard",
+          "photo": "Gwangjang Market gimbap",
+          "photos": [
+            "Gwangjang Market gimbap",
+            "광장시장 김밥",
+            "Gwangjang Market"
+          ]
+        },
+        {
+          "visual": "market alley",
+          "text": "Food stalls: about 9 a.m. to 11 p.m. Bring cash.",
+          "say": "Stalls run about nine to eleven. Bring some cash.",
+          "emoji": "🕘",
+          "label": "About 9 AM-11 PM",
+          "photo": "Gwangjang Market, Seoul 01",
+          "photos": [
+            "Gwangjang Market, Seoul 01",
+            "Gwangjang Market",
+            "광장시장"
+          ]
+        },
+        {
+          "visual": "market stores",
+          "text": "Take Line 1 to Jongno 5-ga, Exit 8.",
+          "say": "Take line one to Jongno oh ga, exit eight.",
+          "emoji": "🚇",
+          "label": "Jongno 5-ga, Exit 8",
+          "photo": "Gwangjangmarket stores",
+          "photos": [
+            "Gwangjangmarket stores",
+            "Gwangjang Market",
+            "광장시장"
+          ]
+        },
+        {
+          "visual": "market food stalls",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Gwangjang Market, Seoul 02",
+          "photos": [
+            "Gwangjang Market, Seoul 02",
+            "Gwangjang Market, Seoul 01",
+            "Gwangjang Market"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "ending": "stay",
+      "hook_type": "surprise",
+      "search_term": "Dongseongno, Daegu",
+      "region": "Daegu",
+      "place": "Dongseongno",
+      "place_ko": "동성로",
+      "place_keywords": [
+        "dongseong",
+        "동성로"
+      ],
+      "accent": "pink",
+      "slug": "dongseongno-daegu-winter-night-walk",
+      "hook": "This street was once a wall?",
+      "title": "Dongseongno, Daegu: Winter Night Walk, Shops & How to Get There",
+      "desc": "Dongseongno, Daegu is the city's downtown shopping street, about 1 km long. It follows the line of the old city's east wall, torn down in the early 1900s, and the name still means \"East Wall Road\". The street is free to walk at any time; shop hours vary and many shops close by about 10 p.m., so arrive around dusk and check hours on holidays. Take Metro Line 1 to Jungangno Station. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 18 night: Walking the old wall line downtown.",
+      "tags": "#dongseongno #daegu #daegutravel #koreatravel #visitkorea #shorts",
+      "pin": "Shopping, cafes or street food: what would you do first here?",
+      "sources": [
+        "https://www.seoul.co.kr/news/2010/07/05/20100705028011",
+        "https://www.imaeil.com/page/view/2025121115485615431",
+        "https://www.koreatimes.co.kr/www/nation/2025/01/314_90211.html",
+        "https://guide-in-my-hand.expo.app/en/poi/dongseongno_street.html",
+        "https://creatrip.com/en/blog/11337",
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=250018"
+      ],
+      "scenes": [
+        {
+          "visual": "downtown street",
+          "text": "This Daegu street follows an old city wall.",
+          "say": "This Daegu street follows an old city wall.",
+          "emoji": "🏙️",
+          "label": "On the old wall line",
+          "photo": "Dongseongno Daegu",
+          "photos": [
+            "Dongseongno Daegu",
+            "Dongseongro",
+            "동성로"
+          ]
+        },
+        {
+          "visual": "shopping street",
+          "text": "This is Dongseongno, Daegu's downtown shopping street.",
+          "say": "This is Dongseongno, Daegu's downtown shopping street.",
+          "emoji": "🛍️",
+          "label": "Dongseongno",
+          "photo": "Dongseongro on April 10th, 2016",
+          "photos": [
+            "Dongseongro on April 10th, 2016",
+            "Dongseongno Daegu",
+            "동성로"
+          ]
+        },
+        {
+          "visual": "street",
+          "text": "The name means East Wall Road.",
+          "say": "The name means East Wall Road.",
+          "emoji": "🧱",
+          "label": "Dong-seong = east wall",
+          "photo": "9경 동성로",
+          "photos": [
+            "9경 동성로",
+            "동성로",
+            "Dongseongno Daegu"
+          ]
+        },
+        {
+          "visual": "street with signs",
+          "text": "Go around dusk. Many shops close by 10 p.m.",
+          "say": "Go around dusk. Many shops close by ten.",
+          "emoji": "🌆",
+          "label": "Go around dusk",
+          "photo": "Dongseongno night",
+          "photos": [
+            "Dongseongno night",
+            "201001대구동성로",
+            "Dongseongro"
+          ]
+        },
+        {
+          "visual": "street downtown",
+          "text": "Take Line 1 to Jungangno. The street is free.",
+          "say": "Take line one to Jungangno. The street is free.",
+          "emoji": "🚇",
+          "label": "Line 1: Jungangno",
+          "photo": "Dongseongro front of Daegu Department store",
+          "photos": [
+            "Dongseongro front of Daegu Department store",
+            "Dongseongro",
+            "동성로"
+          ]
+        },
+        {
+          "visual": "downtown street",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Dongseongno Daegu",
+          "photos": [
+            "Dongseongno Daegu",
+            "Dongseongro",
+            "동성로"
+          ]
+        }
+      ]
+    }
+  ]
+}
