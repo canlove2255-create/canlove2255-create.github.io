@@ -1,0 +1,340 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "필리버스터",
+      "headline": "필리버스터에 일몰법 5건 남아",
+      "title": "필리버스터에 일몰법 5건 남아…종결 기준 180명, 민주당 161석 | 12월 31일 정오 정치 해설",
+      "lines": [
+        "필리버스터로 일몰법 5건이 30일까지 처리되지 못했습니다.",
+        "29일 본회의에서는 일몰법 3건과 파병연장안 4건이 통과됐습니다.",
+        "필리버스터를 끝내려면 재적 5분의 3인 180명 찬성이 필요합니다.",
+        "민주당 161석에 범여권 4당 18석을 더해도 179석입니다.",
+        "4당은 파병연장안 처리에 반발해 종결에 협조하지 않기로 했습니다.",
+        "국민의힘은 대법원장 탄핵 취소안 상정을 철회 조건으로 걸었습니다."
+      ],
+      "analysis": {
+        "type": "숫자비교",
+        "lines": [
+          "필리버스터를 끝내려면 재적 5분의 3인 180명 찬성이 필요합니다.",
+          "민주당 161석에 범여권 4당 18석을 더해도 179석입니다."
+        ],
+        "basis": "필리버스터 종결 요건 180명과 민주당 161석, 4당 의석(12+4+1+1=18)을 견줌"
+      },
+      "why": "종결 기준은 180명, 민주당은 161석입니다",
+      "why_label": "숫자로 보면",
+      "sides": [
+        {
+          "who": "한병도 원내대표",
+          "says": "필리버스터부터 멈추라는 입장입니다"
+        },
+        {
+          "who": "정점식 원내대표",
+          "says": "통과된 3건부터 이송하라는 입장입니다"
+        }
+      ],
+      "numbers": [
+        {
+          "label": "종결 기준",
+          "value": "180명",
+          "change": ""
+        },
+        {
+          "label": "민주당",
+          "value": "161석",
+          "change": ""
+        },
+        {
+          "label": "범여권 4당",
+          "value": "18석",
+          "change": ""
+        }
+      ],
+      "people": [
+        {
+          "name": "한병도",
+          "en": "Han Byung-do",
+          "role": "더불어민주당 원내대표",
+          "wiki": "한병도"
+        },
+        {
+          "name": "정점식",
+          "en": "Jeong Jeom-sig",
+          "role": "국민의힘 원내대표",
+          "wiki": "정점식"
+        }
+      ],
+      "photos": [
+        "National Assembly Proceeding Hall",
+        "National Assembly Building Seoul",
+        "Government Complex Sejong",
+        "Constitutional Court of Korea",
+        "Yeouido skyline"
+      ],
+      "sources": [
+        {
+          "outlet": "경향신문",
+          "url": "https://khan.co.kr/article/202612302108025",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "미디어펜",
+          "url": "https://www.mediapen.com/news/view/1148110",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "데일리안",
+          "url": "https://www.dailian.co.kr/news/view/1733388/%EB%86%8D%EC%84%B1-%EB%8F%8C%EC%9E%85%ED%95%98%EB%8A%94-161%EC%84%9D-%E8%88%87%EC%9B%90%EB%82%B4%EB%8C%80%ED%91%9C-%ED%95%9C-2026",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "아주경제",
+          "url": "https://www.ajunews.com/view/20261230175104200",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2026123019471",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "서울경제",
+          "url": "https://www.sedaily.com/article/20132287",
+          "date": "2026-12-30"
+        }
+      ],
+      "check": [
+        "31일 새벽 이후 협상 결과는 확인 못 함(내용은 30일 저녁까지의 사실)"
+      ],
+      "tags": [
+        "필리버스터",
+        "일몰법",
+        "한병도",
+        "정점식",
+        "국회 본회의"
+      ],
+      "heat": {
+        "outlets": [
+          "경향신문",
+          "아주경제",
+          "미디어펜",
+          "서울경제",
+          "파이낸셜뉴스",
+          "뉴스1"
+        ],
+        "latest": "2026-12-30 21:11",
+        "reason": "일몰 시한 마지막 날이고 여야 원내대표가 정면으로 맞선 사안"
+      },
+      "as_of": "2026-12-31 06:44 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "조희대 탄핵심판",
+      "headline": "헌재, 1월 12일 두 번째 기일",
+      "title": "조희대 탄핵심판 1월 12일 2차 준비기일…헌재, 양측에 보완 요구 | 12월 31일 저녁 정치 해설",
+      "lines": [
+        "조희대 탄핵심판 두 번째 준비기일이 1월 12일로 잡혔습니다.",
+        "29일 첫 기일에서 헌재는 국회에 소추 사유 6가지 보완을 요구했습니다.",
+        "조 대법원장 측에는 계엄 당일 긴급회의 경위를 물었습니다.",
+        "윤석열 전 대통령 때는 두 준비기일의 간격이 7일이었습니다.",
+        "이번 간격은 14일로 그때의 두 배입니다.",
+        "조 대법원장 측은 30일에도 소추권 남용이라며 각하를 주장했습니다."
+      ],
+      "analysis": {
+        "type": "과거비교",
+        "lines": [
+          "윤석열 전 대통령 때는 두 준비기일의 간격이 7일이었습니다.",
+          "이번 간격은 14일로 그때의 두 배입니다."
+        ],
+        "basis": "윤 전 대통령 준비기일(2024-12-27, 2025-01-03)과 이번(2026-12-29, 2027-01-12)의 간격을 견줌"
+      },
+      "why": "준비기일 간격, 그때 7일 지금 14일입니다",
+      "why_label": "비교해 보면",
+      "sides": [
+        {
+          "who": "조희대 대법원장 측",
+          "says": "소추권 남용이라 각하라는 입장입니다"
+        },
+        {
+          "who": "서영교 탄핵소추단장",
+          "says": "재판 독립을 위한 소추라는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "조희대",
+          "en": "Jo Hee-de",
+          "role": "대법원장(직무 정지)",
+          "wiki": "조희대"
+        },
+        {
+          "name": "서영교",
+          "en": "Seo Young-kyo",
+          "role": "국회 탄핵소추단장",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Constitutional Court of Korea",
+        "Supreme Court of Korea",
+        "National Assembly Building Seoul",
+        "Seoul Central District Court",
+        "Jongno District"
+      ],
+      "sources": [
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2666590",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10983872",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "세계일보",
+          "url": "https://www.segye.com/newsView/20261230515491",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "전북일보",
+          "url": "https://www.jjan.kr/articleAmp/20250401580067",
+          "date": "2025-04-01"
+        },
+        {
+          "outlet": "뉴시스",
+          "url": "https://mobile.newsis.com/view/NISX20250103_0003020175",
+          "date": "2025-01-03"
+        }
+      ],
+      "check": [
+        "증인 채택 여부는 아직 결정되지 않음"
+      ],
+      "tags": [
+        "조희대 탄핵심판",
+        "조희대",
+        "헌법재판소",
+        "변론준비기일",
+        "서영교"
+      ],
+      "heat": {
+        "outlets": [
+          "세계일보",
+          "헤럴드경제",
+          "이투데이",
+          "뉴스1",
+          "폴리뉴스"
+        ],
+        "latest": "2026-12-30 19:35",
+        "reason": "첫 준비기일이 끝나고 양측이 30일 다시 맞섬. 채널에서 탄핵 후속이 구독을 가장 많이 끎"
+      },
+      "as_of": "2026-12-31 06:44 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "교복행진",
+      "headline": "교복행진 학생 사찰 의혹 공방",
+      "title": "교복행진 사찰 의혹…나경원 “명백한 학생 사찰” 강원교육청 “사실 왜곡” | 12월 31일 밤 정치 해설",
+      "lines": [
+        "교복행진 학생 사찰 의혹에 강원교육청이 사실 왜곡이라고 했습니다.",
+        "교복행진은 27일 중·고생들이 대법원장 탄핵에 반대한 집회입니다.",
+        "나경원 의원은 30일 강원 지역 장학사들의 대화방을 공개했습니다.",
+        "집회 전 학교에 연락이 간 점은 양쪽 말이 같습니다.",
+        "갈리는 것은 참가 학생을 파악해 보고하라는 지시가 있었는지입니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "analysis": {
+        "type": "쟁점정리",
+        "lines": [
+          "집회 전 학교에 연락이 간 점은 양쪽 말이 같습니다.",
+          "갈리는 것은 참가 학생을 파악해 보고하라는 지시가 있었는지입니다."
+        ],
+        "basis": "나경원 의원이 공개한 대화방 내용과 강원도교육청 입장문을 견줌"
+      },
+      "why": "학생 파악 지시가 있었는지가 쟁점입니다",
+      "why_label": "갈리는 지점",
+      "sides": [
+        {
+          "who": "강원도교육청",
+          "says": "통상적인 안전 지도였다는 입장입니다"
+        },
+        {
+          "who": "나경원 의원",
+          "says": "명백한 학생 사찰이라는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "나경원",
+          "en": "Na Kyung-won",
+          "role": "국민의힘 의원",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Chuncheon City Hall",
+        "Gangwon Provincial Office",
+        "National Assembly Building Seoul",
+        "Supreme Court of Korea",
+        "Government Complex Sejong"
+      ],
+      "sources": [
+        {
+          "outlet": "세계일보",
+          "url": "https://www.segye.com/newsView/20261230515501",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "서울신문",
+          "url": "https://www.seoul.co.kr/news/politics/congress/2026/12/30/20261230500109",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026122919164539902",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=399195",
+          "date": "2026-12-30"
+        },
+        {
+          "outlet": "폴리뉴스",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=752002",
+          "date": "2026-12-30"
+        }
+      ],
+      "check": [
+        "경찰 측 공식 입장은 기사에서 확인 못 함",
+        "대화방 내용은 나경원 의원이 공개한 자료"
+      ],
+      "tags": [
+        "교복행진",
+        "나경원",
+        "학생 사찰 의혹",
+        "강원교육청",
+        "조희대 탄핵"
+      ],
+      "heat": {
+        "outlets": [
+          "세계일보",
+          "서울신문",
+          "시사저널",
+          "아시아경제",
+          "매일신문",
+          "폴리뉴스"
+        ],
+        "latest": "2026-12-30 22:05",
+        "reason": "30일 대화방 공개로 여러 매체가 다뤘고 국민의힘 지도부와 교육청 입장이 크게 갈림"
+      },
+      "as_of": "2026-12-31 06:44 기준"
+    }
+  ]
+}
