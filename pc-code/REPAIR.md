@@ -57,3 +57,9 @@
 - `status/_pc.json` 에 작업별 켜짐·실행 중 여부와 최근 로그 25줄이 하루 두 번 올라온다.
 - 여행 쇼츠 `ending`(esim/arex/pickup/food/night/stay) → travel_auto.ENDINGS, 긴 영상 `links`·`stay_link`·`kind:"guide"` → travel_weekly. 제휴·가족 운영 공개 문구는 코드에 있으니 지우지 말 것.
 - 뉴스 `why_label` → render.WHY_LABELS 에 있는 값만.
+
+## 12/26 추가 (게임 쇼츠 업로드, selfheal v7)
+- GameShorts: travel 묶음의 game_upload.py 가 완성된 게임 쇼츠를 KH Game Lab 채널에 예약 업로드. 매시간 점검이 작업(매일 14:20)을 자동으로 만듦.
+- 목록은 브랜치 `claude/project-thread-61c0mn` 의 `game-shorts/queue.json`. 비어 있으면 아무것도 안 하고 로그인도 안 물어봄 → Windsor 로 올리는 동안은 비워 둘 것.
+- 토큰은 token_game.json(다른 채널과 안 섞임), 로그인 창은 하루 한 번만. 채널 ID 와 이미 올라간 제목을 확인해 잘못된 채널·중복 업로드를 막음.
+- 올린 기록: 여행 폴더 game_history.csv → `pc-logs` 의 `status/game_history.csv`.

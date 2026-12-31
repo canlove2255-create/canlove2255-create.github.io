@@ -38,7 +38,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-SELFHEAL_VERSION = 6
+SELFHEAL_VERSION = 7
 REPO = "canlove2255-create/canlove2255-create.github.io"
 LOG_BRANCH = "pc-logs"
 CODE_DIR = "pc-code"
@@ -50,20 +50,24 @@ TOKEN_FILE = HOME / "github_token.txt"
 LOG_FILE = HOME / "selfheal_log.txt"
 BACKUP = HOME / "backup"
 DEFAULTS = HOME / "defaults"
-KNOWN_TASKS = ["NewsShorts", "NewsWeekly", "TravelShorts", "GrowthBoost", "TravelWeekly"]
+KNOWN_TASKS = ["NewsShorts", "NewsWeekly", "TravelShorts", "GrowthBoost", "TravelWeekly", "GameShorts"]
 # 작업 이름 → 그 작업이 쓰는 코드 묶음
 APP_GROUPS = {"NewsShorts": ["news"], "NewsWeekly": ["news", "weekly"],
-              "GrowthBoost": ["growth"], "TravelShorts": ["travel"], "TravelWeekly": ["travel"]}
+              "GrowthBoost": ["growth"], "TravelShorts": ["travel"], "TravelWeekly": ["travel"],
+              "GameShorts": ["travel"]}
 # 여행 주간 롱폼: 여행 폴더에 travel_weekly.py 가 생기면 selfheal 이 알아서 작업을 만들어 줌 (매주 토요일)
 TRAVEL_WEEKLY_DAY, TRAVEL_WEEKLY_TIME = "SAT", "13:40"
+# 게임 쇼츠 업로드(KH Game Lab): 여행 폴더에 game_upload.py 가 생기면 매일 도는 작업을 만들어 줌
+GAME_TIME = "14:20"
 # 이 파일들은 PC 쪽 것을 절대 덮어쓰지 않음
-NEVER_TOUCH = {"config.py", "keys.txt", "token.json", "token_travel.json", "client_secret.json"}
+NEVER_TOUCH = {"config.py", "keys.txt", "token.json", "token_travel.json", "token_game.json", "client_secret.json"}
 PIP_NAMES = {"PIL": "pillow", "cv2": "opencv-python", "googleapiclient": "google-api-python-client",
              "google_auth_oauthlib": "google-auth-oauthlib", "yaml": "pyyaml", "bs4": "beautifulsoup4",
              "dateutil": "python-dateutil", "dotenv": "python-dotenv", "imageio_ffmpeg": "imageio-ffmpeg",
              "kokoro_onnx": "kokoro-onnx", "sklearn": "scikit-learn"}
 # 정해진 시각 + 70분이 지나도 오늘 돈 기록이 없으면 매시간 점검이 대신 실행 (요일: 월=0). 두 앱 모두 재실행해도 중복 업로드 안 함
-CATCH_UP = {"NewsShorts": ("07:30", range(7)), "TravelShorts": ("12:10", range(7)), "TravelWeekly": ("13:40", (2, 5))}
+CATCH_UP = {"NewsShorts": ("07:30", range(7)), "TravelShorts": ("12:10", range(7)), "TravelWeekly": ("13:40", (2, 5)),
+            "GameShorts": (GAME_TIME, range(7))}
 RUN_TIMEOUT = 4 * 3600
 MAX_RERUNS_PER_DAY = 2
 
@@ -700,6 +704,10 @@ def finish(app, apps, state, attempts, fixes, why):
               "code_version": state.get("installed", {}), "latest_seen": state.get("latest_seen"),
               "selfheal": SELFHEAL_VERSION, "python": apps[app].get("python_version"),
               "summary": scrub("; ".join(r["hard"] + r["soft"][:5]))[:1500]}
+    if app == "GameShorts":                 # 클라우드가 무엇이 올라갔는지 보고 다음 편을 정함
+        hist = Path(apps[app]["folder"]) / "game_history.csv"
+        if hist.exists():
+            push_file("status/game_history.csv", hist.read_text(encoding="utf-8-sig"), "게임 쇼츠 업로드 기록")
     push_file(f"status/{app}.json", json.dumps(status, ensure_ascii=False, indent=2),
               f"{app} {r['kind']} {r['end'][:16]}")
     if r["kind"] in ("fail", "warn"):
@@ -775,7 +783,8 @@ def pc_snapshot(apps, state, latest):
     """클라우드에서 PC 상태를 볼 수 있게: 작업별 마지막 실행, 스케줄 켜짐, 최근 실행 로그 몇 줄."""
     tails = {}
     for app, fn in (("NewsShorts", "auto_log.txt"), ("NewsWeekly", "weekly_log.txt"),
-                    ("TravelShorts", "travel_auto_log.txt"), ("TravelWeekly", "travel_weekly_log.txt")):
+                    ("TravelShorts", "travel_auto_log.txt"), ("TravelWeekly", "travel_weekly_log.txt"),
+                    ("GameShorts", "game_upload_log.txt")):
         try:
             f = Path(apps[app]["folder"]) / fn
             tails[app] = [scrub(x)[:300] for x in f.read_text(encoding="utf-8", errors="replace").splitlines()[-25:]]
@@ -926,43 +935,57 @@ def _check():
         adopt_travel_weekly(apps)
     except Exception as e:
         say(f"여행 주간 작업 자동 등록 문제(다음 점검 때 다시): {e}")
+    try:
+        adopt_game(apps)
+    except Exception as e:
+        say(f"게임 쇼츠 작업 자동 등록 문제(다음 점검 때 다시): {e}")
     return 0
 
 
 def adopt_travel_weekly(apps, force=False):
-    """여행 쇼츠 폴더에 travel_weekly.py 가 있는데 TravelWeekly 작업이 없으면 → selfheal 로 도는 작업을 만듦.
+    """여행 주간 롱폼 (매주 토요일)."""
+    return adopt_travel_script(apps, "TravelWeekly", "travel_weekly.py",
+                               ["/SC", "WEEKLY", "/D", TRAVEL_WEEKLY_DAY, "/ST", TRAVEL_WEEKLY_TIME], force)
+
+
+def adopt_game(apps, force=False):
+    """게임 쇼츠 업로드 (매일)."""
+    return adopt_travel_script(apps, "GameShorts", "game_upload.py", ["/SC", "DAILY", "/ST", GAME_TIME], force)
+
+
+def adopt_travel_script(apps, name, script, schedule, force=False):
+    """여행 쇼츠 폴더에 script 가 있는데 작업(name)이 없으면 → selfheal 로 도는 작업을 만듦.
     작업 스케줄러에 이미 (bat 로) 있으면 실행 명령만 selfheal 로 바꿈. 사용자가 할 일 없음."""
     if os.name != "nt" or "TravelShorts" not in apps:
         return False
     tf = Path(apps["TravelShorts"].get("folder", ""))
-    if not (tf / "travel_weekly.py").exists():
+    if not (tf / script).exists():
         return False
-    xml = query_task_xml("TravelWeekly")
-    if "TravelWeekly" in apps and xml and not force:
+    xml = query_task_xml(name)
+    if name in apps and xml and not force:
         return False
     runner = sys.executable
     if runner.lower().endswith("pythonw.exe") and Path(runner[:-5] + ".exe").exists():
         runner = runner[:-5] + ".exe"
-    apps["TravelWeekly"] = {"folder": str(tf), "script": "travel_weekly.py", "args": ["--auto"],
-                            "python": apps["TravelShorts"].get("python"),
-                            "py_hint": apps["TravelShorts"].get("py_hint", "py -3")}
+    apps[name] = {"folder": str(tf), "script": script, "args": ["--auto"],
+                  "python": apps["TravelShorts"].get("python"),
+                  "py_hint": apps["TravelShorts"].get("py_hint", "py -3")}
     save_json(APPS_FILE, apps)
     if xml and "selfheal.py" in xml:
         return True
     if xml:
         (HOME / "original_tasks").mkdir(exist_ok=True)
-        (HOME / "original_tasks" / "TravelWeekly.xml").write_bytes(xml.encode("utf-16"))
-        ok, msg = rewrite_task("TravelWeekly", xml, runner)
+        (HOME / "original_tasks" / f"{name}.xml").write_bytes(xml.encode("utf-16"))
+        ok, msg = rewrite_task(name, xml, runner)
     else:
-        tr = f'"{runner}" "{HOME / "selfheal.py"}" run TravelWeekly'
-        r = subprocess.run(["schtasks", "/Create", "/F", "/SC", "WEEKLY", "/D", TRAVEL_WEEKLY_DAY, "/ST",
-                            TRAVEL_WEEKLY_TIME, "/TN", "TravelWeekly", "/TR", tr], capture_output=True)
+        tr = f'"{runner}" "{HOME / "selfheal.py"}" run {name}'
+        r = subprocess.run(["schtasks", "/Create", "/F", *schedule, "/TN", name, "/TR", tr], capture_output=True)
         ok, msg = r.returncode == 0, decode_any(r.stdout + r.stderr)
         if ok:
-            x2 = query_task_xml("TravelWeekly")
+            x2 = query_task_xml(name)
             if x2:
-                rewrite_task("TravelWeekly", x2, runner)     # 놓치면 켜질 때 실행 + 배터리 조건 끄기
-    say(f"여행 주간 롱폼 작업 TravelWeekly 등록: {'OK' if ok else '실패 ' + msg.strip()[:200]}")
+                rewrite_task(name, x2, runner)     # 놓치면 켜질 때 실행 + 배터리 조건 끄기
+    say(f"{name} 작업 등록: {'OK' if ok else '실패 ' + msg.strip()[:200]}")
     return ok
 
 
