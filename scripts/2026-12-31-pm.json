@@ -1,0 +1,254 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "일몰법",
+      "headline": "이 대통령 \"살림 부수면 안 돼\"",
+      "title": "이 대통령 “부부싸움 해도 살림 부수면 안 돼”…일몰법 촉구 | 12월 31일 저녁 정치 해설",
+      "lines": [
+        "이 대통령이 31일 필리버스터로 늦어진 일몰법 처리를 촉구했습니다.",
+        "부부싸움을 심하게 해도 살림을 부수면 안 된다고 빗댔습니다.",
+        "통과된 법안도 정부 이송, 국무회의 심의, 공포를 거쳐야 합니다.",
+        "국회의장실은 본회의 산회 뒤 이송이 원칙이라고 했습니다.",
+        "정점식 원내대표는 관행일 뿐이라며 통과된 3건 이송을 촉구했습니다.",
+        "의장실이 밝힌 공포 시한은 31일 자정입니다."
+      ],
+      "analysis": {
+        "type": "절차해설",
+        "lines": [
+          "통과된 법안도 정부 이송, 국무회의 심의, 공포를 거쳐야 합니다.",
+          "국회의장실은 본회의 산회 뒤 이송이 원칙이라고 했습니다.",
+          "정점식 원내대표는 관행일 뿐이라며 통과된 3건 이송을 촉구했습니다."
+        ],
+        "basis": "본회의 통과 뒤 공포까지의 절차와, 산회 전 이송이 가능한지에 대한 의장실·국민의힘 설명을 견줌"
+      },
+      "why": "자정까지 공포돼야 법의 효력이 이어집니다",
+      "why_label": "다음 순서는",
+      "sides": [
+        {
+          "who": "이재명 대통령",
+          "says": "갈등이 국민 삶을 망쳐선 안 된다는 입장입니다"
+        },
+        {
+          "who": "정점식 원내대표",
+          "says": "통과된 3건부터 이송하라는 입장입니다"
+        }
+      ],
+      "numbers": [
+        {
+          "label": "통과된 일몰법",
+          "value": "3건",
+          "change": ""
+        },
+        {
+          "label": "표결 전 일몰법",
+          "value": "5건",
+          "change": ""
+        }
+      ],
+      "people": [
+        {
+          "name": "이재명",
+          "en": "Lee Jae-myung",
+          "role": "대통령",
+          "wiki": "이재명"
+        },
+        {
+          "name": "정점식",
+          "en": "Jeong Jeom-sig",
+          "role": "국민의힘 원내대표",
+          "wiki": "정점식"
+        },
+        {
+          "name": "조정식",
+          "en": "Cho Jeong-sik",
+          "role": "국회의장",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Cheong Wa Dae",
+        "National Assembly Proceeding Hall",
+        "Government Complex Seoul",
+        "Government Complex Sejong",
+        "Fire station Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "서울신문",
+          "url": "https://seoul.co.kr/news/politics/2026/12/31/20261231500148",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026123114523030545",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261231000627",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2667379",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "M이코노미뉴스",
+          "url": "https://www.m-economynews.com/news/article.html?no=74991",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "SBS",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918108",
+          "date": "2026-12-31"
+        }
+      ],
+      "check": [
+        "31일 오후 여야 원내대표 마지막 협상 결과는 확인 못 해 넣지 않음"
+      ],
+      "tags": [
+        "일몰법",
+        "이재명 대통령",
+        "필리버스터",
+        "정점식",
+        "조정식 국회의장"
+      ],
+      "heat": {
+        "outlets": [
+          "서울신문",
+          "아시아경제",
+          "뉴스핌",
+          "미디어오늘",
+          "아이뉴스24",
+          "서울경제"
+        ],
+        "latest": "2026-12-31 14:54",
+        "reason": "일몰 시한 마지막 날 대통령 발언을 여러 언론이 동시에 보도"
+      },
+      "as_of": "2026-12-31 15:13 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "김민석",
+      "headline": "김민석 \"제동 걸어야 할 때\"",
+      "title": "김민석 “이제는 제동 걸어야”…정청래 측 윤리심판원 비판에 경고 | 12월 31일 밤 정치 해설",
+      "lines": [
+        "김민석 대표가 31일 윤리심판원 비난에 제동을 걸 때라고 했습니다.",
+        "정청래 전 대표 등이 최근 징계 결정의 공정성을 문제 삼은 뒤입니다.",
+        "21일 최민희 전 최고위원은 당원권 정지 2년이 확정됐습니다.",
+        "28일 김 대표의 전당대회 발언에 대한 징계 청원은 기각됐습니다.",
+        "둘 다 발언이 문제가 됐고, 갈리는 것은 잣대가 같았는지입니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "analysis": {
+        "type": "쟁점정리",
+        "lines": [
+          "21일 최민희 전 최고위원은 당원권 정지 2년이 확정됐습니다.",
+          "28일 김 대표의 전당대회 발언에 대한 징계 청원은 기각됐습니다.",
+          "둘 다 발언이 문제가 됐고, 갈리는 것은 잣대가 같았는지입니다."
+        ],
+        "basis": "민주당 윤리심판원의 21일 최민희 재심 기각과 28일 김민석 징계 청원 기각을 견줘 같은 점과 갈리는 점을 정리"
+      },
+      "why": "윤리심판원의 두 결정을 보는 눈이 갈렸습니다",
+      "why_label": "갈리는 지점",
+      "sides": [
+        {
+          "who": "정청래 전 대표",
+          "says": "공정이 무너지면 신뢰도 무너진다는 입장입니다"
+        },
+        {
+          "who": "김민석 대표",
+          "says": "심판원 결정은 지켜야 할 선이라는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "김민석",
+          "en": "Kim Min-seok",
+          "role": "더불어민주당 대표",
+          "wiki": "김민석 (1964년)"
+        },
+        {
+          "name": "정청래",
+          "en": "Jung Chung-rae",
+          "role": "더불어민주당 전 대표",
+          "wiki": ""
+        },
+        {
+          "name": "최민희",
+          "en": "Choi Min-hee",
+          "role": "더불어민주당 전 최고위원",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Yeouido skyline",
+        "National Assembly Building Seoul",
+        "National Assembly Members' Office Building",
+        "National Assembly Library of Korea",
+        "Yeouido Park"
+      ],
+      "sources": [
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612311043413820",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "세계일보",
+          "url": "https://www.segye.com/newsView/20261231502747",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "쿠키뉴스",
+          "url": "https://www.kukinews.com/article/view/kuk202612310037",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/202612312612H",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10982828",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2663660",
+          "date": "2026-12-21"
+        }
+      ],
+      "check": [
+        "정청래 전 대표의 31일 직접 반응은 확인 못 함(인용은 그 이전 발언)"
+      ],
+      "tags": [
+        "김민석",
+        "정청래",
+        "윤리심판원",
+        "최민희",
+        "더불어민주당"
+      ],
+      "heat": {
+        "outlets": [
+          "파이낸셜뉴스",
+          "세계일보",
+          "쿠키뉴스",
+          "한국경제",
+          "뉴스1",
+          "시사저널",
+          "서울경제"
+        ],
+        "latest": "2026-12-31 11:11",
+        "reason": "여당 대표가 전 대표 측을 공개 경고해 7곳 이상이 보도"
+      },
+      "as_of": "2026-12-31 15:13 기준"
+    }
+  ]
+}
