@@ -104,6 +104,31 @@ def done_keys():
     return {(h["date"], h["id"]) for h in load_history() if h.get("status") == "uploaded"}
 
 
+# ───────── 중복 업로드 막기 (2026-12-31: 같은 제목이 두 번 올라간 일) ─────────
+def _norm(t):
+    return re.sub(r"[^0-9a-z가-힣]+", "", str(t or "").lower())
+
+
+def channel_titles(youtube, pages=4):
+    """채널에 이미 올라간(비공개·예약 포함) 최근 영상 제목. 실패하면 빈 집합."""
+    seen = set()
+    try:
+        ch = youtube.channels().list(part="contentDetails", mine=True).execute()
+        pl = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        token = None
+        for _ in range(pages):
+            r = youtube.playlistItems().list(part="snippet", playlistId=pl, maxResults=50,
+                                             pageToken=token).execute()
+            for it in r.get("items", []):
+                seen.add(_norm(it["snippet"].get("title")))
+            token = r.get("nextPageToken")
+            if not token:
+                break
+    except Exception as e:
+        log(f"(채널 영상 목록 못 받음, 기록만으로 중복 확인: {e})")
+    return seen
+
+
 # ───────── 대본 받기 ─────────
 def fetch_day(date):
     """그 날짜 대본. 이 폴더 travel-scripts/ 에 있으면 그걸, 없으면 GitHub main → claude/ 브랜치 순서로."""
@@ -350,7 +375,14 @@ def run(auto=False, test_date=None):
         notify(f"여행 쇼츠 로그인 실패: {e}\n3_upload_windows.bat 을 한 번 실행해서 다시 로그인해 줘.")
         return
     from googleapiclient.errors import HttpError
+    taken = channel_titles(youtube) | {_norm(h.get("title")) for h in load_history()
+                                       if h.get("status") == "uploaded"}
     for date, tip in jobs:
+        if _norm(tip.get("title")) in taken:
+            log(f"건너뜀 ({date} {tip.get('id')}): 같은 제목이 이미 채널에 있음 — {tip.get('title')}")
+            add_history({"date": date, "id": tip["id"], "title": tip["title"],
+                         "status": "uploaded", "file": "duplicate-skip"})
+            continue
         probs = validate(tip)
         if probs:
             log(f"건너뜀 ({date} {tip.get('id')}): {', '.join(probs)}")
@@ -369,6 +401,7 @@ def run(auto=False, test_date=None):
         except Exception as e:
             log(f"실패 ({tip.get('title')}): {e}")
             continue
+        taken.add(_norm(tip.get("title")))
         add_history({"date": date, "id": tip["id"], "title": tip["title"],
                      "publish_at": f"{when:%Y-%m-%d %H:%M}", "video_id": vid,
                      "status": "uploaded", "file": str(out.relative_to(BASE))})

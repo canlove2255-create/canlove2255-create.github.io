@@ -1,6 +1,6 @@
 {
- "version": 202612261743,
- "note": "게임 쇼츠 업로드 GameShorts(game_upload.py), selfheal v7",
+ "version": 202612311249,
+ "note": "여행: 같은 제목이 채널에 이미 있으면 업로드 건너뜀",
  "selfheal": {
   "files": {
    "selfheal.py": "18241e716dc3db0f61adc3485efe4aaa601f31d5a0d6be242e018c4b254d98b0",
@@ -53,7 +53,7 @@
     "render_spots.py": "82a681098d658dec4005452d1ec27ed811d1af7ae3f9c4621fec285f4bde33f5",
     "render_tip.py": "711c83242670184edf7d69d12dabf34fa2c6bd66da095b9d3f25343ca68e1061",
     "setup_schedule_travel.py": "757f9ac6aa3434ad89a9ae0c827c5f64d1c4d313915f0ff4b32480271be62bf4",
-    "travel_auto.py": "5100fbb2fd1f1e60ccfa5d46c47dc2cedbdf26c345be18ecce7274c0fc9b8ae9",
+    "travel_auto.py": "671279636817d66bf8b45ca97695cb99691b607bba7486306c472247341dffe4",
     "travel_weekly.py": "ac46f81d5a98971dab102e41710a15e485e6736d9f95d51c46297b047879ea63",
     "travel_weekly_render.py": "6cec8a388ecd5a2417e15af4803f321f167d974738d2d2eb0c11335291febce5",
     "upload_shorts.py": "09cc2bd5d71a357232f6960aa78fbc1bcca707146ab5d7eea15a3b845fba3a7d"
