@@ -1,0 +1,236 @@
+{
+  "date": "2027-01-03",
+  "tips": [
+    {
+      "id": "49",
+      "time": "09:00",
+      "series": "Seoul & Korea Basics",
+      "topic": "tip",
+      "goal": "affiliate",
+      "ending": "night",
+      "hook_type": "answer",
+      "search_term": "Seoul Night View",
+      "region": "Seoul",
+      "place": "Seoul night view",
+      "place_ko": "서울 야경",
+      "place_keywords": [
+        "seoul tower",
+        "namsan",
+        "naksan",
+        "banpo"
+      ],
+      "accent": "violet",
+      "slug": "seoul-night-view-winter",
+      "hook": "Where to see Seoul at night?",
+      "title": "Seoul Night View in Winter: 2 Easy Spots, Prices & What's Closed",
+      "desc": "Seoul night view in winter: Namsan has the tower observatory (29,000 won for adults, last entry 30 minutes before closing, 22:30 on weekdays and 23:00 on weekends), and Naksan Park is free and open 24 hours, about 15 to 20 minutes on foot from Hyehwa Station Exit 2. You can do both on your own with public transport, so a tour is optional. Banpo Bridge's rainbow fountain doesn't run in winter; check the Hangang Park site for its spring start.",
+      "story": "Day 21: Where to see Seoul lit up on a winter night.",
+      "tags": "#seoulnightview #seoul #namsan #seoultravel #koreatravel #shorts",
+      "pin": "Would you pay for a tower view, or walk the old city wall for free?",
+      "sources": [
+        "https://korean.visitseoul.net/attractions/%EB%82%A8%EC%82%B0%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C/KOP000036",
+        "https://www.trvlogue.com/ko/seoul-namsan-tower-guide",
+        "https://mediahub.seoul.go.kr/archives/2012815",
+        "https://english.visitseoul.net/nature/Naksan-Park-At-Night/ENP016320",
+        "https://seoulcitywall.seoul.go.kr/en/wallcourse/2.do",
+        "https://www.timeout.com/seoul/things-to-do/naksan-park",
+        "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+        "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=1011983"
+      ],
+      "scenes": [
+        {
+          "visual": "N Seoul Tower at night",
+          "text": "Two easy picks: Namsan and Naksan Park.",
+          "say": "Two easy picks: Namsan and Naksan Park.",
+          "emoji": "🌃",
+          "label": "Namsan or Naksan Park",
+          "photo": "N Seoul Tower night",
+          "photos": [
+            "N Seoul Tower night",
+            "Namsan Seoul Tower night view",
+            "N Seoul Tower"
+          ]
+        },
+        {
+          "visual": "Namsan tower",
+          "text": "From Chungmuro Station, bus 01 climbs Namsan.",
+          "say": "From Chungmuro Station, bus oh one climbs Namsan.",
+          "emoji": "🚌",
+          "label": "Bus 01 to Namsan",
+          "photo": "Namsan Seoul Tower",
+          "photos": [
+            "Namsan Seoul Tower",
+            "N Seoul Tower Namsan",
+            "남산서울타워"
+          ]
+        },
+        {
+          "visual": "view from N Seoul Tower",
+          "text": "The tower observatory costs 29,000 won.",
+          "say": "The tower observatory costs twenty-nine thousand won.",
+          "emoji": "🎟️",
+          "label": "Observatory: 29,000 won",
+          "photo": "View from N Seoul Tower night",
+          "photos": [
+            "View from N Seoul Tower night",
+            "View from N Seoul Tower",
+            "Seoul from Namsan night"
+          ]
+        },
+        {
+          "visual": "Naksan Park city wall at night",
+          "text": "Naksan Park is free, along the old city wall.",
+          "say": "Naksan Park is free, along the old city wall.",
+          "emoji": "🏯",
+          "label": "Naksan Park: free",
+          "photo": "Naksan Park Seoul",
+          "photos": [
+            "Naksan Park Seoul",
+            "Naksan Seoul City Wall",
+            "낙산공원"
+          ]
+        },
+        {
+          "visual": "Banpo Bridge",
+          "text": "Banpo's rainbow fountain is off in winter.",
+          "say": "Banpo's rainbow fountain is off in winter.",
+          "emoji": "⛲",
+          "label": "No fountain in winter",
+          "photo": "Banpo Bridge night",
+          "photos": [
+            "Banpo Bridge night",
+            "Banpo Bridge Seoul",
+            "반포대교"
+          ]
+        },
+        {
+          "visual": "N Seoul Tower at night",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "N Seoul Tower night",
+          "photos": [
+            "N Seoul Tower night",
+            "Namsan Seoul Tower night view",
+            "N Seoul Tower"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "hook_type": "surprise",
+      "search_term": "Dodong Seowon",
+      "region": "Daegu",
+      "place": "Dodong Seowon",
+      "place_ko": "도동서원",
+      "place_keywords": [
+        "dodong seowon",
+        "dodongseowon",
+        "도동서원"
+      ],
+      "accent": "amber",
+      "slug": "dodong-seowon-daegu",
+      "hook": "Why bow to enter this school?",
+      "title": "Dodong Seowon, Daegu: Free UNESCO Site, Winter Hours & Low Gate",
+      "desc": "Dodong Seowon in Daegu is a Confucian academy rebuilt on this site in 1604 and one of nine academies on the UNESCO World Heritage List since 2019. Its inner gate, Hwanjumun, is only about 1.5 m high, so most adults lower their heads to go in. Entry and parking are free, listed hours are 10:00 to 17:00, and the 400-year-old ginkgo by the entrance is bare in winter. It's in rural Dalseong, roughly 40 minutes by car from the city, so check your return ride first. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 21 night: The Daegu academy with a gate that makes you bow.",
+      "tags": "#dodongseowon #daegu #daegutravel #unesco #koreatravel #shorts",
+      "pin": "Would you make the trip out of the city for a 400-year-old school?",
+      "sources": [
+        "https://www.segye.com/newsView/20210718503753",
+        "https://encykorea.aks.ac.kr/Article/E0015559",
+        "https://www.dalseong.daegu.kr/tong2022/061819.html",
+        "https://www.ajunews.com/view/20210708074143229",
+        "https://info.koreacharts.com/tour/129679/contents.html",
+        "https://www.telltrip.com/domestic-travel/daegu-dodongseowon-unesco-winter-trip/",
+        "https://chadol51.blogspot.com/2025/10/dodong-seowon-timeless-masterpiece-of.html"
+      ],
+      "scenes": [
+        {
+          "visual": "academy lecture hall",
+          "text": "This old school's gate makes most adults bow.",
+          "say": "This old school's gate makes most adults bow.",
+          "emoji": "🙇",
+          "label": "A gate that makes you bow",
+          "photo": "Dodong Seowon",
+          "photos": [
+            "Dodong Seowon",
+            "달성 도동서원 중정당",
+            "도동서원"
+          ]
+        },
+        {
+          "visual": "Dodong Seowon",
+          "text": "This is Dodong Seowon, a UNESCO site in Daegu.",
+          "say": "This is Dodong Seowon, a UNESCO site in Daegu.",
+          "emoji": "🏯",
+          "label": "Dodong Seowon",
+          "photo": "도동서원",
+          "photos": [
+            "도동서원",
+            "Dodong Seowon Daegu",
+            "Dodongseowon"
+          ]
+        },
+        {
+          "visual": "academy hall",
+          "text": "It was rebuilt here in 1604.",
+          "say": "It was rebuilt here in sixteen oh four.",
+          "emoji": "📜",
+          "label": "Rebuilt in 1604",
+          "photo": "달성 도동서원 중정당",
+          "photos": [
+            "달성 도동서원 중정당",
+            "Dodong Seowon",
+            "도동서원"
+          ]
+        },
+        {
+          "visual": "academy wall",
+          "text": "Entry is free, from 10 a.m. to 5 p.m.",
+          "say": "Entry is free, from ten to five.",
+          "emoji": "🎟️",
+          "label": "Free, 10:00-17:00",
+          "photo": "도동서원 담장",
+          "photos": [
+            "도동서원 담장",
+            "Dodong Seowon wall",
+            "도동서원"
+          ]
+        },
+        {
+          "visual": "academy grounds",
+          "text": "It's rural: about 40 minutes by car from downtown.",
+          "say": "It's rural, about forty minutes by car from downtown.",
+          "emoji": "🚗",
+          "label": "About 40 min by car",
+          "photo": "도동서원 은행나무",
+          "photos": [
+            "도동서원 은행나무",
+            "Dodong Seowon",
+            "도동서원"
+          ]
+        },
+        {
+          "visual": "academy lecture hall",
+          "text": "Weekly guide on our channel. Follow for more.",
+          "say": "Weekly guide on our channel. Follow for more.",
+          "emoji": "👉",
+          "label": "Weekly guide",
+          "photo": "Dodong Seowon",
+          "photos": [
+            "Dodong Seowon",
+            "달성 도동서원 중정당",
+            "도동서원"
+          ]
+        }
+      ]
+    }
+  ]
+}
