@@ -1,0 +1,235 @@
+{
+  "date": "2027-01-04",
+  "tips": [
+    {
+      "id": "51",
+      "time": "09:00",
+      "series": "Korea Spots",
+      "topic": "spot",
+      "goal": "search",
+      "hook_type": "question",
+      "search_term": "Deogyusan in Winter",
+      "region": "Muju",
+      "place": "Deogyusan",
+      "place_ko": "덕유산",
+      "place_keywords": [
+        "deogyusan",
+        "mt. deogyu",
+        "덕유산"
+      ],
+      "accent": "cyan",
+      "slug": "deogyusan-winter-gondola",
+      "hook": "A mountain summit without the climb?",
+      "title": "Deogyusan in Winter: Gondola Price, Hours & How to Get There (Korea)",
+      "desc": "Deogyusan in winter: a gondola from Muju Deogyusan Resort takes you to Seolcheonbong (1,520 m), and Hyangjeokbong summit (1,614 m) is about 600 m further, roughly 20 minutes on foot. Listed winter hours are 09:00 to 16:00 going up (from 08:00 on weekends and holidays until February 28) and 16:30 for the last ride down; an adult round trip is 27,000 won. From December to February, weekends and holidays need advance booking on the resort site, while weekday tickets are sold on-site. Without a car: the direct bus from Seoul Nambu Bus Terminal to Muju takes about 2.5 hours, and a free resort shuttle leaves from the Muju tourist information center, listed until February 28, 2027. The path can be icy, so bring crampons, and check the resort site that morning because strong wind can stop the gondola.",
+      "story": "Day 22: A 1,614 m summit you reach by gondola and a short walk.",
+      "tags": "#deogyusan #muju #koreawinter #koreanmountains #koreatravel #shorts",
+      "pin": "Would you ride the gondola up, or hike the whole way?",
+      "sources": [
+        "https://www.trvlogue.com/ko/deogyusan-gondola-reservation-guide",
+        "https://tmtmnews.com/deogyusan-gondola-reservation/",
+        "https://news-wa.com/article/travel/tour-korea/2026/12/04/20261204500066",
+        "https://www.malta79.com/2026/12/20262027-600m.html",
+        "https://kr.trip.com/blog/muju-deogyusan-resort-ski-guide/",
+        "https://www.mdysresort.com/guide/shuttle_bus.asp",
+        "https://www.telltrip.com/domestic-travel/muju-deogyusan-gondola-hyangjeokbong-peak/",
+        "https://www.rome2rio.com/s/Seoul-Nambu-Bus-Terminal/Muju-Bus-Terminal"
+      ],
+      "scenes": [
+        {
+          "visual": "snowy mountain ridge",
+          "text": "You can ride most of the way to this summit.",
+          "say": "You can ride most of the way to this summit.",
+          "emoji": "🏔️",
+          "label": "Ride up, walk a little",
+          "photo": "Winter at Deogyusan",
+          "photos": [
+            "Winter at Deogyusan",
+            "Snow in Mt. Deogyu Stairway",
+            "덕유산 snow trees"
+          ]
+        },
+        {
+          "visual": "Deogyusan ridges",
+          "text": "This is Deogyusan, South Korea's fourth-highest mountain.",
+          "say": "This is Deogyusan, South Korea's fourth highest mountain.",
+          "emoji": "❄️",
+          "label": "Deogyusan, Muju",
+          "photo": "Deogyusan from Hyangjeok Peak",
+          "photos": [
+            "Deogyusan from Hyangjeok Peak",
+            "덕유산에서",
+            "덕유산 설천봉"
+          ]
+        },
+        {
+          "visual": "view from the gondola",
+          "text": "The gondola is 27,000 won, round trip.",
+          "say": "The gondola is twenty-seven thousand won, round trip.",
+          "emoji": "🚡",
+          "label": "27,000 won round trip",
+          "photo": "덕유산 (Deogyusan)",
+          "photos": [
+            "덕유산 (Deogyusan)",
+            "MJ-Deogyusan",
+            "덕유산 설천봉"
+          ]
+        },
+        {
+          "visual": "Seolcheonbong",
+          "text": "Then it's a 20-minute walk to the summit.",
+          "say": "Then it's a twenty-minute walk to the summit.",
+          "emoji": "🥾",
+          "label": "20 min walk to the top",
+          "photo": "덕유산 설천봉",
+          "photos": [
+            "덕유산 설천봉",
+            "Snow in Mt. Deogyu Stairway",
+            "덕유산-1"
+          ]
+        },
+        {
+          "visual": "snowy path",
+          "text": "Weekends need booking. Weekday tickets are sold on-site.",
+          "say": "Weekends need booking. Weekday tickets are sold on site.",
+          "emoji": "🎟️",
+          "label": "Weekends: book ahead",
+          "photo": "Snow in Mt. Deogyu Stairway",
+          "photos": [
+            "Snow in Mt. Deogyu Stairway",
+            "덕유산 snow trees",
+            "덕유산-1"
+          ]
+        },
+        {
+          "visual": "snowy mountain ridge",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Winter at Deogyusan",
+          "photos": [
+            "Winter at Deogyusan",
+            "Snow in Mt. Deogyu Stairway",
+            "덕유산 snow trees"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "ending": "stay",
+      "hook_type": "surprise",
+      "search_term": "Ayang Gichatgil",
+      "region": "Daegu",
+      "place": "Ayang Gichatgil",
+      "place_ko": "아양기찻길",
+      "place_keywords": [
+        "ayang gicha",
+        "ayanggyo",
+        "ayang-ro train",
+        "아양기찻길"
+      ],
+      "accent": "amber",
+      "slug": "ayang-gichatgil-daegu",
+      "hook": "Would you walk this old railway?",
+      "title": "Ayang Gichatgil, Daegu: Winter Night Walk on an Old Rail Bridge",
+      "desc": "Ayang Gichatgil in Daegu is a former railway bridge over the Geumho River. Trains used it for 78 years, and after the line moved it was turned into a 277 m walkway. The bridge is listed as open 24 hours, all year, and it was picked for Korea's 100 night tourism spots in 2020. Take Daegu Metro Line 1 to Ayanggyo Station and walk from there. The indoor hall on the bridge can keep its own hours, and the river is cold in January, so dress warmly. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 22 night: The Daegu railway bridge you can walk across.",
+      "tags": "#ayanggichatgil #daegu #daegutravel #nightwalk #koreatravel #shorts",
+      "pin": "Which Daegu night walk should we show next?",
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=60210",
+        "https://www.khan.co.kr/article/201603222050525",
+        "https://www.inews24.com/view/1616046",
+        "https://www.idaegu.co.kr/news/articleView.html?idxno=490488",
+        "https://en.trippose.com/tour/ayang-train-tracks",
+        "https://wanderlog.com/place/details/3817960/ayang-railroad-bridge"
+      ],
+      "scenes": [
+        {
+          "visual": "bridge over the river",
+          "text": "Trains crossed this Daegu river for 78 years.",
+          "say": "Trains crossed this Daegu river for seventy-eight years.",
+          "emoji": "🚂",
+          "label": "78 years of trains",
+          "photo": "Geumho River and Ayang Gichatgil",
+          "photos": [
+            "Geumho River and Ayang Gichatgil",
+            "Ayang Gicha Trail",
+            "Ayanggyo bridge"
+          ]
+        },
+        {
+          "visual": "old rail bridge",
+          "text": "This is Ayang Gichatgil, now a walking bridge.",
+          "say": "This is Ayang Gichatgil, now a walking bridge.",
+          "emoji": "🌉",
+          "label": "Ayang Gichatgil",
+          "photo": "Ayang Gicha Trail",
+          "photos": [
+            "Ayang Gicha Trail",
+            "Geumho River and Ayang Gichatgil",
+            "Ayang-ro train track Daegu"
+          ]
+        },
+        {
+          "visual": "bridge and river",
+          "text": "It's 277 meters long, above the Geumho River.",
+          "say": "It's two hundred seventy-seven meters long, above the Geumho River.",
+          "emoji": "📏",
+          "label": "277 m over the river",
+          "photo": "Geumho River and Ayang Gichatgil",
+          "photos": [
+            "Geumho River and Ayang Gichatgil",
+            "Ayanggyo bridge",
+            "Ayang Gicha Trail"
+          ]
+        },
+        {
+          "visual": "walkway",
+          "text": "Open 24 hours, it made Korea's night tourism list.",
+          "say": "Open twenty-four hours, it made Korea's night tourism list.",
+          "emoji": "🌙",
+          "label": "Open 24 hours",
+          "photo": "Ayang-ro train track Daegu",
+          "photos": [
+            "Ayang-ro train track Daegu",
+            "Ayang Gicha Trail",
+            "Geumho River and Ayang Gichatgil"
+          ]
+        },
+        {
+          "visual": "Ayanggyo",
+          "text": "Take Line 1 to Ayanggyo Station, then walk.",
+          "say": "Take line one to Ayanggyo Station, then walk.",
+          "emoji": "🚇",
+          "label": "Line 1, Ayanggyo Station",
+          "photo": "Ayanggyo bridge",
+          "photos": [
+            "Ayanggyo bridge",
+            "Ayang-ro train track Daegu",
+            "Ayang Gicha Trail"
+          ]
+        },
+        {
+          "visual": "bridge over the river",
+          "text": "Weekly guide on our channel. Follow for more.",
+          "say": "Weekly guide on our channel. Follow for more.",
+          "emoji": "👉",
+          "label": "Weekly guide",
+          "photo": "Geumho River and Ayang Gichatgil",
+          "photos": [
+            "Geumho River and Ayang Gichatgil",
+            "Ayang Gicha Trail",
+            "Ayanggyo bridge"
+          ]
+        }
+      ]
+    }
+  ]
+}
