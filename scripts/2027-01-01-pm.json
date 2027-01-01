@@ -1,0 +1,246 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "장동혁",
+      "headline": "장동혁 “반성 없는 자화자찬”",
+      "title": "장동혁 “반성 없는 자화자찬”…이 대통령 신년사 ‘민생 역전’ 비판 | 1월 1일 저녁 정치 해설",
+      "lines": [
+        "장동혁 대표가 1일 대통령 신년사를 반성 없는 자화자찬이라고 했습니다.",
+        "이 대통령은 신년사에서 민생 역전을 시대적 소명으로 내걸었습니다.",
+        "민생 회복을 말한 점은 양쪽이 같고, 갈리는 것은 순서입니다.",
+        "장 대표는 민생 역전 전에 권력·주권 역전이 먼저라고 했습니다.",
+        "이 대통령은 생각이 다른 국민 목소리에 귀 기울이겠다고 했습니다.",
+        "장 대표는 국정 운영을 고치겠다는 말이 없었다고 했습니다."
+      ],
+      "analysis": {
+        "type": "쟁점정리",
+        "lines": [
+          "민생 회복을 말한 점은 양쪽이 같고, 갈리는 것은 순서입니다.",
+          "장 대표는 민생 역전 전에 권력·주권 역전이 먼저라고 했습니다.",
+          "이 대통령은 생각이 다른 국민 목소리에 귀 기울이겠다고 했습니다.",
+          "장 대표는 국정 운영을 고치겠다는 말이 없었다고 했습니다."
+        ],
+        "basis": "이 대통령 신년사와 장동혁 대표의 페이스북 글을 견줘 같은 점과 갈리는 점을 정리"
+      },
+      "why": "민생 역전과 권력 역전의 순서를 두고 갈렸습니다",
+      "why_label": "갈리는 지점",
+      "sides": [
+        {
+          "who": "장동혁 국민의힘 대표",
+          "says": "권력 역전이 먼저라는 입장입니다"
+        },
+        {
+          "who": "이재명 대통령",
+          "says": "민생 역전을 해내겠다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "장동혁",
+          "en": "Jang Dong-hyeok",
+          "role": "국민의힘 대표",
+          "wiki": ""
+        },
+        {
+          "name": "이재명",
+          "en": "Lee Jae-myung",
+          "role": "대통령",
+          "wiki": "이재명"
+        }
+      ],
+      "photos": [
+        "Seoul National Cemetery",
+        "Cheong Wa Dae",
+        "National Assembly Building Seoul",
+        "Gwanghwamun Square",
+        "Cheonggye Plaza Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "대전일보",
+          "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2324388",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6405144",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "헤럴드경제",
+          "url": "https://biz.heraldcorp.com/article/10985925",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "경북도민일보",
+          "url": "https://www.hidomin.com/news/articleView.html?idxno=736229",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "세계일보",
+          "url": "https://www.segye.com/newsView/20270101501217",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026123120073847173",
+          "date": "2027-01-01"
+        }
+      ],
+      "check": [
+        "장 대표 비판에 대한 대통령실의 직접 반응은 확인 못 해 넣지 않음"
+      ],
+      "tags": [
+        "장동혁",
+        "이재명 대통령",
+        "신년사",
+        "민생 역전",
+        "국민의힘"
+      ],
+      "heat": {
+        "outlets": [
+          "뉴스1",
+          "헤럴드경제",
+          "대전일보",
+          "경북도민일보"
+        ],
+        "latest": "2027-01-01 12:03",
+        "reason": "대통령 신년사에 대한 제1야당 대표의 첫 반응으로 4곳 이상이 보도"
+      },
+      "as_of": "2027-01-01 15:13 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "조희대 탄핵",
+      "headline": "김민석, 새해 첫날 탄핵 강조",
+      "title": "김민석 “조희대 탄핵으로 민주주의 세울 것”…파면 기준은 6명 | 1월 1일 밤 정치 해설",
+      "lines": [
+        "김민석 대표가 1일 조희대 탄핵으로 헌정 질서를 세우겠다고 했습니다.",
+        "헌재는 12월 29일 국회에 탄핵 사유 6가지를 보완하라고 했습니다.",
+        "파면에는 재판관 9명 중 6명 이상의 찬성이 필요합니다.",
+        "심판 기간은 6월 8일까지, 조 대법원장 정년은 6월 5일입니다.",
+        "장동혁 대표는 12월 31일 밤 즉시 기각을 요구하는 1인 시위를 했습니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "analysis": {
+        "type": "절차해설",
+        "lines": [
+          "헌재는 12월 29일 국회에 탄핵 사유 6가지를 보완하라고 했습니다.",
+          "파면에는 재판관 9명 중 6명 이상의 찬성이 필요합니다.",
+          "심판 기간은 6월 8일까지, 조 대법원장 정년은 6월 5일입니다."
+        ],
+        "basis": "헌재의 보완 요구, 파면 정족수, 법정 심판 기간과 정년 날짜를 견줘 남은 절차를 설명"
+      },
+      "why": "5일까지 추가 서면, 12일 두 번째 준비기일입니다",
+      "why_label": "다음 순서는",
+      "sides": [
+        {
+          "who": "김민석 대표",
+          "says": "위헌 행위에 책임을 묻겠다는 입장입니다"
+        },
+        {
+          "who": "장동혁 국민의힘 대표",
+          "says": "보복 탄핵이니 기각하라는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "김민석",
+          "en": "Kim Min-seok",
+          "role": "더불어민주당 대표",
+          "wiki": "김민석 (1964년)"
+        },
+        {
+          "name": "장동혁",
+          "en": "Jang Dong-hyeok",
+          "role": "국민의힘 대표",
+          "wiki": ""
+        },
+        {
+          "name": "조희대",
+          "en": "Jo Hee-de",
+          "role": "대법원장",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Constitutional Court of Korea",
+        "Supreme Court of Korea",
+        "National Assembly Proceeding Hall",
+        "Yeouido skyline",
+        "Bongha Village Gimhae"
+      ],
+      "sources": [
+        {
+          "outlet": "시사저널",
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=399430",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "매일일보",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2037507",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "디지털타임스",
+          "url": "https://www.dt.co.kr/article/12103403",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612292117005/",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2666590",
+          "date": "2026-12-29"
+        },
+        {
+          "outlet": "세계일보",
+          "url": "https://www.segye.com/newsView/20261209516124",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/society/court-prosecution/6383115",
+          "date": "2026-12-11"
+        },
+        {
+          "outlet": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202701010855174368",
+          "date": "2027-01-01"
+        }
+      ],
+      "check": [
+        "심판 기간 180일은 강제성 없는 훈시 규정",
+        "1일 오후 문재인 전 대통령 예방과 장 대표 시위는 결과를 확인 못 해 넣지 않음"
+      ],
+      "tags": [
+        "조희대 탄핵",
+        "김민석",
+        "헌법재판소",
+        "장동혁",
+        "탄핵심판"
+      ],
+      "heat": {
+        "outlets": [
+          "시사저널",
+          "매일일보",
+          "디지털타임스",
+          "위키트리",
+          "로이슈",
+          "뉴시스"
+        ],
+        "latest": "2027-01-01 12:19",
+        "reason": "새해 첫날 여당 대표가 탄핵을 핵심 과제로 내걸어 6곳 이상이 보도"
+      },
+      "as_of": "2027-01-01 15:13 기준"
+    }
+  ]
+}
