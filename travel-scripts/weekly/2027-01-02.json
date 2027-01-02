@@ -1,0 +1,448 @@
+{
+  "date": "2027-01-02",
+  "kind": "roundup",
+  "title": "Garden of Morning Calm Winter Lights, Seoraksan & 6 More Korea Spots This Week | Korea Travel Guide",
+  "screen_title": "Korea Spots This Week",
+  "week_label": "Dec 26 - Jan 1",
+  "thumb_text": [
+    "WINTER LIGHTS",
+    "& SNOW PEAKS"
+  ],
+  "intro": [
+    "A garden that glows until the middle of March, and a mountain you can ride up in five minutes.",
+    "Then a full Daegu route, from a wish-granting Buddha to a downtown street that used to be a wall.",
+    "Most of these eight places are free to enter. Here is how to reach them, and which ones to skip."
+  ],
+  "description_lead": "Korea winter travel guide: Garden of Morning Calm lighting festival until March 14, 2027, Seoraksan National Park cable car, and six places to visit in Daegu.\nHow to get there, prices, hours and who should skip each place.",
+  "links": [
+    "esim"
+  ],
+  "stay_link": true,
+  "chapters": [
+    {
+      "date": "2026-12-26",
+      "id": "33",
+      "place": "Garden of Morning Calm",
+      "place_ko": "아침고요수목원",
+      "region": "Gapyeong",
+      "series": "Korea Spots",
+      "say_title": "First, the Garden of Morning Calm, in Gapyeong.",
+      "lines": [
+        "East of Seoul, in the hills of Gapyeong, a garden stays open after dark all winter.",
+        {
+          "text": "The lighting festival runs until March 14, 2027, so you still have time.",
+          "say": "The lighting festival runs until March fourteenth, twenty twenty-seven, so you still have time."
+        },
+        {
+          "text": "Lights come on at 5 p.m. Try to arrive around four, so you see the hillside in daylight first.",
+          "say": "Lights come on at five p.m. Try to arrive around four, so you see the hillside in daylight first."
+        },
+        "Give it two hours or more. The paths climb, and the loop takes longer than the map suggests.",
+        {
+          "text": "Adult tickets are about 11,000 won.",
+          "say": "Adult tickets are about eleven thousand won."
+        },
+        {
+          "text": "From Seoul, ride to Cheongpyeong Station on the Gyeongchun Line, then take bus 30-6 or a taxi.",
+          "say": "From Seoul, ride to Cheongpyeong Station on the Gyeongchun Line, then take bus thirty dash six or a taxi."
+        },
+        "The catch is the trip back. Buses thin out in the evening, so look up your return before you go in.",
+        "If you hate the cold, skip the night visit."
+      ],
+      "facts": [
+        {
+          "label": "Lights",
+          "value": "From 5 PM, until Mar 14"
+        },
+        {
+          "label": "Price",
+          "value": "About ₩11,000 (adult)"
+        }
+      ],
+      "photos": [
+        "Garden of Morning Calm lighting festival",
+        "Garden of Morning Calm",
+        "Lake in the Garden of Morning Calm",
+        "아침고요수목원"
+      ],
+      "place_keywords": [
+        "garden of morning calm",
+        "morningcalm",
+        "아침고요"
+      ],
+      "sources": [
+        "https://www.ivisitkorea.com/garden-of-morning-calm/",
+        "https://thesoulofseoul.net/garden-of-the-morning-calm-korea/",
+        "https://www.morningcalm.co.kr/about/about03.php"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "39",
+      "place": "Seoraksan",
+      "place_ko": "설악산",
+      "region": "Sokcho",
+      "series": "Korea Spots",
+      "say_title": "Second, Seoraksan National Park.",
+      "lines": [
+        "Now trade garden lights for real snow, on the northeast coast.",
+        "Seoraksan is a national park near the beach city of Sokcho, and walking in is free.",
+        "You do not have to be a hiker. A cable car reaches the Gwongeumseong area in about five minutes.",
+        "From the top station, it is roughly fifteen more minutes on foot to the old fortress site.",
+        {
+          "text": "Adults pay about 16,000 won for a round trip. Tickets are sold on the day only, because strong wind can stop the ride.",
+          "say": "Adults pay about sixteen thousand won for a round trip. Tickets are sold on the day only, because strong wind can stop the ride."
+        },
+        "If it is not running, you still have Sinheungsa Temple, with a large bronze Buddha, near the start of the trails.",
+        {
+          "text": "Express buses from Seoul take about two and a half to three hours. In Sokcho, change to city bus 7 or 7-1.",
+          "say": "Express buses from Seoul take about two and a half to three hours. In Sokcho, change to city bus seven or seven dash one."
+        },
+        "Heavy snow can close trails until March, so check the park's notices first."
+      ],
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Park free, cable car ₩16,000"
+        },
+        {
+          "label": "Getting there",
+          "value": "Bus 7 or 7-1 from Sokcho"
+        }
+      ],
+      "photos": [
+        "Seoraksan National Park",
+        "Korea-Seoraksan-Cablecar",
+        "Seoraksan Ulsanbawi",
+        "설악산"
+      ],
+      "place_keywords": [
+        "seoraksan",
+        "설악산"
+      ],
+      "sources": [
+        "https://www.ivisitkorea.com/seoraksan-national-park/",
+        "https://travelmapjourney.com/seoraksan-cablecar-parking-onsite-ticket-2026/"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "id": "34",
+      "place": "Donghwasa Temple",
+      "place_ko": "동화사",
+      "region": "Daegu",
+      "series": "Daegu",
+      "say_title": "Third, Donghwasa Temple, in Daegu.",
+      "lines": [
+        "The other six places are all in or right beside Daegu, in the southeast.",
+        "Start on the mountain. Donghwasa sits on the south side of Palgongsan.",
+        {
+          "text": "It was founded in 493 and later renamed. The name is linked to paulownia trees that bloomed in winter.",
+          "say": "It was founded in the year four ninety-three and later renamed. The name is linked to paulownia trees that bloomed in winter."
+        },
+        "Most halls you see now are about three hundred years old.",
+        {
+          "text": "The giant stone Buddha is far newer. It was completed in 1992 as a wish for Korean reunification.",
+          "say": "The giant stone Buddha is far newer. It was completed in nineteen ninety-two as a wish for Korean reunification."
+        },
+        {
+          "text": "Entry is free. Express Bus 1 goes up from the Dongdaegu Station area.",
+          "say": "Entry is free. Express Bus one goes up from the Dongdaegu Station area."
+        },
+        "After snow, shaded steps stay icy, so wear shoes with grip."
+      ],
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Free"
+        },
+        {
+          "label": "Getting there",
+          "value": "Express Bus 1 (급행1)"
+        }
+      ],
+      "photos": [
+        "Korea Daegu Donghwasa",
+        "동화사 대웅전",
+        "동화사 통일약사여래대불",
+        "Donghwasa"
+      ],
+      "place_keywords": [
+        "donghwasa",
+        "동화사"
+      ],
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110571",
+        "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=247891",
+        "https://thetravelnews.co.kr/2026/12/palgongsan-donghwasa-winter-trip/"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "id": "40",
+      "place": "Gatbawi",
+      "place_ko": "팔공산 갓바위",
+      "region": "Daegu",
+      "series": "Daegu",
+      "say_title": "Fourth, Gatbawi, just past the city line.",
+      "lines": [
+        "On the same mountain is a Buddha you have to earn.",
+        "Gatbawi is named for the flat stone on its head, which looks like a gat, a traditional Korean hat.",
+        "The figure dates from the Unified Silla period. People say it grants one sincere wish.",
+        {
+          "text": "Allow about 90 minutes up from the Daegu side, including roughly 1,365 steps after Gwanamsa Temple.",
+          "say": "Allow about ninety minutes up from the Daegu side, including roughly one thousand three hundred sixty-five steps after Gwanamsa Temple."
+        },
+        {
+          "text": "It is free, and bus 401 ends near the trailhead.",
+          "say": "It is free, and bus four oh one ends near the trailhead."
+        },
+        "So which one should you pick? Donghwasa is the gentle visit. Gatbawi is a workout.",
+        "Skip Gatbawi if your knees complain, or if the steps are frozen."
+      ],
+      "facts": [
+        {
+          "label": "Climb",
+          "value": "About 90 min, 1,365 steps"
+        },
+        {
+          "label": "Getting there",
+          "value": "Bus 401, last stop"
+        }
+      ],
+      "photos": [
+        "Gyeongsan Gatbawi Buddha",
+        "팔공산 갓바위",
+        "관봉 석조여래좌상",
+        "갓바위"
+      ],
+      "place_keywords": [
+        "gatbawi",
+        "갓바위",
+        "관봉 석조여래좌상"
+      ],
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=109342",
+        "https://www.telltrip.com/domestic-travel/palgongsan-gatbawi-buddha-trekking-course/"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "id": "46",
+      "place": "Bullo-dong Ancient Tombs",
+      "place_ko": "불로동 고분군",
+      "region": "Daegu",
+      "series": "Daegu",
+      "say_title": "Fifth, the Bullo-dong Ancient Tombs.",
+      "lines": [
+        "Between the mountain and downtown, there are hills that people made.",
+        "More than two hundred burial mounds cover this slope in Bullo-dong.",
+        {
+          "text": "They are thought to date from the 5th and 6th centuries.",
+          "say": "They are thought to date from the fifth and sixth centuries."
+        },
+        {
+          "text": "The larger ones rise four to seven meters, about the height of a house.",
+          "say": "The larger ones rise four to seven meters, about the height of a house."
+        },
+        "Digs here turned up iron tools, horse gear and Silla-style pottery.",
+        "There is no ticket and no closing time. Most people need an hour or so.",
+        "It is quiet and mostly open ground, so bring a hat and stay on the paths."
+      ],
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Free, open all year"
+        },
+        {
+          "label": "Time needed",
+          "value": "About 1 hour"
+        }
+      ],
+      "photos": [
+        "불로동 고분군",
+        "대구 불로동 고분군",
+        "불로동 고분군 ( 3 )"
+      ],
+      "place_keywords": [
+        "불로동 고분군",
+        "불로동고분군",
+        "bullo-dong"
+      ],
+      "sources": [
+        "https://info.koreacharts.com/tour/en/583576/contents.html",
+        "https://encykorea.aks.ac.kr/Article/E0014092"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "id": "36",
+      "place": "Gyesan Cathedral",
+      "place_ko": "계산성당",
+      "region": "Daegu",
+      "series": "Daegu",
+      "say_title": "Sixth, Gyesan Cathedral.",
+      "lines": [
+        "The last three stops are downtown, close enough to link on foot.",
+        {
+          "text": "Gyesan Cathedral was completed in the early 1900s, after fire destroyed the wooden church in 1899.",
+          "say": "Gyesan Cathedral was completed in the early nineteen hundreds, after fire destroyed the wooden church in eighteen ninety-nine."
+        },
+        "Look up at the twin spires, then look for the stained glass inside.",
+        "This is a working church. Stay out during Mass, and remember that Sunday has many of them.",
+        "Nearby are ninety stone steps that lead up to Cheongna Hill.",
+        {
+          "text": "Students used them in the 1919 independence movement, to avoid being seen by Japanese police.",
+          "say": "Students used them in the nineteen nineteen independence movement, to avoid being seen by Japanese police."
+        },
+        "At the top, you will find brick houses built by American missionaries."
+      ],
+      "facts": [
+        {
+          "label": "Price",
+          "value": "Free"
+        },
+        {
+          "label": "Nearby",
+          "value": "90 steps to Cheongna Hill"
+        }
+      ],
+      "photos": [
+        "Our Lady of Lourdes Cathedral Daegu",
+        "Kyesan Cathedral",
+        "계산동 성당"
+      ],
+      "place_keywords": [
+        "our lady of lourdes cathedral",
+        "kyesan cathedral",
+        "gyesan cathedral",
+        "계산동 성당"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Our_Lady_of_Lourdes_Cathedral,_Daegu",
+        "https://morningcalm.koreanair.com/en/issues/may-june-2025/daegu-strolling-through-the-alleys-of-time",
+        "https://ktriptips.com/eng/tourspot/2944926"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "id": "42",
+      "place": "Daegu Yangnyeongsi",
+      "place_ko": "대구 약령시",
+      "region": "Daegu",
+      "series": "Daegu",
+      "say_title": "Seventh, the Yangnyeongsi herbal medicine street.",
+      "lines": [
+        "From the cathedral, follow the smell of dried roots and bark.",
+        {
+          "text": "Yangnyeongsi has traded herbal medicine since 1658.",
+          "say": "Yangnyeongsi has traded herbal medicine since sixteen fifty-eight."
+        },
+        "Shops still sell ingredients by the bag, and the museum explains what they were used for.",
+        {
+          "text": "The museum is free. It opens from nine to six, with last entry at 5:30.",
+          "say": "The museum is free. It opens from nine to six, with last entry at five thirty."
+        },
+        "It closes on most Mondays and on big holidays.",
+        "Hands-on programs cost extra, and the outdoor foot bath is for warmer months.",
+        "If a seller suggests a remedy, enjoy the story, but ask your own doctor about medicine."
+      ],
+      "facts": [
+        {
+          "label": "Hours",
+          "value": "9 AM-6 PM, last entry 5:30"
+        },
+        {
+          "label": "Closed",
+          "value": "Mondays, Jan 1, holidays"
+        }
+      ],
+      "photos": [
+        "Yangnyeongsi (Daegu)",
+        "Yangnyeongsi Oriental Medicine Museum",
+        "Crude-Korean-Drugs-Daegu-Market",
+        "약령시"
+      ],
+      "place_keywords": [
+        "yangnyeongsi",
+        "약령시",
+        "daegu-market",
+        "daegu-herb"
+      ],
+      "sources": [
+        "https://www.daegu.go.kr/dgomeng/index.do",
+        "https://creatrip.com/en/blog/9057",
+        "https://www.ktriptips.com/kor/tourspot/2470057"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "id": "44",
+      "place": "Dongseongno",
+      "place_ko": "동성로",
+      "region": "Daegu",
+      "series": "Daegu",
+      "say_title": "And last, Dongseongno.",
+      "lines": [
+        "Finish where the city goes out at night.",
+        {
+          "text": "Dongseongno means East Wall Road. It follows a city wall that was torn down in the early 1900s.",
+          "say": "Dongseongno means East Wall Road. It follows a city wall that was torn down in the early nineteen hundreds."
+        },
+        "Today it is about a kilometer of shops, food and side alleys.",
+        "Look for the smaller streets too, known for jewelry, bags and vintage clothes.",
+        "Come around dusk. Many shops close by about ten.",
+        {
+          "text": "Jungangno Station on Line 1 is right beside it, so getting back to Dongdaegu Station is simple.",
+          "say": "Jungangno Station on line one is right beside it, so getting back to Dongdaegu Station is simple."
+        },
+        "It is a modern shopping street. If you only want old Korea, stop at the herb market."
+      ],
+      "facts": [
+        {
+          "label": "Getting there",
+          "value": "Line 1, Jungangno Stn"
+        },
+        {
+          "label": "Best time",
+          "value": "Around dusk"
+        }
+      ],
+      "photos": [
+        "Dongseongno Daegu",
+        "Dongseongro",
+        "동성로",
+        "201001대구동성로"
+      ],
+      "place_keywords": [
+        "dongseong",
+        "동성로"
+      ],
+      "sources": [
+        "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=250018",
+        "https://creatrip.com/en/blog/11337"
+      ]
+    }
+  ],
+  "outro": [
+    "With two days in Daegu, give one to the mountain and one to the downtown walk.",
+    "Prices, hours and trail conditions change, so check the official sites before you travel.",
+    "Travel links are in the description. Some are affiliate links.",
+    "Full disclosure: my family runs ENON STAY, a place to stay in Daegu. The link is in the description.",
+    "Subscribe for more places in Korea."
+  ],
+  "tags": [
+    "Korea travel guide",
+    "Garden of Morning Calm",
+    "Seoraksan",
+    "Korea in winter",
+    "Daegu",
+    "Daegu travel",
+    "Gatbawi",
+    "Donghwasa Temple",
+    "Gyesan Cathedral",
+    "Dongseongno"
+  ],
+  "publish_time": "21:00",
+  "experiment": "제목 형태 B(장소형)"
+}
