@@ -1,0 +1,234 @@
+{
+  "stories": [
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "전작권",
+      "headline": "국힘 “전작권 조기 환수 중단”",
+      "title": "국민의힘, 전작권 조기 환수에 “안보 자해”…전환 시점 두 차례 연기 | 1월 2일 저녁 정치 해설",
+      "lines": [
+        "국민의힘이 2일 전작권 조기 환수 추진을 멈추라고 촉구했습니다.",
+        "이 대통령이 1일 신년사에서 조속히 환수하겠다고 한 뒤입니다.",
+        "2007년 한미가 처음 정한 전환 시점은 2012년 4월이었습니다.",
+        "2010년에는 이 시점을 2015년 12월로 미뤘습니다.",
+        "2014년에는 날짜 대신 조건을 갖추면 전환하기로 했습니다.",
+        "한미는 올해 초 안보협의회에서 목표연도를 정할 계획입니다."
+      ],
+      "analysis": {
+        "type": "과거비교",
+        "lines": [
+          "2007년 한미가 처음 정한 전환 시점은 2012년 4월이었습니다.",
+          "2010년에는 이 시점을 2015년 12월로 미뤘습니다.",
+          "2014년에는 날짜 대신 조건을 갖추면 전환하기로 했습니다."
+        ],
+        "basis": "이번 조기 환수 방침을 2007년·2010년·2014년 한미가 정한 전환 시점과 견줌"
+      },
+      "why": "2014년부터 전환 기준은 날짜가 아니라 조건입니다",
+      "why_label": "비교해 보면",
+      "sides": [
+        {
+          "who": "박성훈 수석대변인",
+          "says": "동맹과 억지력이 약해진다는 입장입니다"
+        },
+        {
+          "who": "이재명 대통령",
+          "says": "방위 역량을 키워 환수한다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "박성훈",
+          "en": "",
+          "role": "국민의힘 수석대변인",
+          "wiki": ""
+        },
+        {
+          "name": "이재명",
+          "en": "Lee Jae-myung",
+          "role": "대통령",
+          "wiki": "이재명"
+        }
+      ],
+      "photos": [
+        "Camp Humphreys Pyeongtaek",
+        "Ministry of National Defense South Korea building",
+        "The Pentagon aerial view",
+        "Cheong Wa Dae",
+        "War Memorial of Korea",
+        "National Assembly Building Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "뉴스1",
+          "url": "https://www.news1.kr/politics/assembly/6405575",
+          "date": "2027-01-02"
+        },
+        {
+          "outlet": "한국사회복지저널",
+          "url": "https://www.ksw-news.com/news/articleView.html?idxno=3083540",
+          "date": "2027-01-02"
+        },
+        {
+          "outlet": "코리아타임스",
+          "url": "https://www.koreatimes.co.kr/southkorea/defense/20270102/new-year-special-what-would-s-korean-led-defense-look-like-if-opcon-is-transferred",
+          "date": "2027-01-02"
+        },
+        {
+          "outlet": "ZDNet Korea(신년사 전문)",
+          "url": "https://zdnet.co.kr/view/?no=20270101083222",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612172057015/",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/1005418",
+          "date": "2014-10-24"
+        },
+        {
+          "outlet": "한국경제",
+          "url": "https://www.hankyung.com/article/2025111939691",
+          "date": "2025-11-19"
+        }
+      ],
+      "check": [
+        "2014년 합의 시점은 기사마다 4월 정상회담·10월 안보협의회로 달라 연도만 씀",
+        "조선일보 보도는 이를 인용한 매트릭스뉴스 페이지로 확인"
+      ],
+      "tags": [
+        "전작권",
+        "전시작전통제권",
+        "이재명 대통령",
+        "국민의힘",
+        "정치뉴스"
+      ],
+      "heat": {
+        "outlets": [
+          "뉴스1",
+          "조선일보",
+          "한국사회복지저널",
+          "코리아타임스"
+        ],
+        "latest": "2027-01-02 12:03",
+        "reason": "대통령 신년사의 전작권 조기 환수 방침에 제1야당이 2일 공식 논평으로 중단을 요구해 4곳 이상이 다룸"
+      },
+      "as_of": "2027-01-02 15:13 기준"
+    },
+    {
+      "category": "정치",
+      "format": "news",
+      "search_term": "조희대",
+      "headline": "조희대 격려금 책임 공방",
+      "title": "조희대 측 격려금 책임 부인…민주당 “법원행정처장 뒤에 숨지 말라” | 1월 2일 밤 정치 해설",
+      "lines": [
+        "민주당이 2일 조희대 대법원장도 격려금에 책임이 있다고 했습니다.",
+        "소추안은 대법관 등이 받은 격려금 6억 1,550만 원을 다룹니다.",
+        "국가재정법상 예산 책임자가 법원행정처장인 점은 양쪽이 같습니다.",
+        "조 대법원장 측은 그래서 대법원장은 지급 주체가 아니라고 했습니다.",
+        "민주당은 처장도 대법원장의 지휘를 받는다고 맞섰습니다.",
+        "한 주 정치 정리는 채널 긴 영상에 있습니다."
+      ],
+      "analysis": {
+        "type": "쟁점정리",
+        "lines": [
+          "국가재정법상 예산 책임자가 법원행정처장인 점은 양쪽이 같습니다.",
+          "조 대법원장 측은 그래서 대법원장은 지급 주체가 아니라고 했습니다.",
+          "민주당은 처장도 대법원장의 지휘를 받는다고 맞섰습니다."
+        ],
+        "basis": "국가재정법·법원조직법을 근거로 한 조 대법원장 측과 민주당의 주장에서 같은 점과 갈리는 점을 견줌"
+      },
+      "why": "대법원장이 지급을 결정했는지를 두고 갈립니다",
+      "why_label": "갈리는 지점",
+      "sides": [
+        {
+          "who": "조희대 대법원장 측",
+          "says": "예산 집행은 처장 사무라는 입장입니다"
+        },
+        {
+          "who": "이용우 민주당 대변인",
+          "says": "대법원장 책임 면제는 없다는 입장입니다"
+        }
+      ],
+      "numbers": [],
+      "people": [
+        {
+          "name": "조희대",
+          "en": "Jo Hee-dae",
+          "role": "대법원장(직무 정지)",
+          "wiki": "조희대"
+        },
+        {
+          "name": "이용우",
+          "en": "",
+          "role": "더불어민주당 대변인",
+          "wiki": ""
+        }
+      ],
+      "photos": [
+        "Supreme Court of Korea",
+        "Constitutional Court of Korea",
+        "Board of Audit and Inspection of Korea",
+        "National Assembly Proceeding Hall",
+        "Seocho-dong Seoul"
+      ],
+      "sources": [
+        {
+          "outlet": "경향신문",
+          "url": "https://www.khan.co.kr/article/202701020853001/",
+          "date": "2027-01-02"
+        },
+        {
+          "outlet": "파이낸셜뉴스(뉴스1)",
+          "url": "https://www.fnnews.com/news/202701021204009650",
+          "date": "2027-01-02"
+        },
+        {
+          "outlet": "뉴스웍스",
+          "url": "https://newsworks.co.kr/news/articleView.html?idxno=908888",
+          "date": "2027-01-02"
+        },
+        {
+          "outlet": "디지털타임스",
+          "url": "https://www.dt.co.kr/article/12103416",
+          "date": "2027-01-01"
+        },
+        {
+          "outlet": "민들레",
+          "url": "https://www.mindlenews.com/news/articleView.html?idxno=23922",
+          "date": "2026-12-31"
+        },
+        {
+          "outlet": "대구신문",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569959",
+          "date": "2026-12-30"
+        }
+      ],
+      "check": [
+        "격려금 총액은 기사마다 8억여 원·9억 원으로 달라 소추안에 적힌 6억 1,550만 원만 씀"
+      ],
+      "tags": [
+        "조희대",
+        "조희대 격려금",
+        "탄핵심판",
+        "민주당",
+        "정치뉴스"
+      ],
+      "heat": {
+        "outlets": [
+          "경향신문",
+          "파이낸셜뉴스",
+          "뉴스웍스",
+          "고발뉴스",
+          "뉴스1"
+        ],
+        "latest": "2027-01-02 12:52",
+        "reason": "대법원장 탄핵심판의 격려금 책임을 두고 2일 새 논평이 나와 여러 매체가 여야 공방으로 보도"
+      },
+      "as_of": "2027-01-02 15:13 기준"
+    }
+  ]
+}
