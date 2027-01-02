@@ -1,0 +1,231 @@
+{
+  "date": "2027-01-05",
+  "tips": [
+    {
+      "id": "53",
+      "time": "09:00",
+      "series": "Daegu Tips",
+      "topic": "tip",
+      "goal": "stay",
+      "ending": "stay",
+      "hook_type": "answer",
+      "search_term": "Daegu With Family",
+      "region": "Daegu",
+      "place": "Daegu group stays",
+      "place_ko": "대구 가족·단체 숙소",
+      "place_keywords": [
+        "soosung",
+        "daegu apartment",
+        "dongdaegu",
+        "duryu park"
+      ],
+      "accent": "lime",
+      "slug": "daegu-with-family-hotel-or-home",
+      "hook": "Group trip: hotel or whole home?",
+      "title": "Daegu With Family or Friends This Winter: Hotel Rooms or a Home?",
+      "desc": "Daegu with family or a group of 4 to 8: for one or two nights, hotel rooms are often simpler, because housekeeping and a front desk are included and a home's cleaning fee can cancel out the savings. For longer stays, a whole home can be better value, with a kitchen and a shared living space. Before booking either one, check the maximum number of guests, the number of bathrooms and the total price with fees. A regular taxi takes up to 4 passengers, so plan two taxis or a large one. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 23: Hotel rooms or a whole home for a group in Daegu.",
+      "tags": "#daegu #daegutravel #familytravel #grouptravel #koreatravel #shorts",
+      "pin": "Travelling as a group: would you pick hotel rooms or one whole home?",
+      "sources": [
+        "https://news.ohio.edu/news/2026/03/airbnb-or-hotel-stay-tourism-expert-shares-what-consider-you-book",
+        "https://awardwallet.com/hotels/airbnb-vs-hotel/?pubDate=2026-07-19",
+        "https://koreaexperience.com/blog/booking-family-hotel-rooms-in-korea?lang=id",
+        "https://creatrip.com/en/news/2487",
+        "https://centers.ibs.re.kr/html/living_en/transport/taxi-types.html"
+      ],
+      "scenes": [
+        {
+          "visual": "night lake view",
+          "text": "One or two nights? Hotel rooms. Longer? A home.",
+          "say": "One or two nights? Hotel rooms. Longer? A home.",
+          "emoji": "🌙",
+          "label": "Short: hotel. Longer: home",
+          "photo": "Night View Soosung Taegu Korea",
+          "photos": [
+            "Night View Soosung Taegu Korea",
+            "Dongdaegu station night",
+            "View of Dalseo-gu in Daegu from Daegu Duryu Park"
+          ]
+        },
+        {
+          "visual": "city view",
+          "text": "Hotels include housekeeping and a front desk.",
+          "say": "Hotels include housekeeping and a front desk.",
+          "emoji": "🛎️",
+          "label": "Hotel: service included",
+          "photo": "View of Dalseo-gu in Daegu from Daegu Duryu Park",
+          "photos": [
+            "View of Dalseo-gu in Daegu from Daegu Duryu Park",
+            "Dongdaegu station night",
+            "Dongdaegu Station"
+          ]
+        },
+        {
+          "visual": "apartment towers",
+          "text": "Homes often have a kitchen and shared living space.",
+          "say": "Homes often have a kitchen and shared living space.",
+          "emoji": "🍳",
+          "label": "Home: kitchen, shared space",
+          "photo": "Daegu Apartments Panorama",
+          "photos": [
+            "Daegu Apartments Panorama",
+            "Daegu apartment towers"
+          ]
+        },
+        {
+          "visual": "apartment towers",
+          "text": "Check two things: bathrooms, and the cleaning fee.",
+          "say": "Check two things: bathrooms, and the cleaning fee.",
+          "emoji": "🔎",
+          "label": "Check bathrooms and fees",
+          "photo": "Daegu apartment towers",
+          "photos": [
+            "Daegu apartment towers",
+            "Daegu Apartments Panorama",
+            "Night View Soosung Taegu Korea"
+          ]
+        },
+        {
+          "visual": "station at night",
+          "text": "Five or more? One regular taxi won't fit everyone.",
+          "say": "Five or more? One regular taxi won't fit everyone.",
+          "emoji": "🚕",
+          "label": "Regular taxi: up to 4",
+          "photo": "Dongdaegu station entry night",
+          "photos": [
+            "Dongdaegu station entry night",
+            "Dongdaegu Station",
+            "동대구역"
+          ]
+        },
+        {
+          "visual": "night lake view",
+          "text": "Save this. Follow for daily Korea tips.",
+          "say": "Save this. Follow for daily Korea tips.",
+          "emoji": "🔖",
+          "label": "Save this",
+          "photo": "Night View Soosung Taegu Korea",
+          "photos": [
+            "Night View Soosung Taegu Korea",
+            "Dongdaegu station night",
+            "View of Dalseo-gu in Daegu from Daegu Duryu Park"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "time": "22:00",
+      "series": "Daegu",
+      "topic": "spot",
+      "goal": "spot",
+      "hook_type": "question",
+      "search_term": "Dalseong Park, Daegu",
+      "region": "Daegu",
+      "place": "Dalseong Park",
+      "place_ko": "달성공원",
+      "place_keywords": [
+        "달성공원",
+        "dalseong wall",
+        "달성토성"
+      ],
+      "accent": "violet",
+      "slug": "dalseong-park-daegu",
+      "hook": "Is this hill actually a wall?",
+      "title": "Dalseong Park, Daegu: Free Winter Walk on an Ancient Earth Wall",
+      "desc": "Dalseong Park, Daegu, sits inside an earthen fortress about 1.3 km around. At a December 2026 conference, researchers dated the wall in its present form to around the 5th century. The park is free and listed as open daily from 05:00 to 21:00, about 10 minutes on foot from Dalseong Park Station on Line 3. Parts of the wall are being excavated, so some sections may be closed off. The free zoo inside is old and cramped, and the city plans to move the animals to a new zoo in 2028, so come for the wall and the trees. Staying in Daegu? My family runs ENON STAY, an Airbnb in Daegu (full disclosure). Details: linktr.ee/koreatravelhacks.tips",
+      "story": "Day 23 night: The Daegu park inside an ancient earth wall.",
+      "tags": "#dalseongpark #daegu #daegutravel #koreanhistory #koreatravel #shorts",
+      "pin": "Which Daegu spot should we show next?",
+      "sources": [
+        "https://kbmaeil.com/article/20261213500315",
+        "https://www.koreatriptips.com/tourist-attractions/126130.html",
+        "https://www.yugacrew.com/crewletter/dalseong-park-daegu",
+        "https://mom-mom.net/en/travel/places/63abb084356e0caa7ac3b257",
+        "https://www.daegu.go.kr/env/index.do?menu_id=00000929",
+        "https://en.wikipedia.org/wiki/Dalseong_Park",
+        "https://www.imaeil.com/page/view/2026072216184251676",
+        "https://www.imaeil.com/page/view/2026041416592093137"
+      ],
+      "scenes": [
+        {
+          "visual": "wide park view",
+          "text": "This quiet hill is actually an ancient wall.",
+          "say": "This quiet hill is actually an ancient wall.",
+          "emoji": "🌳",
+          "label": "Not just a hill",
+          "photo": "달성공원",
+          "photos": [
+            "달성공원",
+            "Dalseong wall",
+            "달성토성"
+          ]
+        },
+        {
+          "visual": "park grounds",
+          "text": "This is Dalseong Park, in central Daegu.",
+          "say": "This is Dalseong Park, in central Daegu.",
+          "emoji": "📍",
+          "label": "Dalseong Park",
+          "photo": "달성공원",
+          "photos": [
+            "달성공원",
+            "달성공원 관풍루",
+            "Dalseong wall"
+          ]
+        },
+        {
+          "visual": "earth wall",
+          "text": "Researchers date the earth wall to around the 5th century.",
+          "say": "Researchers date the earth wall to around the fifth century.",
+          "emoji": "🏯",
+          "label": "Around the 5th century",
+          "photo": "Dalseong wall",
+          "photos": [
+            "Dalseong wall",
+            "달성토성",
+            "달성공원"
+          ]
+        },
+        {
+          "visual": "park path",
+          "text": "It's free, daily, 5 a.m. to 9 p.m.",
+          "say": "It's free, daily, five A M to nine P M.",
+          "emoji": "🎟️",
+          "label": "Free, 5 am to 9 pm",
+          "photo": "달성공원 관풍루",
+          "photos": [
+            "달성공원 관풍루",
+            "달성공원"
+          ]
+        },
+        {
+          "visual": "park trees",
+          "text": "Line 3, Dalseong Park Station, then ten minutes' walk.",
+          "say": "Line three, Dalseong Park Station, then ten minutes' walk.",
+          "emoji": "🚝",
+          "label": "Line 3 + 10 min walk",
+          "photo": "달성공원",
+          "photos": [
+            "달성공원",
+            "달성공원 관풍루"
+          ]
+        },
+        {
+          "visual": "wide park view",
+          "text": "Weekly guide on our channel. Follow for more.",
+          "say": "Weekly guide on our channel. Follow for more.",
+          "emoji": "🔖",
+          "label": "Weekly guide",
+          "photo": "달성공원",
+          "photos": [
+            "달성공원",
+            "Dalseong wall",
+            "달성토성"
+          ]
+        }
+      ]
+    }
+  ]
+}
